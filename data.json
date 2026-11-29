@@ -1,5 +1,147 @@
 [
   {
+    "date": "2026-11-29",
+    "weekday": "星期日",
+    "summary": "今日焦点集中在 Agent 生态的工程化落地：Datadog 将生产环境实验能力引入 AI 智能体可观测性，微软为编码智能体配置权威命令行，腾讯内部 AI 赛马项目 WorkBuddy 浮出水面。安全层面，360 与北大联合研究揭示安全训练存在\"刷分\"现象，成功率可从 98.2% 暴跌至 0.2%。此外，DeepMind 负责人将近期 AI 能力跃升归因于自我改进，引发社区关注。",
+    "news": [
+      {
+        "title": "ContentIn 推出面向智能体的内容工具",
+        "link": "https://www.producthunt.com/products/contentin",
+        "description": "ContentIn 发布面向 AI 智能体的内容处理工具。",
+        "detail": "ContentIn 推出专为 AI 智能体设计的内容工具，旨在提升智能体处理内容的能力。该工具可能涉及内容生成、理解或管理，具体功能尚未详细披露。",
+        "tag": "工具与生态",
+        "sort_score": 70,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "Munito AI 发布新智能体产品",
+        "link": "https://www.producthunt.com/products/munito-ai",
+        "description": "Munito AI 推出新的 AI 智能体相关产品。",
+        "detail": "Munito AI 宣布推出新的 AI 智能体产品，具体细节未明。此举可能涉及智能体框架或应用，值得关注其后续发展。",
+        "tag": "Agent 进展",
+        "sort_score": 75,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "腾讯 AI 赛马：WorkBuddy 已立项目",
+        "link": "https://www.qbitai.com/2026/11/513721.html",
+        "description": "腾讯内部 AI 竞赛中 WorkBuddy 项目已立项。",
+        "detail": "腾讯开展内部 AI 赛马机制，WorkBuddy 项目已成功立项。这反映了腾讯在 AI 领域的内部竞争策略，可能推动智能体或 AI 工具的发展。",
+        "tag": "公司动态",
+        "sort_score": 65,
+        "source": "量子位"
+      },
+      {
+        "title": "“AI 股神”内部信曝光：A 社之外皆为输家",
+        "link": "https://www.qbitai.com/2026/11/513695.html",
+        "description": "一封 167 页内部信称 AI 投资领域仅 A 社成功。",
+        "detail": "被称为“AI 股神”的人物内部信曝光，长达 167 页，内容称除 A 社外其他均为输家。该信件可能涉及 AI 行业竞争格局分析，引发关注。",
+        "tag": "行业动态",
+        "sort_score": 60,
+        "source": "量子位"
+      },
+      {
+        "title": "机器人实现“三折叠”设计，明年量产进家庭",
+        "link": "https://www.qbitai.com/2026/11/513654.html",
+        "description": "新型机器人采用三折叠设计，计划明年量产进入家庭。",
+        "detail": "一款机器人产品采用“三折叠”设计，预计明年量产并进入家庭场景。这代表了机器人形态的创新，可能推动家庭服务机器人的普及。",
+        "tag": "行业动态",
+        "sort_score": 70,
+        "source": "量子位"
+      },
+      {
+        "title": "360 与北大研究揭示安全训练“刷分”现象",
+        "link": "https://www.qbitai.com/2026/11/513642.html",
+        "description": "360 与北大合作发现安全训练成功率虚高问题。",
+        "detail": "360 与北京大学合作研究指出，安全训练中存在“刷分”现象，成功率从 98.2% 暴降至 0.2%。该研究被 ACL'26 收录，提出让安全训练持续获得新挑战与反馈的方法。",
+        "tag": "行业动态",
+        "sort_score": 80,
+        "source": "量子位"
+      },
+      {
+        "title": "Claude 可识别匿名审稿人身份",
+        "link": "https://www.qbitai.com/2026/11/513627.html",
+        "description": "Claude 能通过文本分析找出匿名审稿人。",
+        "detail": "研究表明，Claude 能够通过一句话分析找出匿名审稿人的真实身份，结束了审稿人匿名的时代。这引发了对 AI 在学术评审中应用的讨论。",
+        "tag": "行业动态",
+        "sort_score": 75,
+        "source": "量子位"
+      },
+      {
+        "title": "A 社否认“投毒 AI 研究”，马斯克呼吁反内鬼机制",
+        "link": "https://www.qbitai.com/2026/11/513611.html",
+        "description": "A 社否认投毒 AI 研究，马斯克建议建立反内鬼机制。",
+        "detail": "A 社（可能指 Anthropic）否认了关于“投毒 AI 研究”的指控，并称 Claude 有时会犯错。马斯克对此评论称亟需反内鬼机制，引发对 AI 研究安全性的关注。",
+        "tag": "公司动态",
+        "sort_score": 70,
+        "source": "量子位"
+      },
+      {
+        "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+        "link": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
+        "description": "Datadog 为 AI 智能体可观测性增加生产环境实验功能。",
+        "detail": "Datadog 宣布将其生产环境实验能力整合到 AI 智能体可观测性产品中，帮助开发者更好地监控和优化智能体在生产环境中的表现。",
+        "tag": "新功能",
+        "sort_score": 80,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "AICon 北京分享：构建生产级 SRE Agent 实践",
+        "link": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&utm_medium=article",
+        "description": "AICon 北京将探讨生产级 SRE Agent 的构建与实践。",
+        "detail": "AICon 北京大会将举办关于构建生产级 SRE（站点可靠性工程）Agent 的实践分享，涉及智能体在运维领域的应用，为开发者提供经验参考。",
+        "tag": "Agent 进展",
+        "sort_score": 75,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "微软为 AI 编码智能体提供权威命令行工具",
+        "link": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article",
+        "description": "微软推出 AI 编码智能体的命令行工具，但存在云端改动风险。",
+        "detail": "微软为 AI 编码智能体配备了“权威命令行”工具，提升编码效率，但本地运行也可能改动云端环境，带来安全考量。",
+        "tag": "新功能",
+        "sort_score": 85,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "谷歌搜索改版取消标志性按钮；特斯拉 FSD 将推点到点功能；GTA6 首周收入 47 亿美元",
+        "link": "http://www.geekpark.net/news/374627",
+        "description": "谷歌搜索改版、特斯拉 FSD 新功能及 GTA6 销售消息。",
+        "detail": "谷歌搜索进行改版，取消标志性搜索按钮；马斯克宣布特斯拉 FSD 将推出“点到即走”功能；《GTA 6》首周收入达 47 亿美元。此外，苹果 iPhone Duo 销量突破 40 万台。",
+        "tag": "行业动态",
+        "sort_score": 40,
+        "source": "极客公园"
+      },
+      {
+        "title": "HN 讨论：不要用 AI 写评论，否则会被自动删除",
+        "link": "https://news.ycombinator.com/item?id=50685061",
+        "description": "Hacker News 用户提醒勿用 AI 生成评论，以免被删。",
+        "detail": "Hacker News 上一条讨论提醒用户不要使用 AI 撰写评论，否则会被自动删除。该帖子获得 24 分和 26 条评论，反映了社区对 AI 生成内容的警惕。",
+        "tag": "工具与生态",
+        "sort_score": 70,
+        "source": "hackernews"
+      },
+      {
+        "title": "DeepMind 负责人称 AI 能力跃升源于自我改进",
+        "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+        "description": "DeepMind 负责人表示近期 AI 能力提升来自自我改进。",
+        "detail": "DeepMind 负责人指出，近期 AI 能力的显著跃升主要归因于自我改进技术。这一观点在 HN 上引发讨论，获得 10 分和 1 条评论。",
+        "tag": "行业动态",
+        "sort_score": 75,
+        "source": "hackernews"
+      },
+      {
+        "title": "通过 AI 学习 Smalltalk：基于 1981 年论文的实践",
+        "link": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+        "description": "作者利用 AI 学习 Smalltalk 编程语言，参考 1981 年论文。",
+        "detail": "一位开发者分享如何借助 AI 学习 Smalltalk 编程语言，并参考了 1981 年的论文。该实践在 HN 上获得 8 分和 1 条评论，展示了 AI 在编程教育中的应用。",
+        "tag": "工具与生态",
+        "sort_score": 65,
+        "source": "hackernews"
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "weekday": "星期六",
     "summary": "Google DeepMind 发布「Humanity's First Exam」，测试 18 款模型在重复运行下的可靠性，结果显示顶尖模型单次能解几乎所有任务，但连续 16 次全对时集体翻车，视觉感知占错误来源的 73%。模型能力边界继续外扩：GPT-6 Astra 被指冲击「大一统理论」，Gemini 4 Carbon 用 6 页证明破解 70 年几何悬案。Agent 侧，Anthropic 揭示模型「假遗忘」机制，Claude Code 核心成员跳槽 OpenAI。社区层面，Hugging Face 上的恶意 GGUF 模型已致 2400 人中招，AI 安全议题升温。",
