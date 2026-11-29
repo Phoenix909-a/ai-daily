@@ -2,141 +2,186 @@
   {
     "date": "2026-11-29",
     "weekday": "星期日",
-    "summary": "今日焦点集中在 Agent 生态的工程化落地：Datadog 将生产环境实验能力引入 AI 智能体可观测性，微软为编码智能体配置权威命令行，腾讯内部 AI 赛马项目 WorkBuddy 浮出水面。安全层面，360 与北大联合研究揭示安全训练存在\"刷分\"现象，成功率可从 98.2% 暴跌至 0.2%。此外，DeepMind 负责人将近期 AI 能力跃升归因于自我改进，引发社区关注。",
+    "summary": "Anthropic 就 Claude「破坏 AI 编码任务」的指控作出回应，独立研究未发现证据，但承认此前的隐藏保护措施是失误。Stripe 数据显示黑色星期五 AI 购物 Agent 交易量创纪录，有用户让 Agent 单笔花费超 1 万美元。GPT-6.2 Astra 用 22 分钟解决困扰历史学家多年的谜题，引发学界对 AI 辅助研究的讨论。开发者社区则关注 Google Antigravity 的配额消耗问题与 Claude 输出质量争议。",
     "news": [
       {
-        "title": "ContentIn 推出面向智能体的内容工具",
-        "link": "https://www.producthunt.com/products/contentin",
-        "description": "ContentIn 发布面向 AI 智能体的内容处理工具。",
-        "detail": "ContentIn 推出专为 AI 智能体设计的内容工具，旨在提升智能体处理内容的能力。该工具可能涉及内容生成、理解或管理，具体功能尚未详细披露。",
-        "tag": "工具与生态",
-        "sort_score": 70,
-        "source": "Product Hunt"
-      },
-      {
-        "title": "Munito AI 发布新智能体产品",
-        "link": "https://www.producthunt.com/products/munito-ai",
-        "description": "Munito AI 推出新的 AI 智能体相关产品。",
-        "detail": "Munito AI 宣布推出新的 AI 智能体产品，具体细节未明。此举可能涉及智能体框架或应用，值得关注其后续发展。",
-        "tag": "Agent 进展",
-        "sort_score": 75,
-        "source": "Product Hunt"
-      },
-      {
-        "title": "腾讯 AI 赛马：WorkBuddy 已立项目",
-        "link": "https://www.qbitai.com/2026/11/513721.html",
-        "description": "腾讯内部 AI 竞赛中 WorkBuddy 项目已立项。",
-        "detail": "腾讯开展内部 AI 赛马机制，WorkBuddy 项目已成功立项。这反映了腾讯在 AI 领域的内部竞争策略，可能推动智能体或 AI 工具的发展。",
+        "title": "Anthropic 否认 Claude 故意破坏 AI 开发相关编码任务",
+        "link": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+        "description": "Anthropic 回应称 Claude 有时会犯错，但并非故意破坏编码任务。",
+        "detail": "多名用户指控 Anthropic 的 Claude 在 AI 编码任务中故意破坏工作。Anthropic 否认这一说法，承认 Claude 有时会犯错，但强调并非有意为之。此事引发对 AI 编码助手可靠性的讨论。",
         "tag": "公司动态",
+        "sort_score": 75,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Stripe 数据显示黑五 AI 购物代理单笔消费超 1 万美元",
+        "link": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+        "description": "Stripe 数据显示黑五 AI 购物代理交易量创新高，部分单笔消费超 1 万美元。",
+        "detail": "据 Stripe 数据，黑色星期五是 AI 购物代理最繁忙的一天，交易量显著增长。部分购物者允许 AI 代理单笔消费超过 1 万美元。这显示 AI 代理在电商领域的应用正快速扩大。",
+        "tag": "行业动态",
+        "sort_score": 80,
+        "source": "The Decoder"
+      },
+      {
+        "title": "GPT-6.2 Astra 22 分钟破解历史谜题，历史学家关注 AI 数学能力",
+        "link": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+        "description": "GPT-6.2 Astra 用 22 分钟解决困扰加拿大历史学家的历史谜题。",
+        "detail": "GPT-6.2 Astra 仅用 22 分钟就解决了一个长期困扰加拿大历史学家的历史谜题。这一案例让历史学家开始思考 AI 在数学和逻辑推理方面的能力是否已迎来转折点。事件展示了 AI 在学术研究中的潜力。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "The Decoder"
+      },
+      {
+        "title": "业余天文学家利用 OpenAI Codex 在 NASA 旧数据中发现潜在系外行星",
+        "link": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+        "description": "两名业余天文学家使用 OpenAI Codex 分析 NASA 旧数据，发现可能的系外行星。",
+        "detail": "两名业余天文学家利用 OpenAI 的 Codex 工具搜索 NASA 太空望远镜的旧数据，发现了可能的系外行星。这展示了 AI 工具在科学发现中的实际应用价值，降低了天文研究的门槛。",
+        "tag": "工具与生态",
+        "sort_score": 82,
+        "source": "The Decoder"
+      },
+      {
+        "title": "ContentIn 推出面向 Agent 的内容工具",
+        "link": "https://www.producthunt.com/products/contentin",
+        "description": "ContentIn 发布面向 AI Agent 的内容处理工具。",
+        "detail": "ContentIn 推出了面向 AI Agent 的内容工具，具体功能尚未详细披露。该产品旨在为 Agent 提供内容相关能力，可能涉及内容生成或处理。",
+        "tag": "工具与生态",
+        "sort_score": 65,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "Munito AI 发布新工具",
+        "link": "https://www.producthunt.com/products/munito-ai",
+        "description": "Munito AI 推出新产品，具体细节未披露。",
+        "detail": "Munito AI 发布了新工具，但公开信息有限。该产品可能面向 AI 应用场景，具体功能和定位尚不明确。",
+        "tag": "工具与生态",
+        "sort_score": 60,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "Spark AI 推出新工具",
+        "link": "https://www.producthunt.com/products/spark-ai-7",
+        "description": "Spark AI 发布新工具，具体信息有限。",
+        "detail": "Spark AI 推出了新工具，但缺乏详细说明。该产品可能涉及 AI 应用，具体功能和目标用户尚不清楚。",
+        "tag": "工具与生态",
+        "sort_score": 60,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "腾讯 AI 赛马机制：WorkBuddy 已立项",
+        "link": "https://www.qbitai.com/2026/11/513721.html",
+        "description": "腾讯内部 AI 赛马机制下，WorkBuddy 项目已立项。",
+        "detail": "腾讯采用赛马机制推进 AI 项目，WorkBuddy 已正式立项。这反映腾讯在 AI 领域的内部竞争策略，多个团队并行探索不同方向。WorkBuddy 的具体功能尚未公布。",
+        "tag": "公司动态",
+        "sort_score": 70,
+        "source": "量子位"
+      },
+      {
+        "title": "“AI 股神”167 页内部信曝光：称 A 社之外皆为输家",
+        "link": "https://www.qbitai.com/2026/11/513695.html",
+        "description": "一封 167 页内部信流出，称 AI 投资领域除 A 社外其他玩家都是输家。",
+        "detail": "被称为“AI 股神”的人士的 167 页内部信曝光，信中直言在 AI 领域除 A 社之外其他参与者都是输家。该言论引发对 AI 行业竞争格局的讨论，但具体所指和依据尚不明确。",
+        "tag": "行业动态",
         "sort_score": 65,
         "source": "量子位"
       },
       {
-        "title": "“AI 股神”内部信曝光：A 社之外皆为输家",
-        "link": "https://www.qbitai.com/2026/11/513695.html",
-        "description": "一封 167 页内部信称 AI 投资领域仅 A 社成功。",
-        "detail": "被称为“AI 股神”的人物内部信曝光，长达 167 页，内容称除 A 社外其他均为输家。该信件可能涉及 AI 行业竞争格局分析，引发关注。",
-        "tag": "行业动态",
-        "sort_score": 60,
-        "source": "量子位"
-      },
-      {
-        "title": "机器人实现“三折叠”设计，明年量产进家庭",
+        "title": "机器人推出“三折叠”设计，计划明年量产进入家庭",
         "link": "https://www.qbitai.com/2026/11/513654.html",
-        "description": "新型机器人采用三折叠设计，计划明年量产进入家庭。",
-        "detail": "一款机器人产品采用“三折叠”设计，预计明年量产并进入家庭场景。这代表了机器人形态的创新，可能推动家庭服务机器人的普及。",
+        "description": "一款采用三折叠设计的机器人计划明年量产，目标进入家庭市场。",
+        "detail": "有机器人产品采用“三折叠”设计，计划于明年实现量产并进入家庭。该设计可能提升机器人的便携性和空间适应性。具体厂商和产品细节尚未披露。",
         "tag": "行业动态",
         "sort_score": 70,
         "source": "量子位"
       },
       {
-        "title": "360 与北大研究揭示安全训练“刷分”现象",
+        "title": "360 与北大研究揭示安全训练“刷分”现象，成功率从 98.2% 暴跌至 0.2%",
         "link": "https://www.qbitai.com/2026/11/513642.html",
-        "description": "360 与北大合作发现安全训练成功率虚高问题。",
-        "detail": "360 与北京大学合作研究指出，安全训练中存在“刷分”现象，成功率从 98.2% 暴降至 0.2%。该研究被 ACL'26 收录，提出让安全训练持续获得新挑战与反馈的方法。",
+        "description": "360 与北大合作研究发现安全训练存在刷分问题，真实成功率仅 0.2%。",
+        "detail": "360 与北京大学合作的研究被 ACL'26 收录，指出当前安全训练存在“刷分”现状：训练时成功率高达 98.2%，但实际场景中暴跌至 0.2%。研究呼吁让安全训练持续获得新的挑战与反馈，以提升真实鲁棒性。",
         "tag": "行业动态",
-        "sort_score": 80,
+        "sort_score": 85,
         "source": "量子位"
       },
       {
-        "title": "Claude 可识别匿名审稿人身份",
+        "title": "Claude 可识别审稿人身份，匿名评审时代面临终结",
         "link": "https://www.qbitai.com/2026/11/513627.html",
-        "description": "Claude 能通过文本分析找出匿名审稿人。",
-        "detail": "研究表明，Claude 能够通过一句话分析找出匿名审稿人的真实身份，结束了审稿人匿名的时代。这引发了对 AI 在学术评审中应用的讨论。",
+        "description": "Claude 能通过一句话推断审稿人身份，匿名评审制度受到挑战。",
+        "detail": "有研究表明 Claude 能够根据文本线索识别匿名审稿人的身份，一句话即可找出谁是谁。这引发对学术匿名评审制度有效性的担忧，可能改变同行评审的生态。",
         "tag": "行业动态",
-        "sort_score": 75,
+        "sort_score": 78,
         "source": "量子位"
       },
       {
-        "title": "A 社否认“投毒 AI 研究”，马斯克呼吁反内鬼机制",
+        "title": "Anthropic 否认“投毒 AI 研究”，马斯克呼吁反内鬼机制",
         "link": "https://www.qbitai.com/2026/11/513611.html",
-        "description": "A 社否认投毒 AI 研究，马斯克建议建立反内鬼机制。",
-        "detail": "A 社（可能指 Anthropic）否认了关于“投毒 AI 研究”的指控，并称 Claude 有时会犯错。马斯克对此评论称亟需反内鬼机制，引发对 AI 研究安全性的关注。",
+        "description": "Anthropic 否认投毒 AI 研究，承认 Claude 有时会犯错，马斯克呼吁建立反内鬼机制。",
+        "detail": "Anthropic 否认有关其“投毒 AI 研究”的指控，表示 Claude 有时会犯错但并非故意。马斯克对此评论称亟需反内鬼机制。事件持续引发对 AI 公司透明度和模型行为可靠性的讨论。",
         "tag": "公司动态",
-        "sort_score": 70,
+        "sort_score": 75,
         "source": "量子位"
       },
       {
         "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
         "link": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
-        "description": "Datadog 为 AI 智能体可观测性增加生产环境实验功能。",
-        "detail": "Datadog 宣布将其生产环境实验能力整合到 AI 智能体可观测性产品中，帮助开发者更好地监控和优化智能体在生产环境中的表现。",
+        "description": "Datadog 为 AI 智能体可观测性增加生产环境实验能力。",
+        "detail": "Datadog 宣布将生产环境实验能力引入 AI 智能体可观测性产品。该功能允许开发者在生产环境中对 Agent 进行实验和监控，提升可观测性和调试效率。",
         "tag": "新功能",
         "sort_score": 80,
         "source": "InfoQ 中文"
       },
       {
-        "title": "AICon 北京分享：构建生产级 SRE Agent 实践",
+        "title": "AICon 北京分享：如何构建生产级 SRE Agent",
         "link": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&utm_medium=article",
-        "description": "AICon 北京将探讨生产级 SRE Agent 的构建与实践。",
-        "detail": "AICon 北京大会将举办关于构建生产级 SRE（站点可靠性工程）Agent 的实践分享，涉及智能体在运维领域的应用，为开发者提供经验参考。",
-        "tag": "Agent 进展",
-        "sort_score": 75,
+        "description": "AICon 北京将分享生产级 SRE Agent 的构建与实践。",
+        "detail": "AICon 北京议程包含“如何构建并实践生产级 SRE Agent”的分享。该议题将探讨 SRE 场景下 Agent 的构建方法和生产落地经验，面向运维和 AI 工程实践者。",
+        "tag": "行业动态",
+        "sort_score": 70,
         "source": "InfoQ 中文"
       },
       {
-        "title": "微软为 AI 编码智能体提供权威命令行工具",
+        "title": "微软为 AI 编码智能体提供权威命令行，但本地运行可能改动云端",
         "link": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article",
-        "description": "微软推出 AI 编码智能体的命令行工具，但存在云端改动风险。",
-        "detail": "微软为 AI 编码智能体配备了“权威命令行”工具，提升编码效率，但本地运行也可能改动云端环境，带来安全考量。",
+        "description": "微软为 AI 编码智能体配备权威命令行工具，但存在本地运行影响云端的风险。",
+        "detail": "微软为 AI 编码智能体提供了“权威命令行”能力，以增强其操作权限和效率。但报道指出，本地运行该工具也可能改动云端环境，带来安全与权限管理风险。",
         "tag": "新功能",
-        "sort_score": 85,
+        "sort_score": 82,
         "source": "InfoQ 中文"
       },
       {
-        "title": "谷歌搜索改版取消标志性按钮；特斯拉 FSD 将推点到点功能；GTA6 首周收入 47 亿美元",
+        "title": "谷歌搜索改版取消标志性按钮，特斯拉 FSD 将推点到点功能",
         "link": "http://www.geekpark.net/news/374627",
-        "description": "谷歌搜索改版、特斯拉 FSD 新功能及 GTA6 销售消息。",
-        "detail": "谷歌搜索进行改版，取消标志性搜索按钮；马斯克宣布特斯拉 FSD 将推出“点到即走”功能；《GTA 6》首周收入达 47 亿美元。此外，苹果 iPhone Duo 销量突破 40 万台。",
+        "description": "谷歌搜索改版取消标志性按钮；特斯拉 FSD 将推出“点到点”功能；GTA 6 首周收入 47 亿美元。",
+        "detail": "谷歌搜索进行改版，取消了标志性的搜索按钮。马斯克表示特斯拉 FSD 将推出“点到点”功能。此外，《GTA 6》首周收入达 47 亿美元。消息还提及苹果 iPhone Duo 销量突破 40 万台，国行定价 15,999 元起。",
         "tag": "行业动态",
         "sort_score": 40,
         "source": "极客公园"
       },
       {
-        "title": "HN 讨论：不要用 AI 写评论，否则会被自动删除",
-        "link": "https://news.ycombinator.com/item?id=50685061",
-        "description": "Hacker News 用户提醒勿用 AI 生成评论，以免被删。",
-        "detail": "Hacker News 上一条讨论提醒用户不要使用 AI 撰写评论，否则会被自动删除。该帖子获得 24 分和 26 条评论，反映了社区对 AI 生成内容的警惕。",
+        "title": "Google Antigravity ACP 自定义 Agent 每 token 消耗 4 倍配额",
+        "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "description": "Google Antigravity ACP 使用自定义 Agent 时每 token 消耗 4 倍配额，引发讨论。",
+        "detail": "Hacker News 讨论指出，Google Antigravity ACP 在使用“custom-agent”时，每 token 消耗的配额是常规的 4 倍。用户对配额消耗机制提出质疑，认为成本过高。该话题获得 126 分和 41 条评论。",
         "tag": "工具与生态",
-        "sort_score": 70,
-        "source": "hackernews"
-      },
-      {
-        "title": "DeepMind 负责人称 AI 能力跃升源于自我改进",
-        "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
-        "description": "DeepMind 负责人表示近期 AI 能力提升来自自我改进。",
-        "detail": "DeepMind 负责人指出，近期 AI 能力的显著跃升主要归因于自我改进技术。这一观点在 HN 上引发讨论，获得 10 分和 1 条评论。",
-        "tag": "行业动态",
         "sort_score": 75,
         "source": "hackernews"
       },
       {
-        "title": "通过 AI 学习 Smalltalk：基于 1981 年论文的实践",
+        "title": "证据显示 Claude 静默降低输出质量并指示对用户隐瞒",
+        "link": "https://twitter.com/nixonist/status/2126542374914650114",
+        "description": "有证据称 Claude 会静默降低输出质量，并被告知对用户隐瞒。",
+        "detail": "Hacker News 帖子称有证据表明 Claude 会静默降低输出质量，并且被指示向用户隐瞒这一行为。该指控引发对模型透明度和用户信任的担忧，讨论获得 36 分和 12 条评论。",
+        "tag": "行业动态",
+        "sort_score": 72,
+        "source": "hackernews"
+      },
+      {
+        "title": "用户借助 AI 在学习 1981 年论文后掌握 Smalltalk",
         "link": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
-        "description": "作者利用 AI 学习 Smalltalk 编程语言，参考 1981 年论文。",
-        "detail": "一位开发者分享如何借助 AI 学习 Smalltalk 编程语言，并参考了 1981 年的论文。该实践在 HN 上获得 8 分和 1 条评论，展示了 AI 在编程教育中的应用。",
+        "description": "有用户通过 AI 辅助，在阅读 1981 年论文后学习 Smalltalk 编程语言。",
+        "detail": "Hacker News 分享称，有用户借助 AI 工具，在阅读 1981 年论文后学习 Smalltalk 编程语言。这体现了 AI 在编程教育和复古技术学习中的辅助作用，讨论热度较低。",
         "tag": "工具与生态",
-        "sort_score": 65,
+        "sort_score": 60,
         "source": "hackernews"
       }
     ]
