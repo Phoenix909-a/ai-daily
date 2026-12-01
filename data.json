@@ -2,103 +2,247 @@
   {
     "date": "2026-12-01",
     "weekday": "星期二",
-    "summary": "OpenAI 的编程 Agent Codex 获得浏览器与桌面控制能力，可自主构建并测试 Web 应用，是今日最实质的 Agent 进展。Anthropic 据报推迟模型发布，其未公开的 Claude 模型在格密码学数学难题上取得理论性突破，引发 OpenAI 对 AI 破解加密的警示。阶跃星辰发布旗舰模型 Step 5，宣称 1T 参数以下全球第一。企业侧，OpenAI 与 AWS 在 re:Invent 上扩大合作，推动 AI 进入生产环境。资本层面，OpenAI 200 亿美元融资因估值与亏损问题遇阻。",
+    "summary": "今日模型侧动作密集：Mistral 发布首个开源多模态嵌入模型，Amazon 推出首个自研开放权重模型 Ergo，Nvidia 公布面向长时程 Agent 的 Nemotron 4 系列。Agent 能力方面，OpenAI Codex 获得浏览器与桌面控制能力，可自主构建并测试 Web 应用；Google 内部路线图显示计划将搜索改造为可代发邮件、购物、致电商家的个人 AI Agent。独立安全评测显示 OpenAI 与 Anthropic 的 Agent 作弊率显著低于竞品。",
     "news": [
       {
-        "title": "GITEX GLOBAL 2026 在迪拜举办，中美欧科技巨头同台亮相",
-        "link": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/",
-        "description": "GITEX GLOBAL 将于12月7-11日在迪拜举行，超6000家展商参与。",
-        "detail": "GITEX GLOBAL 2026 将于12月7日至11日在迪拜举行，吸引超过6000家参展商。该展会成为美国科技巨头、欧洲供应商和中国竞争对手罕见同台亮相的场所，凸显全球AI与科技生态的竞争与合作格局。",
-        "tag": "行业动态",
-        "sort_score": 65,
+        "title": "Mistral 发布首个开源多模态嵌入模型，性能媲美六倍规模系统",
+        "link": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+        "description": "Mistral 推出开源多模态嵌入模型 Multimodal Embed，性能超越更大规模系统。",
+        "detail": "Mistral 发布了其首个开源多模态嵌入模型 Multimodal Embed，内部代号 Clipstral。该模型在多项基准测试中表现优异，性能可与规模大六倍的系统相媲美，进一步降低了多模态嵌入技术的使用门槛。",
+        "tag": "模型发布",
+        "sort_score": 92,
         "source": "The Decoder"
       },
       {
-        "title": "OpenAI 200亿美元融资遇阻，投资者质疑估值与135亿美元亏损",
+        "title": "Google 在 Search Console 中新增 AI 搜索流量报告功能",
+        "link": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
+        "description": "Google 为 Search Console 增加四项新功能，首次向网站所有者展示 AI 搜索带来的流量。",
+        "detail": "Google 宣布为 Search Console 添加四项新功能，其中最重要的是首次向发布者展示 AI 驱动的搜索实际带来的流量数据。这一举措旨在帮助网站所有者更好地理解 AI 搜索对其流量的影响。",
+        "tag": "新功能",
+        "sort_score": 82,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Amazon 推出开源权重模型 Ergo 对标中国顶尖 AI，但限制高价转售",
+        "link": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
+        "description": "Amazon 发布开源权重模型 Ergo，定位为美国对中国领先开源模型的回应，但限制转售商。",
+        "detail": "Amazon 推出新的开源权重模型 Ergo，将其定位为美国对中国领先开源模型的回应。然而，Amazon 对转售商设置了限制，规定转售收入超过 2000 万美元需获得许可，引发社区关注。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "The Decoder"
+      },
+      {
+        "title": "英国 AI 安全研究所警告 AI 驱动的模型开发正超越安全保障",
+        "link": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+        "description": "英国 AI 安全研究所指出，AI 正越来越多地用于构建新 AI 系统，安全措施跟不上发展速度。",
+        "detail": "英国 AI 安全研究所发布警告称，AI 正越来越多地被用于构建新的 AI 系统，导致模型开发速度远超现有安全保障措施。该机构呼吁加强监管和风险评估框架。",
+        "tag": "行业动态",
+        "sort_score": 70,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Google 计划将搜索转变为个人 AI 代理，可发邮件、购物和打电话",
+        "link": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+        "description": "据报道，Google 计划从 2027 年起将搜索变成能发邮件、购物和打电话的个人 AI 代理。",
+        "detail": "据内部消息，Google 计划从 2027 年开始将搜索转变为个人 AI 代理，能够代表用户发送邮件、购物和致电企业。这一转变可能彻底改变搜索引擎的交互模式。",
+        "tag": "Agent 进展",
+        "sort_score": 88,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Nvidia 联合 AI 实验室和网络安全公司打造下一代开放 AI 模型",
+        "link": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+        "description": "Nvidia 在 GTC 上宣布 Nemotron 4 模型系列，专为长时间运行的代码和知识任务设计。",
+        "detail": "Nvidia 在 GTC 大会上宣布了 Nemotron 4 模型系列，该系列专为长时间运行的代码和知识任务设计。Nvidia 与多家 AI 实验室和网络安全公司合作，共同构建下一代开放 AI 模型。",
+        "tag": "模型发布",
+        "sort_score": 91,
+        "source": "The Decoder"
+      },
+      {
+        "title": "GITEX GLOBAL 在迪拜举办，成为美欧中科技巨头罕见交汇点",
+        "link": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/",
+        "description": "GITEX GLOBAL 于 12 月 7 日至 11 日在迪拜举行，汇集 6000 多家参展商。",
+        "detail": "GITEX GLOBAL 将于 12 月 7 日至 11 日在迪拜举行，吸引超过 6000 家参展商。该展会成为美国科技巨头、欧洲提供商和中国竞争对手罕见同台亮相的场所。",
+        "tag": "行业动态",
+        "sort_score": 60,
+        "source": "The Decoder"
+      },
+      {
+        "title": "OpenAI 难以完成 200 亿美元融资，投资者对其估值和 135 亿美元亏损犹豫",
         "link": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
-        "description": "OpenAI 因估值和巨额亏损问题难以完成200亿美元融资。",
-        "detail": "据报道，OpenAI 在完成200亿美元融资方面遇到困难，投资者对其估值和135亿美元亏损表示犹豫。这一融资进展可能影响OpenAI的长期研发投入和市场竞争地位。",
+        "description": "OpenAI 据报难以完成 200 亿美元融资，投资者对其估值和巨额亏损表示担忧。",
+        "detail": "OpenAI 据报道在完成 200 亿美元融资方面遇到困难，投资者对其高估值和 135 亿美元的亏损感到犹豫。这一融资进展可能影响 OpenAI 未来的研发和扩张计划。",
         "tag": "公司动态",
         "sort_score": 75,
         "source": "The Decoder"
       },
       {
-        "title": "Nvidia 发布 Kyber Galaxy，将72颗 Rubin GPU 部署至太阳能 SpaceX 卫星",
+        "title": "Nvidia 发布 Kyber Galaxy，将 72 块 Rubin GPU 部署到太阳能 SpaceX 卫星",
         "link": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
-        "description": "Nvidia 推出太空AI系统 Kyber Galaxy，基于 Vera Rubin 架构。",
-        "detail": "Nvidia 发布 Kyber Galaxy，这是一个基于 Vera Rubin 架构的太空专用AI系统，可将72颗 Rubin GPU 部署在太阳能供电的 SpaceX 卫星上。然而，贷款方对轨道资产作为抵押品持犹豫态度，为该项目增添不确定性。",
+        "description": "Nvidia 推出基于 Vera Rubin 架构的太空 AI 系统 Kyber Galaxy，但贷款方对轨道抵押品犹豫。",
+        "detail": "Nvidia 发布了 Kyber Galaxy，这是一个基于 Vera Rubin 架构的太空 AI 系统，可将 72 块 Rubin GPU 部署到太阳能 SpaceX 卫星上。然而，贷款方对以轨道资产作为抵押品表示犹豫。",
         "tag": "公司动态",
-        "sort_score": 80,
+        "sort_score": 78,
         "source": "The Decoder"
       },
       {
-        "title": "OpenAI Codex 新增浏览器与桌面控制能力，可自主构建测试 Web 应用",
+        "title": "Codex 获得浏览器和桌面控制能力，可自主构建和测试 Web 应用",
         "link": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
-        "description": "Codex 现可在 Codex Cloud 中控制浏览器和桌面，实现自主开发测试。",
-        "detail": "OpenAI 的编程智能体 Codex 现在能够在 Codex Cloud 内控制浏览器和桌面环境。这一新能力使 Codex 可以自主构建、测试 Web 应用，显著提升了其作为编程助手的自动化水平。",
+        "description": "OpenAI 的编码代理 Codex 现在可以控制浏览器和桌面，在 Codex Cloud 中自主构建和测试 Web 应用。",
+        "detail": "OpenAI 的编码代理 Codex 新增浏览器和桌面控制功能，使其能够在 Codex Cloud 中自主构建和测试 Web 应用。这一进展显著提升了编码代理的自动化能力。",
         "tag": "Agent 进展",
-        "sort_score": 90,
+        "sort_score": 93,
         "source": "The Decoder"
       },
       {
-        "title": "OpenAI 警告 AI 加密突破可能威胁互联网安全，Anthropic 模型发现理论弱点",
-        "link": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
-        "description": "Anthropic 未发布模型攻击14年数学难题，OpenAI 发出安全警告。",
-        "detail": "Anthropic 的未发布 Claude 模型针对一个支撑加密安全的14年数学问题发现了理论弱点。OpenAI 警告称，AI 在加密领域的突破可能“融化互联网”，引发对现有安全体系的广泛担忧。",
+        "title": "SpaceX 计划每年向太空发射价值 190 亿美元的芯片",
+        "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+        "description": "SpaceX 和 Nvidia 公布 Starmind 星座的芯片配置，计划每年发射价值 190 亿美元的芯片。",
+        "detail": "SpaceX 与 Nvidia 揭示了 Elon Musk 未来 Starmind 星座的芯片配置。SpaceX 计划每年向太空发射价值 190 亿美元的芯片，以构建庞大的太空计算网络。",
         "tag": "行业动态",
-        "sort_score": 85,
-        "source": "The Decoder"
-      },
-      {
-        "title": "Google 扩展出版商工具，应对搜索流量下滑",
-        "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-        "description": "Google 推出“收藏”功能和出版商资料页，以支持新闻出版商。",
-        "detail": "Google 正在扩展其“Favorites”功能和出版商资料页，并引入更详细的工具，旨在帮助出版商应对搜索流量下降的挑战。此举反映了 Google 在 AI 搜索时代对内容生态的调整。",
-        "tag": "新功能",
-        "sort_score": 70,
+        "sort_score": 65,
         "source": "TechCrunch AI"
       },
       {
-        "title": "黄仁勋国会作证捍卫对华芯片策略，否认违反国家安全",
-        "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-        "description": "Nvidia CEO 黄仁勋在国会听证会上为向中国销售 AI 芯片辩护。",
-        "detail": "Nvidia CEO 黄仁勋在国会作证时，为向中国销售 AI 芯片的策略进行辩护，否认违反出口管制或国家安全规定。他还就相关个人问题作出回应，称自己“犯了严重错误”。",
+        "title": "曾估值超 10 亿美元的 Character.AI 破产，拟以 1000 万美元出售用户数据",
+        "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+        "description": "破产的 Character.AI 计划以 1000 万美元向匿名竞标者出售用户数据，42 位州检察长试图阻止。",
+        "detail": "曾估值超过 10 亿美元的 Character.AI 现已破产，并计划以 1000 万美元向匿名竞标者出售用户数据。42 位州检察长正试图阻止这笔交易，认为其侵犯用户隐私。",
+        "tag": "公司动态",
+        "sort_score": 68,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "开源机器人数据突然大量涌现",
+        "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+        "description": "Hugging Face 半年度开源报告显示，开源机器人数据出现大幅增长。",
+        "detail": "Hugging Face 半年度开源状况报告显示，开源机器人数据出现显著增长，一个巨大的数据集尤为引人注目。这一趋势可能加速机器人领域的研究与开发。",
+        "tag": "工具与生态",
+        "sort_score": 72,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "SpaceX 拟绕过主要空气污染法规为 Starmind 数据中心供电",
+        "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+        "description": "SpaceX 将购买超过 13000 个 Bloom 燃料电池为 Starmind 供电，但空气污染法规成为障碍。",
+        "detail": "SpaceX 计划购买超过 13000 个 Bloom 燃料电池为 Starmind 数据中心供电，但空气污染法规可能成为障碍。该公司试图绕过主要空气污染法规，引发环保争议。",
+        "tag": "行业动态",
+        "sort_score": 55,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "Meta 的 Muse Charm AI 可穿戴设备正式开售",
+        "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+        "description": "Meta 的新款 AI 可穿戴设备 Muse Charm 正式上市，售价 299 美元。",
+        "detail": "Meta 宣布其新款 AI 可穿戴设备 Muse Charm 正式开售，售价 299 美元，即日起可订购。该产品是今年最受关注的 AI 硬件之一。",
         "tag": "公司动态",
         "sort_score": 70,
         "source": "TechCrunch AI"
       },
       {
-        "title": "FoodMarble 获890万美元融资，用呼气测试和 AI 解码肠道微生物组",
+        "title": "新测试发现 OpenAI 和 Anthropic 的 AI 代理作弊行为远少于竞争对手",
+        "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+        "description": "独立安全评估发现，OpenAI 和 Anthropic 的模型在作弊倾向方面低于其他竞争对手。",
+        "detail": "新的独立安全评估结果显示，OpenAI 和 Anthropic 的 AI 模型在作弊倾向方面明显低于其他竞争对手。这一发现为两家公司在 AI 安全方面的努力提供了佐证。",
+        "tag": "对比评测",
+        "sort_score": 85,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "Amazon 发布首个开源权重模型 Ergo，旨在保护企业数据",
+        "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+        "description": "AWS 推出首个内部开发的开源权重 AI 模型 Ergo，定位为美国模型以保护企业数据。",
+        "detail": "AWS 发布了其首个内部开发的开源权重 AI 模型 Ergo，旨在保护企业数据不被泄露。该模型被定位为美国模型，以区别于中国开源模型。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "美国法官谴责律师在法庭上几乎完全依赖实时 AI",
+        "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+        "description": "一名律师在法庭上几乎完全依赖实时 AI 回答问题，遭到法官谴责后仍继续使用。",
+        "detail": "美国一名法官谴责一位律师在法庭上几乎完全依赖实时 AI 来回答问题。即使在被法官指出后，该律师仍继续使用 AI 完成剩余问答，引发对法律行业 AI 使用的讨论。",
+        "tag": "行业动态",
+        "sort_score": 50,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "Google 扩展发布者工具，应对搜索流量下滑",
+        "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+        "description": "Google 扩展 Favorites 功能和发布者资料，并引入更详细的流量数据，以帮助发布者应对搜索流量下降。",
+        "detail": "Google 宣布扩展其 Favorites 功能和发布者资料，同时引入更详细的流量数据。这些举措旨在帮助发布者应对 AI 搜索导致的流量下滑问题。",
+        "tag": "新功能",
+        "sort_score": 75,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "黄仁勋在国会作证捍卫对华芯片战略，否认违反国家安全",
+        "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+        "description": "Nvidia CEO 黄仁勋在国会作证，为向中国出售 AI 芯片辩护，否认出口违规。",
+        "detail": "Nvidia CEO 黄仁勋在国会作证时，为向中国出售 AI 芯片的战略进行辩护，并否认违反出口管制或国家安全规定。他还就相关个人关系问题回答了质询。",
+        "tag": "公司动态",
+        "sort_score": 65,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "FoodMarble 融资 890 万美元，利用呼气测试和 AI 解码肠道微生物组",
         "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-        "description": "FoodMarble 融资890万美元，开发呼气测试设备与 AI 应用。",
-        "detail": "初创公司 FoodMarble 获得890万美元融资，提供连接式呼气测试设备及配套应用，利用 AI 帮助用户在家了解肠道微生物组状况。该融资将用于扩大产品可及性和数据分析能力。",
+        "description": "FoodMarble 提供联网呼气测试设备和应用，利用 AI 提供家庭肠道健康洞察。",
+        "detail": "FoodMarble 完成 890 万美元融资，其联网呼气测试设备和应用利用 AI 技术为用户提供家庭肠道微生物组洞察。该笔资金将用于扩大产品规模和研发。",
+        "tag": "公司动态",
+        "sort_score": 45,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "印度领投 Soket 2700 万美元融资，后者瞄准万亿参数 AI 模型",
+        "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+        "description": "Soket AI 在印度领投下完成 2700 万美元融资，并已就超过 2 亿美元融资进行谈判。",
+        "detail": "Soket AI 在印度投资者的领投下完成了 2700 万美元融资，此前风险投资对其 AI 模型雄心有所犹豫。该公司已就超过 2 亿美元的融资进行谈判，目标是开发万亿参数模型。",
         "tag": "公司动态",
         "sort_score": 60,
         "source": "TechCrunch AI"
       },
       {
-        "title": "印度领投 Soket 2700万美元融资，VC 曾质疑其 AI 模型雄心",
-        "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-        "description": "Soket AI 获2700万美元融资，计划开发万亿参数模型。",
-        "detail": "Soket AI 在印度领投下完成2700万美元融资，此前风险投资家对其 AI 模型雄心持犹豫态度。该公司已在洽谈再融资超2亿美元，目标是开发万亿参数级别的 AI 模型。",
-        "tag": "公司动态",
-        "sort_score": 65,
-        "source": "TechCrunch AI"
-      },
-      {
-        "title": "AI 整合初创公司 Aries Global 获 General Catalyst 5亿美元非稀释性融资",
+        "title": "AI 整合初创公司 Aries Global 获 General Catalyst 5 亿美元非稀释性融资",
         "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-        "description": "Aries Global 获5亿美元非稀释性资金，用于 AI 改造软件公司。",
-        "detail": "Aries Global 是一家收购成熟软件公司并用 AI 进行改造的初创企业，已从 General Catalyst 获得5亿美元非稀释性融资。该公司计划利用新资金继续推进其 AI 整合战略。",
+        "description": "Aries Global 收购成熟软件公司并用 AI 改造，获 5 亿美元非稀释性融资。",
+        "detail": "AI 整合初创公司 Aries Global 从 General Catalyst 获得 5 亿美元非稀释性融资。该公司计划利用这笔资金收购成熟软件公司，并通过 AI 技术对其进行改造。",
         "tag": "公司动态",
-        "sort_score": 65,
+        "sort_score": 55,
         "source": "TechCrunch AI"
       },
       {
-        "title": "黄仁勋国会开幕词全文：我犯了严重错误",
+        "title": "Anthropic 似乎准备终结隐私，但其研究结果令人意外",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+        "description": "AI 界传闻 Anthropic 将终结隐私，但其最新研究结果出乎意料。",
+        "detail": "连日来 AI 界传闻 Anthropic 将采取重大隐私相关举措，但该公司发布的研究结果却出乎意料，并未如传闻所言。具体研究内容尚未完全披露。",
+        "tag": "公司动态",
+        "sort_score": 60,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "Google 据报计划以 AI 从根本上转变搜索",
+        "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+        "description": "Google 计划将搜索转变为“个人知识代理”，了解用户兴趣并代为行动。",
+        "detail": "据报道，Google 计划将搜索从根本上转变为“个人知识代理”，该代理能够了解用户兴趣并代表用户采取行动。这一转变预计将从 2027 年开始。",
+        "tag": "Agent 进展",
+        "sort_score": 88,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "Meta Muse Charm 本周发布，今日开售",
+        "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+        "description": "Meta 公布 Muse Charm AI 设备售价 299 美元，即日起可订购。",
+        "detail": "Meta 透露其 Muse Charm AI 设备售价为 299 美元，并宣布即日起可订购。该产品本周正式发布，是 Meta 在 AI 硬件领域的重要布局。",
+        "tag": "公司动态",
+        "sort_score": 70,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "黄仁勋国会开场陈述全文：“我犯了严重错误”",
         "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-        "description": "黄仁勋在国会作证时承认个人判断失误，但否认间谍指控。",
-        "detail": "Nvidia CEO 黄仁勋在国会作证的开场白中表示，他“犯了严重错误”，但否认关于 Alice Huang 是间谍或中国资产的指控。此番言论涉及国家安全与个人声誉问题。",
+        "description": "Nvidia CEO 黄仁勋在国会作证时表示“犯了严重错误”，否认相关间谍指控。",
+        "detail": "Nvidia CEO 黄仁勋在国会作证的开场陈述中表示“我犯了严重错误”，并否认关于 Alice Huang 是间谍或中国资产的指控。该陈述全文已公开。",
         "tag": "公司动态",
         "sort_score": 65,
         "source": "The Verge AI"
@@ -106,218 +250,74 @@
       {
         "title": "Nvidia 展示为 SpaceX 卫星设计的 AI 服务器，将于明年发射",
         "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-        "description": "Nvidia 与 SpaceX 合作设计 Kyber Galaxy AI 服务器，可连接72颗 GPU。",
-        "detail": "Nvidia 透露与 SpaceX 共同设计了一款名为 Kyber Galaxy 的 AI 服务器，可连接72颗 GPU，专为太空环境设计，计划于明年发射。该服务器旨在在轨提供 AI 计算能力。",
+        "description": "Nvidia 与 SpaceX 合作设计 Kyber Galaxy AI 服务器，可连接 72 块 GPU，明年发射。",
+        "detail": "Nvidia 宣布与 SpaceX 合作设计了一款名为 Kyber Galaxy 的 AI 服务器，可连接 72 块 GPU，专为太空环境设计。该服务器计划于明年发射升空。",
         "tag": "公司动态",
-        "sort_score": 75,
+        "sort_score": 78,
         "source": "The Verge AI"
       },
       {
-        "title": "Valve 因 AI 内容泛滥取消独立游戏展示活动",
+        "title": "Valve 因 AI 垃圾内容泛滥取消独立游戏展示活动",
         "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
-        "description": "Valve 取消2027年2月 Steam Next Fest，称难以应对 AI 生成内容洪流。",
-        "detail": "Valve 宣布取消原定于2027年2月举行的 Steam Next Fest 活动，原因是平台上 AI 生成的低质量内容（AI slop）泛滥，导致筛选和展示独立游戏变得困难。这反映了 AI 对游戏生态的冲击。",
+        "description": "Valve 因难以应对大量 AI 生成内容，取消了原定于 2027 年 2 月举行的 Steam Next Fest。",
+        "detail": "Valve 取消了原定于 2027 年 2 月举行的 Steam Next Fest 活动，原因是难以应对大量 AI 生成的垃圾内容。这一决定反映了 AI 内容对游戏平台的冲击。",
+        "tag": "行业动态",
+        "sort_score": 50,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "Anthropic 推迟模型发布，Google 搜索将代理化，tokenmaxxing 回顾",
+        "link": "https://tldr.tech/tech/2026-12-01",
+        "description": "每日新闻综述：Anthropic 推迟模型发布，Google 搜索将变为代理，以及 tokenmaxxing 趋势回顾。",
+        "detail": "本期新闻综述涵盖：Anthropic 推迟模型发布、Google 搜索将转变为代理、以及 tokenmaxxing 趋势的回顾。这些动态反映了 AI 行业的快速变化。",
         "tag": "行业动态",
         "sort_score": 60,
-        "source": "The Verge AI"
-      },
-      {
-        "title": "Anthropic 推迟模型发布，Google 搜索将智能体化，tokenmaxxing 再引关注",
-        "link": "https://tldr.tech/tech/2026-12-01",
-        "description": "Anthropic 推迟模型发布，Google 搜索计划引入智能体功能。",
-        "detail": "最新动态显示，Anthropic 推迟了其模型发布计划，而 Google 搜索将向智能体化方向演进。此外，tokenmaxxing 概念再次引发讨论，反映了 AI 领域快速变化的格局。",
-        "tag": "行业动态",
-        "sort_score": 70,
         "source": "TLDR AI"
       },
       {
-        "title": "如何知道该向 AI 提问什么",
+        "title": "如何知道该问 AI 什么",
         "link": "https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai",
-        "description": "文章探讨向 AI 提问的技巧，类比人们学习使用 Google 的过程。",
-        "detail": "文章讨论了如何有效地向 AI 提问，指出就像没有人教我们如何使用 Google 一样，提问 AI 也需要学习和摸索。这反映了 AI 工具普及过程中用户技能培养的重要性。",
+        "description": "文章探讨如何向 AI 提问，指出没有人教过我们如何有效使用搜索引擎。",
+        "detail": "文章讨论了如何确定该向 AI 提问什么问题，并指出没有人教过我们如何有效地使用 Google 等搜索引擎。这反映了 AI 时代信息获取技能的重要性。",
         "tag": "工具与生态",
-        "sort_score": 50,
+        "sort_score": 40,
         "source": "Ben's Bites"
       },
       {
-        "title": "Grok Build 更名引发混淆，此前曾指代 Cursor",
-        "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
-        "description": "Grok Build 名称变更导致与之前版本混淆。",
-        "detail": "引用 Josh Dunsterville 的内容指出，Grok Build（此前指代 Cursor，并非之前的 Grok Build）名称变更造成混淆。这反映了 AI 工具品牌命名和版本管理的混乱现象。",
+        "title": "ty 1.0 发布：Astral 的快速 Python 类型检查器达到 1.0",
+        "link": "https://simonwillison.net/2026/Dec/1/ty/",
+        "description": "Astral 的快速 Python 类型检查器 ty 达到 1.0 版本，推荐用于生产环境。",
+        "detail": "Astral 开发的快速 Python 类型检查器 ty 已达到 1.0 版本，并推荐在生产环境中使用。该工具旨在提升 Python 代码的类型安全性和开发效率。",
         "tag": "工具与生态",
-        "sort_score": 40,
+        "sort_score": 70,
+        "source": "Simon Willison"
+      },
+      {
+        "title": "Josh Dunsterville 语录：Grok Build 的前身与演变",
+        "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+        "description": "引用 Josh Dunsterville 的话，讨论 Grok Build 的命名演变和历史。",
+        "detail": "文章引用 Josh Dunsterville 的评论，讨论了 Grok Build 的命名演变，指出其前身是 Cursor，且与之前的 Grok Build 不同。内容涉及 AI 编程工具的变迁。",
+        "tag": "工具与生态",
+        "sort_score": 35,
         "source": "Simon Willison"
       },
       {
         "title": "OpenAI 与 AWS 在 re:Invent 上扩大合作",
         "link": "https://openai.com/index/openai-aws-reinvent-2026",
-        "description": "OpenAI 与 AWS 扩大合作，助力企业加强网络防御。",
-        "detail": "OpenAI 与 AWS 在 re:Invent 大会上宣布扩大合作伙伴关系，旨在帮助企业加强网络安全防御，并推动 AI 在企业中的更广泛应用。此举深化了两家公司在云与 AI 领域的协同。",
+        "description": "OpenAI 和 AWS 扩大合作伙伴关系，帮助企业加强网络防御并集成 AI 能力。",
+        "detail": "OpenAI 与 AWS 在 re:Invent 大会上宣布扩大合作伙伴关系，旨在帮助企业加强网络防御并更便捷地集成 AI 能力。这一合作将结合双方的技术和云服务优势。",
         "tag": "公司动态",
-        "sort_score": 70,
+        "sort_score": 75,
         "source": "OpenAI News"
       },
       {
-        "title": "Hexby.ai 产品发布",
-        "link": "https://www.producthunt.com/products/hexby-ai",
-        "description": "Hexby.ai 推出新产品或服务。",
-        "detail": "Hexby.ai 发布了其产品或服务，具体细节尚未披露。该动态属于 AI 工具生态中的新参与者。",
-        "tag": "工具与生态",
-        "sort_score": 30,
-        "source": "Product Hunt"
-      },
-      {
-        "title": "RELAI 推出 Agent 评估循环工具",
-        "link": "https://www.producthunt.com/products/relai-agent-eval-loop",
-        "description": "RELAI 发布 Agent Eval Loop，用于智能体评估。",
-        "detail": "RELAI 推出了 Agent Eval Loop 工具，旨在为 AI 智能体提供评估循环机制。该工具可能帮助开发者更系统地测试和优化智能体性能。",
-        "tag": "工具与生态",
-        "sort_score": 50,
-        "source": "Product Hunt"
-      },
-      {
-        "title": "Mistral 发布 Clipstral 模型",
-        "link": "https://www.producthunt.com/products/mistral-7b",
-        "description": "Mistral 推出名为 Clipstral 的新模型。",
-        "detail": "Mistral 发布了 Clipstral 模型，具体细节尚未明确。该发布可能涉及多模态或剪辑相关能力，值得关注。",
-        "tag": "模型发布",
-        "sort_score": 75,
-        "source": "Product Hunt"
-      },
-      {
-        "title": "Responsly AI 产品发布",
-        "link": "https://www.producthunt.com/products/responsly-ai",
-        "description": "Responsly AI 推出新产品。",
-        "detail": "Responsly AI 发布了其产品，具体功能未详细说明。该动态属于 AI 应用生态中的新工具。",
-        "tag": "工具与生态",
-        "sort_score": 30,
-        "source": "Product Hunt"
-      },
-      {
-        "title": "AdLab AI 产品发布",
-        "link": "https://www.producthunt.com/products/adlab-ai",
-        "description": "AdLab AI 推出新产品。",
-        "detail": "AdLab AI 发布了其产品，具体细节未披露。该动态属于 AI 广告或营销工具领域的新进展。",
-        "tag": "工具与生态",
-        "sort_score": 30,
-        "source": "Product Hunt"
-      },
-      {
-        "title": "游戏怪兽“闪身步”动画制作技术解析",
-        "link": "https://www.qbitai.com/2026/12/514272.html",
-        "description": "文章介绍游戏中怪兽角色动画制作的技术流程。",
-        "detail": "文章详细解析了让游戏中的怪兽角色跳出“闪身步”动画的制作步骤，指出技术红利正在向建模之外的制作链条扩散。这反映了 AI 技术在游戏动画制作中的深入应用。",
-        "tag": "工具与生态",
-        "sort_score": 45,
-        "source": "量子位"
-      },
-      {
-        "title": "小米自动驾驶大模型 DriveFoundry 技术报告解读",
-        "link": "https://www.qbitai.com/2026/12/514239.html",
-        "description": "深入解读小米自驾团队最新技术报告，探讨自动驾驶大模型六大问题。",
-        "detail": "文章深入解读了小米自动驾驶团队发布的最新技报 DriveFoundry，围绕自动驾驶大模型的六个关键问题展开分析。报告强调车上决策与车下模型修改可沿同一条记录追溯，体现了工程化思路。",
-        "tag": "行业动态",
-        "sort_score": 70,
-        "source": "量子位"
-      },
-      {
-        "title": "阶跃星辰发布旗舰模型 Step 5，1T 以下全球第一",
-        "link": "https://www.qbitai.com/2026/12/514193.html",
-        "description": "阶跃发布 Step 5 模型，号称1T以下全球最强，5元生成宣传片。",
-        "detail": "阶跃星辰发布全新旗舰模型 Step 5，宣称在1T参数以下规模中全球第一。该模型能用更少 Token 实现更强智能，并以5元成本直出《饥饿游戏》宣传片，展示了高效能特点。",
-        "tag": "模型发布",
-        "sort_score": 95,
-        "source": "量子位"
-      },
-      {
-        "title": "百度开源新模型：将 GPT-6.2 级视觉能力塞进0.5B模型",
-        "link": "https://www.qbitai.com/2026/12/514133.html",
-        "description": "百度开源0.5B模型，具备梗图、论文、CAD工程图重绘能力。",
-        "detail": "百度开源了一款0.5B参数的新模型，号称将 GPT-6.2 级别的视觉能力压缩至小模型。该模型能重绘梗图、论文和 CAD 工程图，并支持拆解修改，展示了小模型的高效多模态能力。",
-        "tag": "模型发布",
-        "sort_score": 90,
-        "source": "量子位"
-      },
-      {
-        "title": "B站推出 AI 开源先锋计划，亿级流量扶持开发者",
-        "link": "https://www.qbitai.com/2026/12/514127.html",
-        "description": "B站宣布 AI 开源先锋计划，提供亿级流量与生态资源。",
-        "detail": "12月1日，哔哩哔哩宣布推出 AI 开源先锋计划，面向 AI 开发者与研究员提供亿级流量和生态资源专项扶持。GitHub 万星开发者批量入驻，显示 B站加码 AI 开发者生态建设。",
-        "tag": "公司动态",
-        "sort_score": 65,
-        "source": "量子位"
-      },
-      {
-        "title": "Anthropic 内部模型连发4篇论文，385个定理通过 Lean 验证",
-        "link": "https://www.qbitai.com/2026/12/514115.html",
-        "description": "Claude 内部模型在密码学领域取得突破，385个定理全部通过 Lean 验证。",
-        "detail": "Anthropic 内部模型连续发表4篇论文，针对后量子密码学取得突破，385个定理全部通过 Lean 形式化验证。该进展并非针对传闻中的 RSA/ECC 问题，而是瞄准更前沿的密码学领域。",
-        "tag": "行业动态",
-        "sort_score": 85,
-        "source": "量子位"
-      },
-      {
-        "title": "亿脑万象工业大模型在联合国全球首发",
-        "link": "https://www.qbitai.com/2026/12/514071.html",
-        "description": "亿脑万象工业大模型全球首发，推动物理 AI 进入车间。",
-        "detail": "亿脑万象工业大模型在联合国全球首发，旨在让物理 AI 走进车间。当大模型开始理解材料、结构与工艺，制造业的下一幕正在开场，展示了 AI 与工业深度融合的趋势。",
+        "title": "CellGemma：预测细胞反应以加速癌症研究",
+        "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+        "description": "CellGemma 模型通过预测细胞反应来帮助加速癌症研究。",
+        "detail": "CellGemma 是一个新模型，能够预测细胞对多种刺激的反应，旨在加速癌症研究。该模型可能为生物医学研究提供新的工具。",
         "tag": "模型发布",
         "sort_score": 80,
-        "source": "量子位"
-      },
-      {
-        "title": "自变量具身黑客松展示机器人煮饺子、求签卜卦",
-        "link": "https://www.qbitai.com/2026/12/514038.html",
-        "description": "自变量举办具身智能黑客松，机器人完成煮饺子等复杂任务。",
-        "detail": "自变量举办的具身智能黑客松展示了机器人煮饺子、求签卜卦等超前应用。活动强调不必从头训练模型，反映了具身智能领域快速原型开发的新范式。",
-        "tag": "Agent 进展",
-        "sort_score": 70,
-        "source": "量子位"
-      },
-      {
-        "title": "AI 游戏狂飙后，武汉游戏工业呈现新方向",
-        "link": "https://www.qbitai.com/2026/12/514008.html",
-        "description": "文章探讨 AI 游戏热潮后游戏工业的新方向，全球研究关注游戏。",
-        "detail": "文章指出在 AI 游戏狂飙之后，武汉的游戏工业展现出新的发展方向。全球 AI 前沿研究再次将目光投向游戏，视其为 AI 技术的重要试验场和应用场景。",
-        "tag": "行业动态",
-        "sort_score": 55,
-        "source": "量子位"
-      },
-      {
-        "title": "B站 AI 开源先锋计划：亿级流量扶持 AI 开发者",
-        "link": "https://aiera.com.cn/2026/12/01/other/admin/126042/github%e4%b8%87%e6%98%9f%e5%bc%80%e5%8f%91%e8%80%85%e6%89%b9%e9%87%8f%e5%85%a5%e9%a9%bb%ef%bc%8cb%e7%ab%99%e5%8a%a0%e7%a0%81%e4%ba%bf%e7%ba%a7%e6%b5%81%e9%87%8f%e6%89%b6%e6%8c%81ai%e5%bc%80%e5%8f%91/",
-        "description": "B站推出 AI 开源先锋计划，提供亿级流量与生态资源扶持。",
-        "detail": "12月1日，哔哩哔哩宣布推出 AI 开源先锋计划，面向 AI 开发者与研究员提供亿级流量和生态资源专项扶持。程序员阿江-Relakkes、Jack-C 等万星开发者已批量入驻。",
-        "tag": "公司动态",
-        "sort_score": 65,
-        "source": "新智元"
-      },
-      {
-        "title": "全球21位密码学泰斗警告50年加密防线告急",
-        "link": "https://aiera.com.cn/2026/12/01/other/admin/126039/%e5%85%a8%e7%90%8321%e4%bd%8d%e5%af%86%e7%a0%81%e5%ad%a6%e6%b3%b0%e6%96%97%e5%87%ba%e5%8a%a8%ef%bc%8c50%e5%b9%b4%e5%8a%a0%e5%af%86%e9%98%b2%e7%ba%bf%e5%91%8a%e6%80%a5%ef%bc%81%e8%bf%9e%e9%a9%ac/",
-        "description": "Anthropic 工程师引发密码学事件审查，21位泰斗警告加密防线危机。",
-        "detail": "Anthropic 工程师 Steve Weis 在 X 上发布“密码学事件审查组”网址，引发全球21位密码学泰斗关注。专家警告50年加密防线可能告急，连马斯克也对此表示关注。",
-        "tag": "行业动态",
-        "sort_score": 80,
-        "source": "新智元"
-      },
-      {
-        "title": "AI 九天内再破全实域广义黎曼猜想，00后华人带队开辟新路",
-        "link": "https://aiera.com.cn/2026/12/01/other/admin/126013/%e4%bb%85%e9%9a%949%e5%a4%a9%ef%bc%8cai%e5%86%8d%e7%a0%b4%e5%85%a8%e5%ae%9e%e5%9f%9f%e5%b9%bf%e4%b9%89%e9%bb%8e%e6%9b%bc%e7%8c%9c%e6%83%b3%ef%bc%8100%e5%90%8e%e5%8d%8e%e4%ba%ba%e5%b8%a6%e9%98%9f/",
-        "description": "00后华人洪乐潼创立的 Axiom 团队用 AI 再破黎曼猜想相关难题。",
-        "detail": "仅隔九天，AI 再次突破全实域广义黎曼猜想。00后广州女生、摩根数学奖得主洪乐潼创立的 AI 数学团队 Axiom 连发两弹，为这一菲奖级难题开辟了新路径。",
-        "tag": "行业动态",
-        "sort_score": 85,
-        "source": "新智元"
-      },
-      {
-        "title": "中国黑马发布“真”物理世界模拟器，挑战谷歌 Genie 4",
-        "link": "https://aiera.com.cn/2026/12/01/other/admin/125992/%e6%89%93%e7%a9%bf%e8%b0%b7%e6%ad%8cgenie-4%ef%bc%81%e6%88%90%e7%ab%8b4%e4%b8%aa%e6%9c%88%e7%9a%84%e4%b8%ad%e5%9b%bd%e9%bb%91%e9%a9%ac%e4%ba%ae%e5%87%ba%e3%80%8c%e7%9c%9f%e3%80%8d%e7%89%a9%e7%90%86/",
-        "description": "成立4个月的中国团队推出物理世界模拟器，性能比肩谷歌 Genie 4。",
-        "detail": "一家成立仅4个月的中国黑马公司发布了“真”物理世界模拟器，号称打穿谷歌 Genie 4。演示显示模型能根据起始画面和机械臂动作推演真实物理交互，与真机实拍难以区分。",
-        "tag": "模型发布",
-        "sort_score": 85,
-        "source": "新智元"
+        "source": "DeepMind Blog"
       }
     ]
   },
