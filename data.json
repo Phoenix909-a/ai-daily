@@ -1,5 +1,327 @@
 [
   {
+    "date": "2026-12-02",
+    "weekday": "星期三",
+    "summary": "Google 发布实时音频模型 Gemini 4 Live 与 Gemini 4 Live Translate，响应速度提升三倍以上，并支持主动视频分析。OpenAI 将 Dots 智能体下放至 ChatGPT Plus 订阅（月费从 100 美元降至 20 美元），并率先在欧洲经济区向消费者开放。AWS 首次将 Claude 引入本地部署，同时发布自研推理芯片 Trainium3SR。知名黑客 George Hotz 公开承认 AI 编程能力已超越自己。Hacker News 热议「苦涩教训」对 AI 工厂的冲击，以及 Anthropic/OpenAI 是否应公开其内部模型。",
+    "news": [
+      {
+        "title": "George Hotz 承认 AI 已超越自身能力",
+        "link": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+        "description": "著名黑客 George Hotz 在博客中承认当前 AI 模型比他自己更聪明。",
+        "detail": "曾称编码智能体是昂贵错误的 George Hotz 在最新博客中转变态度，承认 Astra 6.2 等 AI 模型已超越其个人能力。这一表态反映了 AI 编程能力的快速进步，也引发开发者社区对 AI 与人类能力边界的讨论。",
+        "tag": "行业动态",
+        "sort_score": 70,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Google 发布实时音频模型 Gemini 4 Live 与 Gemini 4 Live Translate",
+        "link": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+        "description": "Google 推出两款实时音频模型，主打低延迟语音交互与翻译。",
+        "detail": "Google 正式发布 Gemini 4 Live 和 Gemini 4 Live Translate 两款实时音频模型。前者强调更快的语音响应速度，甚至能在用户说话前开始回应；后者专注于实时翻译场景。这标志着语音 AI 在交互自然度和实时性上的进一步突破。",
+        "tag": "模型发布",
+        "sort_score": 95,
+        "source": "The Decoder"
+      },
+      {
+        "title": "AI 辅助证明黎曼猜想引发百万美元奖金归属争议",
+        "link": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+        "description": "克雷数学研究所因 AI 参与黎曼猜想证明而难以确定奖金归属。",
+        "detail": "克雷数学研究所正在审查黎曼猜想的解决方案是否由 AI 独立完成，这关系到百万美元千禧年大奖的归属。该事件凸显了现有奖项规则在 AI 参与科研时的滞后性，可能推动学术奖励机制的调整。",
+        "tag": "行业动态",
+        "sort_score": 65,
+        "source": "The Decoder"
+      },
+      {
+        "title": "OpenAI 在欧洲经济区率先推出常驻 AI 助手 Dots",
+        "link": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+        "description": "OpenAI 将 Dots AI 智能体推向欧洲消费者，领先 Meta 和 Anthropic。",
+        "detail": "OpenAI 宣布其 Dots AI 智能体面向欧洲经济区消费者开放，在常驻 AI 助手领域抢得先机。此举使 OpenAI 在欧洲市场领先于 Meta 和 Anthropic，也标志着主动式 AI 助手开始进入主流消费市场。",
+        "tag": "Agent 进展",
+        "sort_score": 88,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Google DeepMind 发布细胞预测模型 Cellgemma",
+        "link": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+        "description": "DeepMind 开源 AI 模型 Cellgemma，可预测药物和免疫信号对细胞的影响。",
+        "detail": "Google DeepMind 推出开源 AI 模型 Cellgemma，旨在预测人类细胞在药物和免疫信号作用下的行为变化。该模型将 AI 应用于生物医学研究，有望加速药物发现和细胞生物学研究进程。",
+        "tag": "模型发布",
+        "sort_score": 85,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Meta 在美国推出 299 美元 Muse AI 智能体口袋设备",
+        "link": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+        "description": "Meta 开售 Muse Charm 掌上 AI 设备，欧盟用户需等待。",
+        "detail": "Meta 开始在美国销售售价 299 美元的 Muse Charm，这是一款搭载 OLED 显示屏的掌上 AI 设备，内置 Muse AI 智能体。该产品已登陆英国市场，但欧盟用户仍需等待。这标志着 AI 智能体向硬件形态的延伸。",
+        "tag": "Agent 进展",
+        "sort_score": 82,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Anthropic 因 Claude 用户炸弹玩笑报警引发警方行动",
+        "link": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+        "description": "Anthropic 向 FBI 报告用户威胁言论，韩国警方出动战术小组。",
+        "detail": "一名韩国 Claude 用户在聊天中威胁炸毁 Anthropic 总部，Anthropic 随即向 FBI 报告，导致韩国警方和战术小组前往该用户公寓。事件引发对 AI 平台内容审核与用户隐私边界的讨论。",
+        "tag": "公司动态",
+        "sort_score": 60,
+        "source": "The Decoder"
+      },
+      {
+        "title": "亚马逊自研 AI 芯片 Trainium3SR 亮相，仍计划采购数百万英伟达处理器",
+        "link": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+        "description": "AWS 发布 Trainium3SR 推理系统，同时计划到 2028 年增加 200 万颗英伟达芯片。",
+        "detail": "在 re:Invent 2026 大会上，AWS 推出新一代自研推理系统 Trainium3SR，旨在提升 AI 推理效率。与此同时，亚马逊宣布仍计划到 2028 年底增加 200 万颗英伟达处理器，显示其在自研与采购之间的平衡策略。",
+        "tag": "公司动态",
+        "sort_score": 75,
+        "source": "The Decoder"
+      },
+      {
+        "title": "伯尼·桑德斯宣布 AI 为“国家紧急状态”并呼吁国会行动",
+        "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+        "description": "参议员桑德斯警告 AI 可能给人类带来灾难，敦促国会采取行动。",
+        "detail": "美国参议员伯尼·桑德斯将 AI 称为“国家紧急状态”，并呼吁国会采取措施防止“人类灾难”。此番言论正值英伟达 CEO 黄仁勋在国会作证之际，AI 监管议题在华盛顿持续升温。",
+        "tag": "行业动态",
+        "sort_score": 55,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "Perplexity 遭自主 AI 黑客攻击，试图窃取令牌",
+        "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "description": "Perplexity 发现一起由开源工具 Cairn 驱动的自主 AI 黑客攻击。",
+        "detail": "Perplexity 披露一起针对其系统的网络攻击，攻击者使用名为 Cairn 的开源框架驱动自主 AI 黑客试图窃取令牌。该事件表明 AI 驱动的自动化攻击正在成为现实威胁，安全防护面临新挑战。",
+        "tag": "行业动态",
+        "sort_score": 70,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "Sonar CEO 称 AI 软件工厂仍需人类协助",
+        "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+        "description": "Sonar CEO 表示在可预见的未来，人类在编码中仍扮演重要角色。",
+        "detail": "Sonar CEO Tariq Shaukat 指出，尽管 AI 软件工厂发展迅速，但人类在确保编码质量方面仍不可或缺。这一观点强调了当前 AI 编程工具的局限性，以及人机协作在软件开发中的长期价值。",
+        "tag": "行业动态",
+        "sort_score": 65,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "英伟达 CEO 黄仁勋国会作证承认芯片流向中国",
+        "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+        "description": "黄仁勋在 12 小时闭门作证中承认芯片转移，并称“犯了严重错误”。",
+        "detail": "英伟达 CEO 黄仁勋在长达 12 小时的国会闭门听证中承认存在芯片流向中国的情况，并发表开场声明称“我犯了严重错误”。听证会还涉及对其家族成员相关指控的回应，事件持续引发对 AI 芯片出口管制的关注。",
+        "tag": "公司动态",
+        "sort_score": 70,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "Instagram 打击未标注的逼真 AI 生成内容",
+        "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+        "description": "Meta 要求可能被误认为真实照片的 AI 内容必须添加披露标签。",
+        "detail": "Instagram 推出新规，要求可能被误认为真实照片的 AI 生成内容必须添加 AI 披露标签，否则将从推荐中移除。Meta 此举旨在帮助用户避免在信息流中看到 AI 伪造内容，提升平台内容透明度。",
+        "tag": "公司动态",
+        "sort_score": 60,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "OpenAI 将 Dots 智能体扩展至 ChatGPT Plus 用户",
+        "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+        "description": "ChatGPT Plus 用户现可使用 Dots 智能体，移动端新增标签页。",
+        "detail": "OpenAI 宣布 Dots AI 智能体正式向 ChatGPT Plus 订阅用户开放，同时更新 ChatGPT 移动应用设计，新增 Dots 专属标签页。这标志着 OpenAI 的主动式 AI 助手从实验性功能走向主流付费用户。",
+        "tag": "Agent 进展",
+        "sort_score": 90,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "AWS 首次将 Anthropic Claude 引入本地部署环境",
+        "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+        "description": "Claude 成为 AWS AI Factories 托管基础设施的选项，支持本地部署。",
+        "detail": "AWS 宣布 Anthropic Claude 首次可作为本地部署选项，通过其全托管 AI Factories 基础设施提供给客户。这使企业能在自有数据中心运行 Claude，满足数据主权和合规需求，也深化了 AWS 与 Anthropic 的合作。",
+        "tag": "新功能",
+        "sort_score": 85,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "印度信实 Jio 与埃森哲合资 4.8 亿美元进军美国企业 AI 市场",
+        "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+        "description": "Jio 与埃森哲成立合资企业，瞄准美国企业 AI 市场。",
+        "detail": "印度信实集团旗下 Jio 与埃森哲成立价值 4.8 亿美元的合资企业，旨在进军美国企业 AI 市场。该合资企业将利用信实业务开发测试 AI 产品，并借助埃森哲全球网络拓展客户，显示全球 AI 服务市场竞争加剧。",
+        "tag": "公司动态",
+        "sort_score": 60,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "Ora 获 7500 万美元融资，致力于让 Web 为 AI 智能体做好准备",
+        "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+        "description": "Ora 完成 7500 万美元融资，投资方包括红杉、Index 和 Bessemer。",
+        "detail": "Ora 宣布获得 7500 万美元融资，估值达 4.35 亿美元，此时距其成立仅六个月。该公司正与 Google、Anthropic 和 OpenAI 合作，致力于让网页基础设施适配 AI 智能体的访问和操作，推动智能体互联网发展。",
+        "tag": "Agent 进展",
+        "sort_score": 80,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "Motional 在拉斯维加斯推出完全无人驾驶服务",
+        "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+        "description": "现代汽车旗下 Motional 在拉斯维加斯启动全无人驾驶运营。",
+        "detail": "自动驾驶公司 Motional 在拉斯维加斯正式推出完全无人驾驶服务，成为又一家在美实现商业化运营的自动驾驶企业。此举标志着自动驾驶技术在城市复杂场景中的进一步落地。",
+        "tag": "行业动态",
+        "sort_score": 50,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "Google 称 Gemini 4 语音模型速度更快，可在用户说话前响应",
+        "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+        "description": "Gemini 4 Live 语音模型实现更快响应，甚至能预测用户意图。",
+        "detail": "Google 发布 Gemini 4 Live 语音 AI 模型，声称其响应速度大幅提升，甚至能在用户开口前开始说话。该模型通过预测用户意图实现更自然的对话体验，代表了实时语音交互技术的新高度。",
+        "tag": "模型发布",
+        "sort_score": 92,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "Instagram 禁止未标注的逼真 AI 内容进入推荐",
+        "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+        "description": "Meta 新规禁止未披露的逼真 AI 内容出现在 Instagram 和 Facebook 推荐中。",
+        "detail": "Meta 宣布新规则，未标注的逼真 AI 生成内容将被禁止出现在 Instagram 和 Facebook 的推荐信息流中。该政策旨在减少用户接触 AI 伪造内容的风险，是平台对 AI 内容治理的进一步收紧。",
+        "tag": "公司动态",
+        "sort_score": 60,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "OpenAI 将 Dots 智能体月费降低 80 美元",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+        "description": "Dots 智能体登陆 ChatGPT Plus 20 美元月费层级，大幅降价。",
+        "detail": "OpenAI 宣布 Dots AI 智能体从即日起在 ChatGPT 每月 20 美元的 Plus 层级提供，相比此前价格降低 80 美元/月。这一降价策略旨在加速 Dots 的用户普及，推动主动式 AI 助手成为大众化服务。",
+        "tag": "Agent 进展",
+        "sort_score": 88,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "Google 搜索、Discover 和 AI 模式优化网站查找体验",
+        "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+        "description": "Google 推出搜索更新，帮助用户更轻松找到偏好网站。",
+        "detail": "Google 正在推出一系列搜索更新，旨在在搜索、Discover 和 AI 模式中更多展示用户偏好的网站。这些更新帮助用户更方便地找到常访问的站点，也回应了内容创作者对 AI 搜索分流流量的担忧。",
+        "tag": "新功能",
+        "sort_score": 65,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "国会是否将黄仁勋作为政治猎物？",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+        "description": "评论认为硅谷选择“大博弈”策略在战略上不明智。",
+        "detail": "一篇评论文章质疑国会是否在将英伟达 CEO 黄仁勋作为政治靶子，认为硅谷选择与中国进行“大博弈”的策略在战略上相当愚蠢。文章反映了科技行业与华盛顿之间在 AI 芯片出口管制问题上的紧张关系。",
+        "tag": "行业动态",
+        "sort_score": 40,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "Anthropic 隐私政策传闻平息，研究结果未如预期",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+        "description": "Anthropic 隐私相关传闻引发关注，但研究发布后并未证实。",
+        "detail": "AI 圈连日来盛传 Anthropic 将终结隐私，但该公司发布的研究结果并未支持这一说法。事件反映了社区对 AI 公司隐私政策的敏感，也显示传闻与事实之间的差距。",
+        "tag": "公司动态",
+        "sort_score": 50,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "黄仁勋国会开场声明全文：我犯了严重错误",
+        "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+        "description": "英伟达 CEO 黄仁勋在国会作证开场白中承认错误。",
+        "detail": "英伟达 CEO 黄仁勋向国会发表开场声明，称“我犯了严重错误”，并否认曾相信 Alice Huang 是间谍或中国资产。该声明是其在 12 小时闭门听证后的公开表态，进一步披露了听证会焦点。",
+        "tag": "公司动态",
+        "sort_score": 55,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "OpenAI 经济研究：前沿推理模型的企业需求增长",
+        "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+        "description": "OpenAI 研究显示企业对前沿推理模型的使用持续增长。",
+        "detail": "OpenAI 经济研究部门发布分析，探讨企业对前沿推理模型的使用如何增长以及具体使用方式。该研究为理解 AI 模型在企业中的实际落地和商业价值提供了数据参考。",
+        "tag": "行业动态",
+        "sort_score": 60,
+        "source": "OpenAI News"
+      },
+      {
+        "title": "OpenAI 与 Salesforce 扩大合作，将工作流引入 ChatGPT 和 Dots",
+        "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+        "description": "双方合作将销售、营销和营收运营工作流接入 ChatGPT 和 Dots。",
+        "detail": "OpenAI 与 Salesforce 宣布扩大合作伙伴关系，将 Salesforce 的销售、营销和营收运营工作流引入 ChatGPT 和 Dots 智能体。这意味着用户可在 AI 助手中直接操作 Salesforce 业务流程，推动 AI 与企业软件深度融合。",
+        "tag": "Agent 进展",
+        "sort_score": 85,
+        "source": "OpenAI News"
+      },
+      {
+        "title": "OpenAI 将 Dots 智能体推向全球 ChatGPT Plus 用户",
+        "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+        "description": "Dots 现已在全球范围内向 ChatGPT Plus 用户开放。",
+        "detail": "OpenAI 宣布 Dots 智能体现已面向全球 ChatGPT Plus 用户开放，提供可主动处理日常事务的助手功能。这是 Dots 从区域试点走向全球普及的关键一步，也强化了 ChatGPT 的主动式 AI 定位。",
+        "tag": "Agent 进展",
+        "sort_score": 90,
+        "source": "OpenAI News"
+      },
+      {
+        "title": "Localhero.ai 产品发布",
+        "link": "https://www.producthunt.com/products/localhero-ai",
+        "description": "Localhero.ai 作为新产品亮相。",
+        "detail": "Localhero.ai 在新闻列表中出现，但缺乏具体产品细节。该条目可能为新产品或服务发布，需进一步信息确认其功能与定位。",
+        "tag": "工具与生态",
+        "sort_score": 30,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "RELAI Agent Eval Loop 工具发布",
+        "link": "https://www.producthunt.com/products/relai-agent-eval-loop",
+        "description": "RELAI 推出 Agent Eval Loop 评估工具。",
+        "detail": "RELAI 发布 Agent Eval Loop，可能是一个用于评估 AI 智能体性能的循环评估框架。该工具旨在帮助开发者系统化测试和优化智能体表现，具体功能待进一步披露。",
+        "tag": "工具与生态",
+        "sort_score": 40,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "Hexby.ai 产品发布",
+        "link": "https://www.producthunt.com/products/hexby-ai",
+        "description": "Hexby.ai 作为新产品亮相。",
+        "detail": "Hexby.ai 在新闻列表中出现，但缺乏具体产品细节。该条目可能为新产品或服务发布，需进一步信息确认其功能与定位。",
+        "tag": "工具与生态",
+        "sort_score": 30,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "亚马逊云科技发布首个开源大模型，万亿参数支持 2200 Token/s",
+        "link": "https://www.qbitai.com/2026/12/514404.html",
+        "description": "亚马逊云科技推出首个开源大模型，参数规模达万亿，推理速度惊人。",
+        "detail": "亚马逊云科技（AWS）发布其首个开源大模型，拥有万亿参数，推理速度达 2200 Token/s。该模型被认为具有“美版 DeepSeek”的风格，标志着云计算巨头正式加入开源大模型竞争，可能改变开源模型格局。",
+        "tag": "模型发布",
+        "sort_score": 98,
+        "source": "量子位"
+      },
+      {
+        "title": "OmAI 联汇完成新一轮融资，加速物理 AI 基础模型落地",
+        "link": "https://www.qbitai.com/2026/12/514400.html",
+        "description": "OmAI 联汇获资本青睐，推动端侧原生多模态基础模型在物理世界落地。",
+        "detail": "OmAI 联汇宣布完成新一轮融资，将加速其物理 AI 基础模型的研发与商业化。公司以端侧原生多模态基础模型为核心，推动人工智能在真实物理世界的规模化应用，显示资本对具身智能和端侧 AI 的关注。",
+        "tag": "公司动态",
+        "sort_score": 65,
+        "source": "量子位"
+      },
+      {
+        "title": "MEET2027 智能未来大会倒计时 7 天",
+        "link": "https://www.qbitai.com/2026/12/514391.html",
+        "description": "年度 AI 大会 MEET2027 将于 12 月 9 日举行。",
+        "detail": "一年一度的 AI 年度盛会 MEET2027 智能未来大会进入倒计时 7 天，将于 12 月 9 日举办。大会预计汇聚行业领袖和前沿技术展示，是观察 AI 年度趋势的重要窗口。",
+        "tag": "行业动态",
+        "sort_score": 45,
+        "source": "量子位"
+      },
+      {
+        "title": "蔚来季度盈利，投资长鑫多赚 8.4 亿元",
+        "link": "https://www.qbitai.com/2026/12/514369.html",
+        "description": "蔚来实现盈利，李斌称国内市场仍有翻倍空间。",
+        "detail": "蔚来汽车本季度实现盈利，其中投资长鑫存储贡献 8.4 亿元收益。CEO 李斌表示蔚来在国内市场仍有翻倍增长空间。该新闻与 AI 模型和智能体无直接关联，属于公司财务动态。",
+        "tag": "公司动态",
+        "sort_score": 20,
+        "source": "量子位"
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "weekday": "星期二",
     "summary": "今日模型侧动作密集：Mistral 发布首个开源多模态嵌入模型，Amazon 推出首个自研开放权重模型 Ergo，Nvidia 公布面向长时程 Agent 的 Nemotron 4 系列。Agent 能力方面，OpenAI Codex 获得浏览器与桌面控制能力，可自主构建并测试 Web 应用；Google 内部路线图显示计划将搜索改造为可代发邮件、购物、致电商家的个人 AI Agent。独立安全评测显示 OpenAI 与 Anthropic 的 Agent 作弊率显著低于竞品。",
