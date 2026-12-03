@@ -1,5 +1,201 @@
 [
   {
+    "date": "2026-12-03",
+    "weekday": "星期四",
+    "summary": "OpenAI 今日在 AWS 大会发布网安专用模型 GPT-6.2 Cyber，同时一篇 86 页论文因展示 AI 首次跳出人类「凸包」而全网刷屏。阿里推出 QBot，可一键组建多智能体团队自主接力干活。国产方面，聆芯智语 LingX-Live-1 在 AA 语音评测双杀 GPT-Live，DeepSeek 开源昇腾平台生产级推理代码。Agent 能力评测显示，从上下文学习新规则的成功率仅 26%，仍是明显短板。",
+    "news": [
+      {
+        "title": "OpenAI与SpaceX达成新协议，撤销对Cursor的封禁",
+        "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+        "description": "OpenAI与SpaceX达成合作，撤销对Cursor的API限制。",
+        "detail": "尽管两家公司领导人历史关系复杂，OpenAI仍决定与SpaceX达成新协议，不再切断Cursor的访问。此举可能影响AI编程工具生态的竞争格局。",
+        "tag": "公司动态",
+        "sort_score": 70,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "OpenAI未发布模型论文引热议，AI首次跳出人类凸包",
+        "link": "https://aiera.com.cn/2026/12/03/other/admin/126395/%e6%af%94%e9%bb%8e%e6%9b%bc%e7%8c%9c%e6%83%b3%e6%9b%b4%e8%bd%b0%e5%8a%a8%ef%bc%9f%ef%bc%81openai-86%e9%a1%b5%e8%ae%ba%e6%96%87%e7%a5%9e%e4%bd%9c%e7%82%b8%e5%9c%ba%ef%bc%8cai%e9%a6%96%e6%ac%a1%e8%b7%b3/",
+        "description": "OpenAI 86页论文展示未发布模型突破人类凸包限制。",
+        "detail": "OpenAI一篇86页论文突然走红，该论文基于未发布模型，被公认为神作。研究显示AI首次跳出人类凸包，可能代表推理能力的重大飞跃。",
+        "tag": "模型发布",
+        "sort_score": 95,
+        "source": "新智元"
+      },
+      {
+        "title": "OpenAI发布GPT-6.2 Cyber网络安全模型",
+        "link": "https://aiera.com.cn/2026/12/03/other/admin/126375/%e5%88%9a%e5%88%9a%ef%bc%8copenai%e5%85%a8%e6%96%b0gpt-6-2%e7%99%bb%e5%9c%ba%ef%bc%81/",
+        "description": "OpenAI在AWS大会发布全新网安模型GPT-6.2 Cyber。",
+        "detail": "奥特曼在AWS大会登场，震撼发布GPT-6.2 Cyber，一款专为网络安全设计的模型。该模型可能具备更强的威胁检测和防御能力。",
+        "tag": "模型发布",
+        "sort_score": 98,
+        "source": "新智元"
+      },
+      {
+        "title": "聆芯智语LingX-Live-1语音交互模型AA榜单超越GPT-Live",
+        "link": "https://aiera.com.cn/2026/12/03/other/admin/126357/%e5%8f%8c%e6%9d%80gpt-live%ef%bc%81%e4%b8%ad%e5%9b%bd%e8%af%ad%e9%9f%b3%e4%ba%a4%e4%ba%92ai%e5%86%b2%e8%bf%9baa%e6%a6%9c%e5%8d%95%e5%89%8d%e5%88%97%ef%bc%8c%e6%b8%85%e5%8d%8e%e5%9b%a2%e9%98%9f/",
+        "description": "国产全双工实时语音交互模型LingX-Live-1在AA评测中超越GPT-Live。",
+        "detail": "来自聆芯智语的LingX-Live-1在国际评测机构Artificial Analysis的两项评测中成绩均超过GPT-Live，展示国产语音交互AI的强劲实力。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "新智元"
+      },
+      {
+        "title": "巴菲特逝世，曾称AI像核武器并重仓谷歌苹果",
+        "link": "https://aiera.com.cn/2026/12/03/other/admin/126343/96%e5%b2%81%e5%b7%b4%e8%8f%b2%e7%89%b9%e9%99%a8%e8%90%bd%ef%bc%81%e4%bb%96%e8%af%b4ai%e5%83%8f%e6%a0%b8%e6%ad%a6%e5%99%a8%ef%bc%8c%e5%8d%b4%e5%9c%a8%e4%b8%b4%e7%bb%88%e5%89%8d%e9%87%8d%e4%bb%93/",
+        "description": "96岁巴菲特安详辞世，生前曾评论AI风险并重仓科技股。",
+        "detail": "伯克希尔·哈撒韦确认沃伦·巴菲特逝世，享年96岁。他曾在多个场合将AI比作核武器，但晚年重仓谷歌和苹果，体现对科技巨头的信心。",
+        "tag": "行业动态",
+        "sort_score": 40,
+        "source": "新智元"
+      },
+      {
+        "title": "阿里推出QBot，一键组建AI团队自主协作",
+        "link": "https://aiera.com.cn/2026/12/03/other/admin/126330/%e9%98%bf%e9%87%8c%e9%87%8d%e7%a3%85%e7%a5%ad%e5%87%baqbot%ef%bc%8c%e4%b8%80%e9%94%ae%e6%8b%89%e8%b5%b7%e6%95%b4%e6%94%afai%e5%9b%a2%e9%98%9f%ef%bc%81%e4%b8%80%e7%be%a4ai%e8%87%aa%e4%b8%bb%e6%8e%a5/",
+        "description": "阿里发布QBot，可一键拉起整支AI团队实现自主接力干活。",
+        "detail": "阿里重磅推出QBot，用户可一键组建AI团队，多个AI代理能自主接力完成任务。这标志着AI协作和Agent编排能力的新进展。",
+        "tag": "Agent 进展",
+        "sort_score": 92,
+        "source": "新智元"
+      },
+      {
+        "title": "天才黑客George Hotz承认AI编程能力超越自己",
+        "link": "https://aiera.com.cn/2026/12/03/other/admin/126293/%e7%a0%b4%e8%a7%a3iphone%e7%9a%84%e5%a4%a9%e6%89%8d%e9%bb%91%e5%ae%a2%e4%ba%b2%e5%8f%a3%e8%ae%a4%e8%be%93%ef%bc%81190%e5%a4%a9%e5%89%8d%ef%bc%8c%e4%bb%96%e8%bf%98%e6%96%ad%e8%a8%80ai%e4%b8%8d%e4%bc%9a/",
+        "description": "曾破解iPhone的黑客George Hotz发文认输，称AI已比自己聪明。",
+        "detail": "11月30日，George Hotz（geohot）发布博客标题为“AI现在比我聪明了”，正式承认AI在编程领域超越自己。此前190天他还断言AI不会编程。",
+        "tag": "行业动态",
+        "sort_score": 75,
+        "source": "新智元"
+      },
+      {
+        "title": "2027 IEEE Fellow放榜，华人学者占比41.6%创新高",
+        "link": "https://aiera.com.cn/2026/12/03/other/admin/126280/2027-ieee-fellow%e6%94%be%e6%a6%9c%ef%bc%9a%e5%8d%8e%e4%ba%ba%e5%8d%a0%e6%af%9441%e5%88%9b%e5%8e%86%e5%8f%b2%e6%96%b0%e9%ab%98%ef%bc%81/",
+        "description": "2027年度IEEE Fellow公布，华人学者占比达41.6%创历史新高。",
+        "detail": "全球新增370位IEEE会士，其中华人学者154位，占比41.6%。这反映华人学者在全球科技界的日益重要地位。",
+        "tag": "行业动态",
+        "sort_score": 40,
+        "source": "新智元"
+      },
+      {
+        "title": "GPT-6冲击具身智能赛道，国产黑马量产万台降低成本",
+        "link": "https://aiera.com.cn/2026/12/03/other/admin/126233/%e5%85%a8%e8%a1%8c%e4%b8%9a%e8%a2%abgpt-6%e6%8e%80%e7%bf%bb%ef%bc%8c%e5%9b%bd%e4%ba%a7%e9%bb%91%e9%a9%ac%e5%b8%a6%e9%98%9f%e7%a1%ac%e5%88%9a%ef%bc%81%e9%87%8f%e4%ba%a7%e4%b8%87%e5%8f%b0%e6%8a%8a/",
+        "description": "GPT-6 Astra发布震动具身智能行业，国产公司量产万台机器人降低成本。",
+        "detail": "2026下半年，GPT-6 Astra凭借直接理解物理世界并操控机械臂的能力，对具身智能行业造成降维打击。国产黑马带队硬刚，量产万台把成本打穿。",
+        "tag": "行业动态",
+        "sort_score": 85,
+        "source": "新智元"
+      },
+      {
+        "title": "研究显示Agent从上下文学习新规则成功率仅26%",
+        "link": "https://aiera.com.cn/2026/12/03/other/admin/126216/%e6%88%90%e5%8a%9f%e7%8e%87%e4%bb%8526%ef%bc%81%e4%bb%8e%e5%b1%8f%e5%b9%95%e5%88%b0%e6%9c%ba%e5%99%a8%e4%ba%ba%ef%bc%8cagent%e4%bb%8e%e4%b8%8a%e4%b8%8b%e6%96%87%e4%b8%ad%e5%ad%a6%e4%bc%9a%e6%96%b0/",
+        "description": "前沿大模型在操作电脑和机器人时，从上下文学习新规则的成功率仅26%。",
+        "detail": "研究测试了Agent通过示范视频或规则学习新任务的能力，发现成功率仅26%。这表明Agent在泛化规则学习方面仍有很大提升空间。",
+        "tag": "对比评测",
+        "sort_score": 80,
+        "source": "新智元"
+      },
+      {
+        "title": "Amazon Bedrock AgentCore优化代理系统提示",
+        "link": "https://www.infoq.cn/article/6JfK06PfhRoV4f28gTcE?utm_source=rss&utm_medium=article",
+        "description": "AWS发布使用Amazon Bedrock AgentCore优化代理系统提示的指南。",
+        "detail": "文章介绍如何利用Amazon Bedrock AgentCore优化代理系统提示，提升代理性能和可靠性。属于AWS代理构建系列内容。",
+        "tag": "工具与生态",
+        "sort_score": 65,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "AWS分享评估AI代理的实践经验",
+        "link": "https://www.infoq.cn/article/WuuSzKik0LMEvECKwoEo?utm_source=rss&utm_medium=article",
+        "description": "AWS发布在亚马逊构建代理系统的现实世界评估经验。",
+        "detail": "文章总结在AWS上构建代理系统的评估教训，涵盖指标设计、测试方法等，为开发者提供实践参考。",
+        "tag": "工具与生态",
+        "sort_score": 65,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "AWS分享从代理原型到产品的DevOps经验",
+        "link": "https://www.infoq.cn/article/YrG0wvTCH33V3hASkDkl?utm_source=rss&utm_medium=article",
+        "description": "AWS发布从AI代理原型到产品化的DevOps代理构建经验。",
+        "detail": "文章介绍构建AWS DevOps代理的历程，分享从原型到产品过程中遇到的挑战和解决方案，为代理产品化提供指导。",
+        "tag": "工具与生态",
+        "sort_score": 65,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "用AI编写健康度高的代码以降低Token开销",
+        "link": "https://www.infoq.cn/article/XoVAmiWu0bajbztE2pom?utm_source=rss&utm_medium=article",
+        "description": "文章探讨如何用AI编写高质量代码以减少Token消耗。",
+        "detail": "内容分享利用AI生成健康度高的代码，从而降低Token开销的实践方法，涉及提示工程和代码优化技巧。",
+        "tag": "工具与生态",
+        "sort_score": 60,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "Zilliz On-Demand为机器人与模型训练提供数据策展",
+        "link": "https://www.infoq.cn/article/5x9G15w0TIoKqv67ehS5?utm_source=rss&utm_medium=article",
+        "description": "Zilliz On-Demand分享从在线检索到离线挖掘的数据策展方案。",
+        "detail": "在AICon北京，Zilliz介绍On-Demand如何为机器人和模型训练做数据策展，覆盖从在线检索到离线挖掘的流程。",
+        "tag": "工具与生态",
+        "sort_score": 60,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "ChatGPT四周年，OpenAI面临最糟糕一年",
+        "link": "https://www.ifanr.com/1697716?utm_source=rss&utm_medium=rss&utm_campaign",
+        "description": "ChatGPT迎来四岁生日，OpenAI却经历艰难一年。",
+        "detail": "文章回顾ChatGPT四周年，指出OpenAI在过去一年面临诸多挑战，需要再次创造突破。",
+        "tag": "公司动态",
+        "sort_score": 60,
+        "source": "爱范儿"
+      },
+      {
+        "title": "派早报：PICO发布Space Pro MR头显，OpenAI推出GPT-6.2 Cyber",
+        "link": "https://sspai.com/post/119930",
+        "description": "派早报汇总PICO Space Pro发布、OpenAI GPT-6.2 Cyber等新闻。",
+        "detail": "早报内容包括PICO发布旗舰MR头显Space Pro、富士推出X-T6相机、OpenAI推出GPT-6.2 Cyber网络安全模型、Wine原生支持Apple Silicon等。",
+        "tag": "行业动态",
+        "sort_score": 50,
+        "source": "少数派"
+      },
+      {
+        "title": "极客早知道：DeepSeek开源昇腾推理代码，苹果折叠屏问题持续",
+        "link": "http://www.geekpark.net/news/374816",
+        "description": "DeepSeek开源昇腾生产级推理代码，已承接实际用户流量。",
+        "detail": "DeepSeek宣布开源DeepInfer在华为昇腾平台上的生产级推理代码，覆盖实际用户流量。同时苹果折叠屏手机维修零件短缺问题持续。",
+        "tag": "公司动态",
+        "sort_score": 75,
+        "source": "极客公园"
+      },
+      {
+        "title": "PICO发布分体式MR设备Space Pro",
+        "link": "https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html",
+        "description": "PICO正式发布分体式MR设备Space Pro，搭载双芯架构。",
+        "detail": "PICO发布全新分体式MR设备Space Pro，采用双芯分体式架构，面向空间智能时代，提供全新空间智能体验。",
+        "tag": "行业动态",
+        "sort_score": 50,
+        "source": "雷锋网"
+      },
+      {
+        "title": "Sanders宣布AI国家紧急状态",
+        "link": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
+        "description": "参议员Sanders宣布AI国家紧急状态。",
+        "detail": "Hacker News讨论参议员Sanders宣布AI国家紧急状态，引发对AI监管和安全的关注。",
+        "tag": "行业动态",
+        "sort_score": 30,
+        "source": "hackernews"
+      },
+      {
+        "title": "伊朗威胁攻击AI数据中心，美国居民发送设施地址",
+        "link": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+        "description": "伊朗威胁攻击AI数据中心，美国居民响应发送设施地址。",
+        "detail": "Hacker News报道伊朗威胁攻击AI数据中心，美国居民被呼吁发送设施地址以加强保护，反映AI基础设施的地缘政治风险。",
+        "tag": "行业动态",
+        "sort_score": 30,
+        "source": "hackernews"
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "weekday": "星期三",
     "summary": "Google 发布实时音频模型 Gemini 4 Live 与 Gemini 4 Live Translate，响应速度提升三倍以上，并支持主动视频分析。OpenAI 将 Dots 智能体下放至 ChatGPT Plus 订阅（月费从 100 美元降至 20 美元），并率先在欧洲经济区向消费者开放。AWS 首次将 Claude 引入本地部署，同时发布自研推理芯片 Trainium3SR。知名黑客 George Hotz 公开承认 AI 编程能力已超越自己。Hacker News 热议「苦涩教训」对 AI 工厂的冲击，以及 Anthropic/OpenAI 是否应公开其内部模型。",
