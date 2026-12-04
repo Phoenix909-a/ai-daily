@@ -1,5 +1,156 @@
 [
   {
+    "date": "2026-12-04",
+    "weekday": "星期五",
+    "summary": "谷歌正式官宣 Gemini 4，同步推出两款原生实时模型 Gemini 4 Live 与 Gemini 4 Live Translate，主打低延迟实时交互。Anthropic 的 Claude 在数学领域再破世纪难题，证伪不变子空间问题。MiniMax 发布旗舰多模态模型 M4，总参数 2.74 万亿，适配国产芯片并首发 MiniMax Code。八家科技巨头联合发布加密安全警告，呼吁防范量子计算破解密码。",
+    "news": [
+      {
+        "title": "Nvidia CEO 黄仁勋在参议院听证会遭两党质疑",
+        "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+        "description": "美国参议院两党议员质疑英伟达CEO黄仁勋的可信度，就芯片政策等问题施压。",
+        "detail": "美国参议院银行委员会听证会上，两党议员对英伟达CEO黄仁勋的可信度提出质疑，并就芯片出口管制等政策问题向其施压。参议院银行委员会首席民主党议员沃伦表示，将与同僚讨论是否将黄仁勋移交司法部处理。此次听证会反映出美国政界对英伟达在AI芯片领域主导地位的担忧。",
+        "tag": "公司动态",
+        "sort_score": 70,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "沃伦称黄仁勋向国会撒谎应被起诉",
+        "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+        "description": "美国参议院银行委员会首席民主党议员沃伦指责黄仁勋向国会作伪证，并考虑提请起诉。",
+        "detail": "参议院银行委员会首席民主党议员伊丽莎白·沃伦表示，英伟达CEO黄仁勋在国会听证中撒谎，应被起诉。沃伦称将与同事讨论将黄仁勋移交司法部处理。这一表态加剧了英伟达与美国立法者之间的紧张关系。",
+        "tag": "公司动态",
+        "sort_score": 65,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "谷歌发布 Gemini 4 系列模型，推出实时模型 Gemini 4 Live 和 Live Translate",
+        "link": "https://aiera.com.cn/2026/12/04/other/admin/126607/%e8%b0%b7%e6%ad%8c%e5%85%a8%e6%96%b0gemini-4%e6%9d%a5%e4%ba%86%ef%bc%810-39%e7%a7%92%e5%8f%8d%e6%9d%80openai/",
+        "description": "谷歌正式发布 Gemini 4，同步推出两款原生实时模型，宣称0.39秒反超OpenAI。",
+        "detail": "谷歌正式官宣全新 Gemini 4 模型，并同步发布两款原生实时模型 Gemini 4 Live 和 Gemini 4 Live Translate。官方宣称新模型在响应速度上达到0.39秒，实现对OpenAI的反超。此次发布被视为谷歌在AI模型竞赛中再次加码。",
+        "tag": "模型发布",
+        "sort_score": 95,
+        "source": "新智元"
+      },
+      {
+        "title": "Anthropic 的 Claude 证伪不变子空间问题，破解近世纪数学难题",
+        "link": "https://aiera.com.cn/2026/12/04/other/admin/126589/ai%e6%94%b9%e5%86%99%e6%95%b0%e5%ad%a6%e5%8f%b2%ef%bc%81claude%e5%86%8d%e7%a0%b4%e4%b8%96%e7%ba%aa%e9%9a%be%e9%a2%98%ef%bc%8c%e8%af%81%e4%bc%aa%e4%b8%8d%e5%8f%98%e5%ad%90%e7%a9%ba%e9%97%b4%e9%97%ae/",
+        "description": "Anthropic 官方发布论文，宣布 Claude 证伪了数学中的不变子空间问题。",
+        "detail": "Anthropic 官方仓库发布一篇仅5页的论文，正式宣称 Claude 证伪了困扰数学界近一个世纪的不变子空间问题。这一成果被视为 AI 在数学研究领域的重大突破，展示了大型语言模型在高级数学推理方面的潜力。",
+        "tag": "Agent 进展",
+        "sort_score": 90,
+        "source": "新智元"
+      },
+      {
+        "title": "神秘中国模型跻身全球漏洞利用榜前七，终结美系AI半年垄断",
+        "link": "https://aiera.com.cn/2026/12/04/other/admin/126573/%e5%85%a8%e7%90%83%e5%89%8d%e4%b8%83%ef%bc%8c%e5%94%af%e4%b8%80%e4%b8%ad%e5%9b%bd%e9%9d%a2%e5%ad%94%ef%bc%81%e7%a5%9e%e7%a7%98%e3%80%8c%e6%89%ab%e5%9c%b0%e5%83%a7%e3%80%8d%e6%a8%a1%e5%9e%8b%e7%bb%88/",
+        "description": "全球硬核漏洞利用榜 ExploitGym 上，一款神秘中国模型成为唯一非美系前七选手。",
+        "detail": "在全球最硬核的漏洞利用排行榜 ExploitGym 上，200分以上的位置半年来首次出现非 OpenAI 和 Anthropic 的模型。一款神秘的中国「扫地僧」模型跻身全球前七，成为榜单中唯一的中国面孔，终结了美系AI对该榜单长达半年的垄断。",
+        "tag": "行业动态",
+        "sort_score": 80,
+        "source": "新智元"
+      },
+      {
+        "title": "中国网友用 AI 挑战哥德巴赫猜想，进度已过半",
+        "link": "https://aiera.com.cn/2026/12/04/other/admin/126558/%e4%b8%ad%e5%9b%bd%e7%bd%91%e5%8f%8b%e9%9b%86%e7%bb%93ai%e5%86%9b%e5%9b%a2%ef%bc%8c%e6%ad%a3%e5%bc%8f%e6%8c%91%e6%88%98%e5%93%a5%e5%be%b7%e5%b7%b4%e8%b5%ab%e7%8c%9c%e6%83%b3%ef%bc%81%e8%bf%9b%e5%ba%a6/",
+        "description": "中国网友集结 AI 军团挑战世界级数学难题哥德巴赫猜想，目前进度条已过半。",
+        "detail": "中国网友自发组织利用 AI 工具挑战哥德巴赫猜想，目前项目进度已过半。此举打破了借助 AI 攻克世界级数学难题仅为科技巨头专属的固有印象，展示了民间 AI 协作的潜力。",
+        "tag": "行业动态",
+        "sort_score": 75,
+        "source": "新智元"
+      },
+      {
+        "title": "世界快照模型统一上千个视觉任务，速度比 LoRA 快100倍",
+        "link": "https://aiera.com.cn/2026/12/04/other/admin/126543/%e6%af%94lora%e5%bf%ab100%e5%80%8d%ef%bc%81%e4%b8%96%e7%95%8c%e5%bf%ab%e7%85%a7%e6%a8%a1%e5%9e%8b%e7%bb%9f%e4%b8%80%e4%b8%8a%e5%8d%83%e4%b8%aa%e8%a7%86%e8%a7%89%e4%bb%bb%e5%8a%a1/",
+        "description": "新型世界快照模型可统一处理上千个视觉任务，训练速度比 LoRA 快100倍。",
+        "detail": "研究人员提出世界快照模型，能够统一处理检测、分割、深度估计、法线估计、重建和材质估计等上千个视觉任务。该模型训练速度比 LoRA 快100倍，有望改变计算机视觉领域任务碎片化的现状。",
+        "tag": "模型发布",
+        "sort_score": 85,
+        "source": "新智元"
+      },
+      {
+        "title": "港科大（广州）AI学域25位博导招收全奖博士，年揽138篇顶会论文",
+        "link": "https://aiera.com.cn/2026/12/04/other/admin/126527/%e5%b9%b4%e6%8f%bd138%e7%af%87%e4%b8%89%e5%a4%a7ai%e9%a1%b6%e4%bc%9a%ef%bc%81%e6%b8%af%e7%a7%91%e5%a4%a7%ef%bc%88%e5%b9%bf%e5%b7%9e%ef%bc%8925%e4%bd%8d%e5%8d%9a%e5%af%bc%e6%8b%9b%e5%85%a8%e5%a5%96/",
+        "description": "香港科技大学（广州）人工智能学域开放全奖博士招生，25位博导年发138篇AI顶会论文。",
+        "detail": "香港科技大学（广州）人工智能学域宣布全奖博士招生持续进行，目前仍有多位导师开放2026/27春季及2027/28秋季入学名额。全日制博士生可获18万/年助学金，该学域25位博导年揽138篇三大AI顶会论文。",
+        "tag": "行业动态",
+        "sort_score": 40,
+        "source": "新智元"
+      },
+      {
+        "title": "PICO 发布 Space Pro 及 Seedance Space 视频模型",
+        "link": "https://aiera.com.cn/2026/12/04/other/admin/126472/pico%e9%9c%87%e6%92%bc%e5%bd%92%e6%9d%a5%ef%bc%81seedance-space%e8%a7%86%e9%a2%91%e6%a8%a1%e5%9e%8b%e5%90%8c%e6%ad%a5%e7%99%bb%e5%9c%ba/",
+        "description": "PICO 新品发布会推出憋了四年的王炸 PICO Space Pro，并同步发布 Seedance Space 视频模型。",
+        "detail": "在12月2日的 PICO 新品发布会上，PICO 推出了时隔四年的重磅产品 PICO Space Pro。同时，Seedance Space 视频模型同步登场，展示了 PICO 在空间计算与视频生成领域的最新布局。",
+        "tag": "新功能",
+        "sort_score": 70,
+        "source": "新智元"
+      },
+      {
+        "title": "RSA 疑遭破解，OpenAI、谷歌等八巨头紧急警告",
+        "link": "https://aiera.com.cn/2026/12/04/other/admin/126445/rsa%e7%96%91%e9%81%ad%e7%a0%b4%e8%a7%a3%ef%bc%81openai%e3%80%81%e8%b0%b7%e6%ad%8c%e7%ad%89%e5%85%ab%e5%b7%a8%e5%a4%b4%e7%b4%a7%e6%80%a5%e8%ad%a6%e5%91%8a/",
+        "description": "Anthropic、OpenAI、谷歌等八家科技巨头联合发布加密安全警告，疑与 RSA 被破解有关。",
+        "detail": "美东时间12月2日，Anthropic、OpenAI、谷歌、苹果、微软、亚马逊、甲骨文、Cloudflare 八家顶尖科技巨头共同发布了一份加密安全警告。外界猜测此举可能与 RSA 加密算法疑遭破解有关，引发行业对现有加密标准安全性的担忧。",
+        "tag": "行业动态",
+        "sort_score": 85,
+        "source": "新智元"
+      },
+      {
+        "title": "MiniMax M4 大模型在昇腾芯片上完成训练推理，实测表现亮眼",
+        "link": "https://aiera.com.cn/2026/12/04/other/admin/126429/%e6%98%87%e8%85%be%e6%89%9b%e8%b5%b73t%e5%a4%a7%e6%a8%a1%e5%9e%8b%ef%bc%8c%e5%9b%bd%e4%ba%a7%e8%8a%af%e4%b8%8a%e8%b7%91%e5%87%ba%e5%bc%80%e6%ba%90%e3%80%8c%e5%a4%a9%e8%8a%b1%e6%9d%bf%e3%80%8d%ef%bc%81/",
+        "description": "MiniMax 新模型 M4 在国产昇腾芯片上跑通训练推理，实测性能达到开源模型天花板。",
+        "detail": "MiniMax 尚未官宣的新模型 M4 已在海内外开发者圈子引发热议，有内测开发者发布的 demo 广泛传播。该模型在昇腾芯片上扛起3T大模型，跑通国产算力训练推理，实测表现被称为国产开源模型的天花板。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "新智元"
+      },
+      {
+        "title": "八巨头呼吁升级加密标准；MiniMax M4 发布；曝 Meta 考虑重做手机",
+        "link": "https://www.ifanr.com/1698418?utm_source=rss&utm_medium=rss&utm_campaign",
+        "description": "早报汇总：八家巨头呼吁升级加密标准防范量子计算破解，MiniMax M4 发布并跑通国产算力，Meta 被曝考虑重新做手机。",
+        "detail": "今日早报要点包括：防范量子计算破解密码，Anthropic、OpenAI 等八家巨头呼吁升级加密标准；MiniMax M4 发布，在国产算力上跑通训练推理；曝 Meta 考虑重新做手机。此外，比特币跌破5.3万美元，OPPO 与阿里巴巴深化 AI 合作探索个人智能体跨应用协作。",
+        "tag": "行业动态",
+        "sort_score": 75,
+        "source": "爱范儿"
+      },
+      {
+        "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
+        "link": "https://sspai.com/post/119998",
+        "description": "派早报汇总：微信适配液态玻璃和 iPhone Duo，Apple 公布2026年度应用榜单，OpenAI 近期动态等。",
+        "detail": "本期派早报涵盖：微信适配液态玻璃和 iPhone Duo 等新特性；Apple 公布2026年度应用榜单；OpenAI 的近期动态等。内容以消费科技和生态更新为主。",
+        "tag": "行业动态",
+        "sort_score": 30,
+        "source": "少数派"
+      },
+      {
+        "title": "MiniMax M4 旗舰模型发布；DeepSeek 发布开源 AI 风险管控文件；ChatGPT 周活超12亿",
+        "link": "http://www.geekpark.net/news/374873",
+        "description": "极客早知道：MiniMax M4 发布，长程编码性能提升并适配国产芯片；DeepSeek 发布开源 AI 风险管控文件；ChatGPT 周活用户超12亿。",
+        "detail": "MiniMax 正式发布新一代原生旗舰模型 M4，长程编码性能明显提升，适配华为950DT及平头哥真武M890等国产芯片。DeepSeek 发布开源 AI 风险管控文件。ChatGPT 周活用户超过12亿。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "极客公园"
+      },
+      {
+        "title": "Claude 推出个人理财功能",
+        "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+        "description": "Claude 上线个人理财功能，在 Hacker News 引发讨论。",
+        "detail": "Claude 新增个人理财功能，用户可通过 Claude 管理个人财务。该话题在 Hacker News 获得43点热度、66条评论，反映出用户对 AI 助手进入金融场景的关注。",
+        "tag": "新功能",
+        "sort_score": 70,
+        "source": "hackernews"
+      },
+      {
+        "title": "前大厂员工谈 AI 创业：末日论者和炒作群体都错了",
+        "link": "https://drawsolve.com/blog/building-with-ai",
+        "description": "一位离开大厂投身 AI 创业的开发者撰文，认为对 AI 的末日论和炒作都偏离实际。",
+        "detail": "一位离开大型科技公司、投身 AI 创业的开发者发表文章，分享其实践经验。作者认为，无论是 AI 末日论者还是炒作群体，对 AI 的看法都过于极端，实际落地需要更理性的认知。该文在 Hacker News 获得23点热度、11条评论。",
+        "tag": "行业动态",
+        "sort_score": 35,
+        "source": "hackernews"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "weekday": "星期四",
     "summary": "OpenAI 今日在 AWS 大会发布网安专用模型 GPT-6.2 Cyber，同时一篇 86 页论文因展示 AI 首次跳出人类「凸包」而全网刷屏。阿里推出 QBot，可一键组建多智能体团队自主接力干活。国产方面，聆芯智语 LingX-Live-1 在 AA 语音评测双杀 GPT-Live，DeepSeek 开源昇腾平台生产级推理代码。Agent 能力评测显示，从上下文学习新规则的成功率仅 26%，仍是明显短板。",
