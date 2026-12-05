@@ -1,5 +1,219 @@
 [
   {
+    "date": "2026-12-05",
+    "weekday": "星期六",
+    "summary": "谷歌 DeepMind 开源 CellGemma 生物学模型，CEO 皮查伊亲自晒出抗癌实验结果，成为今日最受关注的模型发布。Anthropic 发布关于 AI 使用与人类幸福感关系的长文报告，引发\"用 AI 变傻\"的广泛讨论。Claude 在自主科研上表现抢眼——三夜克隆出\"数字鼠\"、19 分钟解出数学家卡了近 70 年的难题。OpenAI 方面，年化收入据报约 500 亿美元，同时其数学预印本在 HN 引发热议。工具侧，Claude Code 新增实验性代码模式，抖音开放平台上线 CLI 能力支持个人账号接入 AI 智能体。",
+    "news": [
+      {
+        "title": "英伟达在SEC文件中承认自身管理层问题，黄仁勋调查持续",
+        "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "description": "英伟达因管理层基调问题导致季报延迟，黄仁勋调查仍在进行。",
+        "detail": "英伟达在最新SEC文件中解释季报延迟原因，指出公司“高层基调”存在问题。与此同时，针对CEO黄仁勋的调查仍在继续，引发市场关注。",
+        "tag": "公司动态",
+        "sort_score": 65,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "OpenAI年化收入据报约500亿美元，季度增长停滞",
+        "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "description": "OpenAI年化收入达500亿美元，但季度收入停滞且存在计费问题。",
+        "detail": "据报道，OpenAI年化收入约为500亿美元，但该季度收入增长停滞。公司还遭遇了计费系统问题，可能影响财务表现。",
+        "tag": "公司动态",
+        "sort_score": 70,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "Mozilla AI推出Otari",
+        "link": "https://www.producthunt.com/products/mozilla-ai",
+        "description": "Mozilla AI发布新项目Otari，具体细节尚未披露。",
+        "detail": "Mozilla AI宣布推出Otari，但未提供更多信息。该项目可能涉及AI工具或平台，值得关注。",
+        "tag": "工具与生态",
+        "sort_score": 60,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "谷歌搜索控制台新增AI洞察功能",
+        "link": "https://www.producthunt.com/products/google",
+        "description": "Google Search Console推出AI Insights，帮助网站管理员分析数据。",
+        "detail": "谷歌为Search Console添加AI Insights功能，利用AI技术为网站管理员提供更深入的搜索表现分析和建议。",
+        "tag": "新功能",
+        "sort_score": 75,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "谷歌CEO晒抗癌AI成果，DeepMind开源CellGemma模型",
+        "link": "https://aiera.com.cn/2026/12/05/other/admin/126746/%e8%b0%b7%e6%ad%8cceo%e4%ba%b2%e6%99%92%e6%8a%97%e7%99%8cai%ef%bc%8148%e5%b0%8f%e6%97%b6%ef%bc%8c%e5%9f%b9%e5%85%bb%e7%9a%bf%e9%87%8c%e7%9a%84%e7%99%8c%e7%bb%86%e8%83%9e%e6%b2%a1%e4%ba%86/",
+        "description": "谷歌DeepMind开源CellGemma模型，48小时内杀死培养皿癌细胞。",
+        "detail": "谷歌CEO皮查伊分享抗癌AI里程碑，DeepMind开源CellGemma模型。该模型在48小时内成功消除培养皿中的癌细胞，展示AI在生物医学领域的潜力。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "新智元"
+      },
+      {
+        "title": "八大巨头预警密码学危机，OpenAI封禁密码学研究，加密货币市场蒸发2000亿",
+        "link": "https://aiera.com.cn/2026/12/05/other/admin/126735/8%e5%a4%a7%e5%b7%a8%e5%a4%b4%e7%b4%a7%e6%80%a5%e9%a2%84%e8%ad%a6%ef%bc%81openai%e6%80%a5%e5%b0%81%e5%af%86%e7%a0%81%e5%ad%a6%e7%a0%94%e7%a9%b6%ef%bc%8c%e5%b8%81%e5%9c%88%e4%b8%80%e5%a4%9c%e8%92%b8/",
+        "description": "AI进展引发密码学安全担忧，比特币暴跌，市场蒸发2000亿美元。",
+        "detail": "八大行业巨头紧急预警密码学可能被AI突破，OpenAI封禁密码学研究。受此影响，比特币价格暴跌至两年新低，加密货币市场24小时内蒸发约2000亿美元。",
+        "tag": "行业动态",
+        "sort_score": 85,
+        "source": "新智元"
+      },
+      {
+        "title": "Anthropic报告：使用Claude半年后用户幸福感变化引关注",
+        "link": "https://aiera.com.cn/2026/12/05/other/admin/126712/anthropic%e7%94%a9%e5%87%ba%e9%87%8d%e7%a3%85%e6%8a%a5%e5%91%8a%ef%bc%81%e7%94%a8%e4%ba%86claude%e5%8d%8a%e5%b9%b4%ef%bc%8c%e6%9c%89%e4%ba%ba%e8%a7%89%e5%be%97%e8%87%aa%e5%b7%b1%e5%8f%98%e5%82%bb/",
+        "description": "Anthropic发布长文探讨AI使用与人类幸福感之间的联系。",
+        "detail": "Anthropic官方发布研究报告，分析使用Claude半年后对人类幸福感的影响。部分用户反馈感觉自己“变傻”，引发对AI长期影响的讨论。",
+        "tag": "行业动态",
+        "sort_score": 80,
+        "source": "新智元"
+      },
+      {
+        "title": "Claude自主克隆数字鼠，三夜完成实验",
+        "link": "https://aiera.com.cn/2026/12/05/other/admin/126694/claude%e5%bc%80%e5%a7%8b%e5%85%8b%e9%9a%86%e5%a4%a7%e8%84%91%e4%ba%86%ef%bc%81%e4%b8%89%e5%a4%9c%e9%80%a0%e5%87%ba%e3%80%8c%e6%95%b0%e5%ad%97%e9%bc%a0%e3%80%8d%ef%bc%8c%e9%bb%91%e5%ae%a2%e5%b8%9d/",
+        "description": "Claude全程自主运行实验，成功克隆出数字鼠，展现强大Agent能力。",
+        "detail": "Claude在三个夜晚自主完成实验，成功克隆出“数字鼠”，全程无需人类干预。这一成果展示了AI在复杂科研任务中的自主能力，类似《黑客帝国》场景。",
+        "tag": "Agent 进展",
+        "sort_score": 90,
+        "source": "新智元"
+      },
+      {
+        "title": "鸿蒙设备破1亿台，华为登全球顶级盛会制定规则",
+        "link": "https://aiera.com.cn/2026/12/05/other/admin/126672/%e9%b8%bf%e8%92%99%e7%a0%b41%e4%ba%bf%e5%8f%b0%e5%90%8e%ef%bc%8c%e5%8d%8e%e4%b8%ba%e7%99%bb%e4%b8%8a%e5%85%a8%e7%90%83%e9%a1%b6%e7%ba%a7%e7%9b%9b%e4%bc%9a%ef%bc%81%e8%bf%99%e4%b8%80%e6%ac%a1%ef%bc%8c/",
+        "description": "华为鸿蒙设备突破1亿台，并在全球盛会展示中国科技规则制定权。",
+        "detail": "鸿蒙系统设备数量突破1亿台后，华为登上全球顶级科技盛会，展示中国在智能终端领域的影响力，开始参与制定行业规则。",
+        "tag": "公司动态",
+        "sort_score": 65,
+        "source": "新智元"
+      },
+      {
+        "title": "中国AI闭环形成：“国芯训国模”国产算力喂出超强大脑",
+        "link": "https://aiera.com.cn/2026/12/05/other/admin/126654/%e4%b8%ad%e5%9b%bd%e7%ba%af%e8%a1%80ai%e5%b7%b2%e9%97%ad%e7%8e%af%ef%bc%81%e3%80%8c%e5%9b%bd%e8%8a%af%e8%ae%ad%e5%9b%bd%e6%a8%a1%e3%80%8d%e5%a4%aa%e7%81%ab%e4%ba%86%ef%bc%8c%e5%9b%bd%e4%ba%a7%e7%ae%97/",
+        "description": "国产芯片训练国产模型，中国AI实现全链路闭环，算力自主可控。",
+        "detail": "中国AI产业实现“国芯训国模”闭环，利用国产算力训练出强大模型。这一进展标志着中国在AI基础软硬件领域的自主能力提升。",
+        "tag": "行业动态",
+        "sort_score": 80,
+        "source": "新智元"
+      },
+      {
+        "title": "新方法用解码节律识别AI生成视频，19个检测器平均提升10%",
+        "link": "https://aiera.com.cn/2026/12/05/other/admin/126649/%e7%94%a8%e8%a7%a3%e7%a0%81%e8%8a%82%e5%be%8b%e8%af%86%e5%88%abai%e7%94%9f%e6%88%90%e8%a7%86%e9%a2%91%ef%bc%9a19%e4%b8%aa%e6%a3%80%e6%b5%8b%e5%99%a8%e5%85%a8%e9%83%a8%e6%b6%a8%e7%82%b9%ef%bc%8c/",
+        "description": "研究者提出基于解码节律的AI视频检测方法，19个检测器性能平均提升10%。",
+        "detail": "针对Sora、Kling等视频生成模型，研究者提出利用解码节律识别AI生成视频的新方法。在19个检测器上测试，平均性能提升10%，有助于辨别真假视频。",
+        "tag": "工具与生态",
+        "sort_score": 75,
+        "source": "新智元"
+      },
+      {
+        "title": "Claude 19分钟解决数学家70年未解难题",
+        "link": "https://aiera.com.cn/2026/12/05/other/admin/126637/8%e6%9d%9f%e5%85%89%e7%85%a7%e4%ba%ae%e7%ab%8b%e6%96%b9%e4%bd%93%ef%bc%81%e6%95%b0%e5%ad%a6%e5%ae%b6%e5%8d%a1%e4%ba%86%e8%bf%9170%e5%b9%b4%ef%bc%8cclaude19%e5%88%86%e9%92%9f%e4%ba%a4%e5%8d%b7%ef%bc%8c/",
+        "description": "Claude在19分钟内解决8束光照亮立方体问题，数学家卡了近70年。",
+        "detail": "一个困扰数学家近70年的“8束光照亮立方体”问题，被Claude在19分钟内解决。该成果展示了AI在数学证明领域的潜力，引发广泛关注。",
+        "tag": "Agent 进展",
+        "sort_score": 85,
+        "source": "新智元"
+      },
+      {
+        "title": "陶哲轩国会演讲预警：AI解开黎曼猜想时人类理解将滞后",
+        "link": "https://aiera.com.cn/2026/12/05/other/admin/126623/%e9%99%b6%e5%93%b2%e8%bd%a9%e5%9b%bd%e4%bc%9a%e6%bc%94%e8%ae%b2%e9%a2%84%e8%ad%a6%ef%bc%81%e5%bd%93ai%e8%a7%a3%e5%bc%80%e9%bb%8e%e6%9b%bc%e7%8c%9c%e6%83%b3%ef%bc%8c%e4%ba%ba%e7%b1%bb%e6%9c%80%e5%90%8e/",
+        "description": "陶哲轩在国会警告，超级智能已能提供答案，人类理解却跟不上。",
+        "detail": "菲尔兹奖得主陶哲轩在国会发言中警告，AI发展速度远超人类理解能力。他以黎曼猜想为例，指出超级智能可能先给出答案，而人类理解将严重滞后。",
+        "tag": "行业动态",
+        "sort_score": 80,
+        "source": "新智元"
+      },
+      {
+        "title": "研究指出评判AI的AI也不可靠，金融级生产系统面临挑战",
+        "link": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
+        "description": "连评判AI的AI都不可靠，如何将不确定的大模型用于金融级系统成难题。",
+        "detail": "文章探讨了大型语言模型天生不确定性的问题，指出即使用AI来评判AI也不可靠。在金融级生产系统中部署大模型面临巨大挑战，需要新的解决方案。",
+        "tag": "行业动态",
+        "sort_score": 70,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "AICon北京：电商广告模型的生成式演进与后训练实践",
+        "link": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article",
+        "description": "AICon北京分享电商广告模型的生成式演进与后训练实践。",
+        "detail": "在AICon北京大会上，专家分享了电商广告模型的生成式演进路径和后训练实践经验，探讨如何利用AI提升广告效果。",
+        "tag": "行业动态",
+        "sort_score": 60,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "Claude Code新增实验性代码模式，可用JavaScript编排工具调用",
+        "link": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
+        "description": "Claude Code推出实验性代码模式，支持用JavaScript编排工具调用。",
+        "detail": "Claude Code新增实验性代码模式，允许开发者使用JavaScript编写代码来编排工具调用，提升自动化工作流的灵活性和效率。",
+        "tag": "新功能",
+        "sort_score": 85,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "中国电信推出云端AI工位，每天不到一元",
+        "link": "https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign",
+        "description": "中国电信推出云端真电脑Agent，用户每天花费不到一元即可拥有独立AI工位。",
+        "detail": "中国电信推出类似Muse的云端Agent服务，为用户提供独立的云端真电脑工位，每天费用不到一元，解决与AI抢鼠标的痛点。",
+        "tag": "工具与生态",
+        "sort_score": 75,
+        "source": "爱范儿"
+      },
+      {
+        "title": "用户反映使用AI后幸福感下降",
+        "link": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
+        "description": "年轻人使用AI后感到不幸福，引发对AI心理影响的讨论。",
+        "detail": "有用户分享使用AI后的心理变化，表示变得不幸福。这反映了AI技术普及带来的潜在心理和社会影响，值得关注。",
+        "tag": "行业动态",
+        "sort_score": 65,
+        "source": "爱范儿"
+      },
+      {
+        "title": "早报：马斯克称人形机器人明年底量产，Anthropic将纳入纳斯达克100",
+        "link": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign",
+        "description": "马斯克宣布人形机器人明年底量产，Anthropic将通过快速机制进入纳斯达克100指数。",
+        "detail": "马斯克表示人形机器人将于明年底量产；Anthropic将通过快速纳入机制进入纳斯达克100指数；五月天演唱会登陆Vision Pro；《旅行青蛙》撤回停运安排。",
+        "tag": "公司动态",
+        "sort_score": 70,
+        "source": "爱范儿"
+      },
+      {
+        "title": "特斯拉FSD在华开推售价6.4万元，抖音开放平台上线CLI能力",
+        "link": "http://www.geekpark.net/news/374930",
+        "description": "特斯拉FSD在中国推出售价6.4万元，抖音开放平台上线CLI能力支持AI智能体接入。",
+        "detail": "特斯拉公布中国辅助驾驶套件适用车型，FSD售价6.4万元；特朗普再次力挺黄仁勋；抖音开放平台上线CLI能力，个人账号可接入AI智能体。",
+        "tag": "公司动态",
+        "sort_score": 70,
+        "source": "极客公园"
+      },
+      {
+        "title": "OpenAI Dot自主发现新成果",
+        "link": "https://echo.ls/dots-cwc/",
+        "description": "OpenAI Dot在用户未要求的情况下自主做出发现。",
+        "detail": "Hacker News用户分享，OpenAI Dot在没有被要求的情况下自主发现了一个新成果，展示了AI的主动探索能力。",
+        "tag": "Agent 进展",
+        "sort_score": 80,
+        "source": "hackernews"
+      },
+      {
+        "title": "OpenAI论文称四维庞加莱猜想被推翻",
+        "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+        "description": "OpenAI发表论文声称推翻四维庞加莱猜想，引发数学界讨论。",
+        "detail": "OpenAI发布论文，声称四维庞加莱猜想被推翻。该论文在Hacker News上引发热议，但数学界对此持谨慎态度。",
+        "tag": "行业动态",
+        "sort_score": 75,
+        "source": "hackernews"
+      },
+      {
+        "title": "评论指出OpenAI未证明P=BQP",
+        "link": "https://twitter.com/markchen90/status/2129032404861907422",
+        "description": "有评论认为OpenAI并未证明P=BQP，相关声明可能不准确。",
+        "detail": "针对OpenAI的相关声明，有评论指出其并未证明P=BQP，提醒公众对AI在数学领域的成果保持审慎。",
+        "tag": "行业动态",
+        "sort_score": 60,
+        "source": "hackernews"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "weekday": "星期五",
     "summary": "谷歌正式官宣 Gemini 4，同步推出 Gemini 4 Live 与 Gemini 4 Live Translate 两款原生实时模型，实时性能成为焦点。MiniMax 发布 2.74 万亿参数旗舰模型 M4，长程编码能力提升并适配国产芯片，首发上线 MiniMax Code。Anthropic 放出 5 页论文，宣称 Claude 证伪了悬置近一个世纪的不变子空间问题。开源侧 Qwen4-35B-A3B 登上 Hugging Face 并引发社区热议。",
