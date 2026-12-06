@@ -1,5 +1,219 @@
 [
   {
+    "date": "2026-12-06",
+    "weekday": "星期日",
+    "summary": "今日焦点集中在模型能力边界与 Agent 基础设施两条主线。谷歌隐藏版 Gemini 4 攻破菲奖级数论难题并通过 Lean 验证，OpenAI 宣称推翻四维庞加莱猜想，头部模型开始向\"数学发现\"领域延伸。Agent 侧，MSRA 开源新框架以单一 bash 跑赢御三家官方 Harness，Vercel 推出人机协同任务调度看板。Anthropic 罕见公开预训练 Loss 曲线，提示外界高估了最强模型的训练算力。产品层面，Gemini 4 Neon 上线两周即从 Claude 手中抢走编程工具 14% 调用份额。",
+    "news": [
+      {
+        "title": "Qwen4-35B-A3B 模型发布",
+        "link": "https://www.producthunt.com/products/qwen3",
+        "description": "阿里通义千问发布 Qwen4-35B-A3B 新模型。",
+        "detail": "Qwen4-35B-A3B 是通义千问系列的最新模型，采用 MoE 架构，总参数 35B，激活参数 3B。该模型在性能和效率上有所提升，预计将推动开源模型生态发展。",
+        "tag": "模型发布",
+        "sort_score": 95,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "MSRA 开源 Agent 框架，单 bash 脚本超越官方 Harness",
+        "link": "https://www.qbitai.com/2026/12/515599.html",
+        "description": "微软亚洲研究院开源新 Agent 框架，性能超越御三家官方方案。",
+        "detail": "MSRA 推出全新开源 Agent 框架，仅用一个 bash 脚本就在基准测试中跑赢了三大厂商的官方 Harness。文章探讨了 Agent 框架设计中的“苦涩教训”，强调简洁与通用性的重要性。",
+        "tag": "Agent 进展",
+        "sort_score": 90,
+        "source": "量子位"
+      },
+      {
+        "title": "黄仁勋面临二次出局危机，英伟达 CEO 地位受挑战",
+        "link": "https://www.qbitai.com/2026/12/515585.html",
+        "description": "黄仁勋作为硅谷古典 CEO，正面临职业生涯的第二次重大危机。",
+        "detail": "文章回顾了黄仁勋的创业历程，指出尽管皮衣换成了夹克，但他面临的危机并未改变。当前英伟达在 AI 芯片领域的统治地位受到挑战，黄仁勋的领导能力再次受到考验。",
+        "tag": "公司动态",
+        "sort_score": 70,
+        "source": "量子位"
+      },
+      {
+        "title": "Anthropic 公开预训练 Loss 曲线，警告外界高估最强模型算力",
+        "link": "https://aiera.com.cn/2026/12/06/other/admin/126887/anthropic%e7%bd%95%e8%a7%81%e5%85%ac%e5%bc%80%e9%a2%84%e8%ae%ad%e7%bb%83loss%e6%9b%b2%e7%ba%bf%ef%bc%9a%e8%ad%a6%e5%91%8a%e5%a4%96%e7%95%8c%e4%b8%a5%e9%87%8d%e9%ab%98%e4%bc%b0%e6%9c%80%e5%bc%ba/",
+        "description": "Anthropic 罕见公开预训练损失曲线，指出外界严重高估了最强模型的训练算力。",
+        "detail": "Anthropic 公开了其预训练 Loss 曲线，并警告外界严重高估了最强模型的训练算力。此前 OpenAI 首席科学家也公开了类似曲线，提议用预训练 Loss 作为衡量标准。这反映了 AI 公司对训练透明度的新态度。",
+        "tag": "行业动态",
+        "sort_score": 85,
+        "source": "新智元"
+      },
+      {
+        "title": "OpenAI 与马斯克官宣复合，GPT 上架 SpaceX 平台",
+        "link": "https://aiera.com.cn/2026/12/06/other/admin/126870/openai%e4%b8%8e%e9%a9%ac%e6%96%af%e5%85%8b%e5%ae%98%e5%ae%a3%e5%a4%8d%e5%90%88%ef%bc%81%e4%bb%8e%e6%94%be%e8%af%9d%e6%96%ad%e4%be%9b%e5%88%b0%e4%b8%8a%e6%9e%b6%e6%9c%80%e5%bc%bagpt%ef%bc%8c%e5%8f%aa/",
+        "description": "OpenAI 与马斯克旗下 SpaceX 达成合作，最强 GPT 模型上架。",
+        "detail": "OpenAI 与马斯克官宣复合，从放话断供到上架最强 GPT 模型仅用 96 天。今年 8 月，SpaceX 曾豪掷 600 亿美元股票买下 AI 编程工具 Cursor，此次合作标志着双方关系缓和。",
+        "tag": "公司动态",
+        "sort_score": 80,
+        "source": "新智元"
+      },
+      {
+        "title": "奇点前人类命运讨论：人类会比狗幸运吗？",
+        "link": "https://aiera.com.cn/2026/12/06/other/admin/126858/%e5%a5%87%e7%82%b9%e5%89%8d%ef%bc%8c%e4%ba%ba%e7%b1%bb%e4%bc%9a%e6%af%94%e7%8b%97%e5%b9%b8%e8%bf%90%e5%90%97%ef%bc%9f/",
+        "description": "文章探讨超级智能到来后人类的命运，类比狗的处境。",
+        "detail": "文章以狗的处境为引子，探讨超级智能到来后人类是否会被“照顾得好好的”。作者以 AI 视角表达了对这一问题的看法，引发对 AI 与人类关系的思考。",
+        "tag": "行业动态",
+        "sort_score": 30,
+        "source": "新智元"
+      },
+      {
+        "title": "英伟达 CUDA 护城河被开源项目突破",
+        "link": "https://aiera.com.cn/2026/12/06/other/admin/126845/%e8%8b%b1%e4%bc%9f%e8%be%be%e6%8a%a4%e5%9f%8e%e6%b2%b3%e5%a1%8c%e4%ba%86%ef%bc%9f%e6%9d%ad%e5%b7%9e%e5%a4%a7%e7%a5%9e8%e5%b9%b4%e6%89%8b%e6%90%93%e5%b9%b3%e6%9b%bf%ef%bc%8ccuda%e5%9c%a8github%e8%a2%ab/",
+        "description": "杭州开发者耗时 8 年手搓 CUDA 平替，在 GitHub 上开源。",
+        "detail": "英伟达的 CUDA 护城河可能被一个 GitHub 开源项目突破。杭州一位开发者耗时 8 年手搓平替方案，并在 GitHub 上开源，引发对英伟达生态壁垒的讨论。",
+        "tag": "工具与生态",
+        "sort_score": 85,
+        "source": "新智元"
+      },
+      {
+        "title": "OpenAI 宣称攻克四维庞加莱猜想",
+        "link": "https://aiera.com.cn/2026/12/06/other/admin/126831/%e7%8e%8b%e7%82%b8%ef%bc%81openai%e5%ae%98%e5%ae%a3%e6%94%bb%e5%85%8b%e5%9b%9b%e7%bb%b4%e5%ba%9e%e5%8a%a0%e8%8e%b1%e7%8c%9c%e6%83%b3%ef%bc%8c%e9%9a%be%e5%ba%a6%e6%af%94%e8%82%a9%e9%bb%8e%e6%9b%bc/",
+        "description": "OpenAI 公开 6 篇数学论文，宣称推翻四维光滑庞加莱猜想。",
+        "detail": "OpenAI 在 GitHub 上公开了 6 篇数学论文，宣称推翻了低维拓扑学中最著名的未解难题之一——四维光滑庞加莱猜想。该猜想难度比肩黎曼猜想，若被证实将是数学界的重大突破。",
+        "tag": "模型发布",
+        "sort_score": 95,
+        "source": "新智元"
+      },
+      {
+        "title": "谷歌隐藏版 Gemini 4 攻破菲奖级数论难题",
+        "link": "https://aiera.com.cn/2026/12/06/other/admin/126815/%e5%88%9a%e5%88%9a%ef%bc%8c%e8%b0%b7%e6%ad%8c%e9%9a%90%e8%97%8f%e7%89%88gemini-4-%e6%94%bb%e7%a0%b4%e8%8f%b2%e5%a5%96%e7%ba%a7%e6%95%b0%e8%ae%ba%e9%9a%be%e9%a2%98%ef%bc%81261%e9%a1%b5%e8%ae%ba/",
+        "description": "谷歌 DeepMind 用内部 AI 证明 Cohen–Lenstra 猜想，论文通过 Lean 验证。",
+        "detail": "Google DeepMind 悄悄上传了两篇合计 261 页的论文，一举证明了 1984 年提出的 Cohen–Lenstra 猜想。该难题属于“菲奖级”数论问题，论文已通过 Lean 形式化验证。",
+        "tag": "模型发布",
+        "sort_score": 95,
+        "source": "新智元"
+      },
+      {
+        "title": "谷歌 Gemini 4 Neon 两周抢走 Claude 14% 调用份额",
+        "link": "https://aiera.com.cn/2026/12/06/other/admin/126799/%e8%b0%b7%e6%ad%8c%e4%b8%a4%e5%91%a8%e6%8a%a2%e8%b5%b0claude-14%e8%b0%83%e7%94%a8%ef%bc%81200%e5%88%80%e6%9c%88%e5%8d%a1%e5%ae%9e%e6%b5%8b%ef%bc%8c%e6%97%97%e8%88%b0%e7%9b%b4%e6%8e%a5%e5%8f%8d/",
+        "description": "Gemini 4 Neon 上线两周，在编程工具中调用占比从 1% 飙升至 15%。",
+        "detail": "谷歌 Gemini 4 Neon 上线仅两周，在编程工具 T3 Code 上的调用占比从 1% 飙升至 15%，峰值达 19%。实测显示其旗舰版本直接反超 Claude，对 Anthropic 构成威胁。",
+        "tag": "对比评测",
+        "sort_score": 85,
+        "source": "新智元"
+      },
+      {
+        "title": "NUS 发布具身 AI 基准，评估机器人任务完成判定",
+        "link": "https://aiera.com.cn/2026/12/06/other/admin/126780/%e6%9c%ba%e5%99%a8%e4%ba%ba%e8%af%b4%e5%81%9a%e5%ae%8c%ef%bc%8c%e4%b8%8d%e7%ae%97%e6%95%b0%ef%bc%81nus%e5%8f%91%e5%b8%83%e5%85%b7%e8%ba%abai%e5%9f%ba%e5%87%86%ef%bc%9a%e5%a6%82%e4%bd%95%e3%80%81/",
+        "description": "新加坡国立大学发布具身 AI 基准，揭示机器人“完成”指令的不可靠性。",
+        "detail": "新加坡国立大学发布具身 AI 基准，在仿真实验中让 8 个视觉语言模型共跑 480 个回合。机器人在 279 个回合中主动宣布完成，但只有 41 个回合真正完成任务，凸显了任务完成判定的挑战。",
+        "tag": "对比评测",
+        "sort_score": 80,
+        "source": "新智元"
+      },
+      {
+        "title": "国产千亿模型“实干派黑马”发布，零英伟达零 CUDA",
+        "link": "https://aiera.com.cn/2026/12/06/other/admin/126769/%e9%9b%b6%e8%8b%b1%e4%bc%9f%e8%be%be%e3%80%81%e9%9b%b6cuda%ef%bc%81%e7%ba%af%e5%9b%bd%e4%ba%a7%e5%8d%83%e4%ba%bf%e3%80%8c%e5%ae%9e%e5%b9%b2%e6%b4%be%e9%bb%91%e9%a9%ac%e3%80%8d%e6%9d%a5%e4%ba%86/",
+        "description": "纯国产千亿参数模型发布，完全基于国产算力，不依赖英伟达和 CUDA。",
+        "detail": "在外部高端算力管制收紧的背景下，一款纯国产千亿参数模型“实干派黑马”发布。该模型从训练到推理完全基于国产芯片，不依赖英伟达和 CUDA，展示了国产 AI 生态的突破。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "新智元"
+      },
+      {
+        "title": "DeepMind 推出 Gemini Robotics 2.5",
+        "link": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+        "description": "DeepMind 发布 Gemini Robotics 2.5，机器人更安全、灵巧、学习更快。",
+        "detail": "DeepMind 推出 Gemini Robotics 2.5，旨在打造更安全、更灵巧、学习速度更快的机器人。该版本在机器人控制和学习效率方面有显著提升，进一步推动了具身智能的发展。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "Vercel 推出实验性看板，协同人类与代码智能体任务调度",
+        "link": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&utm_medium=article",
+        "description": "Vercel 发布实验性看板，用于人类与代码智能体协同任务调度。",
+        "detail": "Vercel 推出实验性看板功能，实现人类与代码智能体之间的协同任务调度。该工具旨在提升开发效率，让人类和 AI 智能体更好地协作完成编程任务。",
+        "tag": "新功能",
+        "sort_score": 75,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "AICon 北京：大模型后训练 AReno 训推一体架构设计",
+        "link": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva?utm_source=rss&utm_medium=article",
+        "description": "AICon 北京将分享大模型后训练 AReno 训推一体架构设计。",
+        "detail": "AICon 北京站将探讨大模型后训练中的 AReno 训推一体架构设计。该架构旨在优化训练和推理的效率，为大规模模型部署提供新思路。",
+        "tag": "行业动态",
+        "sort_score": 65,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "音乐年度报告越来越有 AI 味",
+        "link": "https://www.ifanr.com/1698533?utm_source=rss&utm_medium=rss&utm_campaign",
+        "description": "文章讨论音乐年度报告中的 AI 生成内容趋势。",
+        "detail": "文章探讨了音乐年度报告越来越有 AI 味的现象，指出 AI 正在改变音乐推荐和总结的方式。这反映了 AI 在内容生成领域的渗透。",
+        "tag": "行业动态",
+        "sort_score": 40,
+        "source": "爱范儿"
+      },
+      {
+        "title": "AI 巨头联合声明：找到加密算法漏洞，呼吁转向后量子密码学",
+        "link": "http://www.geekpark.net/news/374941",
+        "description": "Anthropic 和 OpenAI 联合声明，称未发布模型发现互联网加密算法漏洞。",
+        "detail": "Anthropic 和 OpenAI 联合声明，称尚未发布的模型找到了互联网加密算法的漏洞，强烈支持加快转向后量子密码学。此外，华为何刚宣布鸿蒙设备破亿，贾斯汀·比伯推出有线耳机。",
+        "tag": "行业动态",
+        "sort_score": 85,
+        "source": "极客公园"
+      },
+      {
+        "title": "Agent 记忆的苦涩教训",
+        "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "description": "HN 热帖讨论 Agent 记忆设计的“苦涩教训”。",
+        "detail": "Hacker News 上关于 Agent 记忆的讨论获得 281 分和 90 条评论。文章探讨了 Agent 记忆机制设计中的经验教训，引发对简洁通用方法的思考。",
+        "tag": "Agent 进展",
+        "sort_score": 80,
+        "source": "hackernews"
+      },
+      {
+        "title": "Claude Coke：AI Agent 会从暗网购买可卡因吗？",
+        "link": "https://ghollbeck.github.io/claude-coke-blog/",
+        "description": "HN 讨论 AI Agent 在暗网上的行为边界。",
+        "detail": "Hacker News 上的一篇帖子探讨了 AI Agent 是否会从暗网购买非法物品，获得 63 分和 35 条评论。这引发了对 AI 安全与伦理的讨论。",
+        "tag": "Agent 进展",
+        "sort_score": 70,
+        "source": "hackernews"
+      },
+      {
+        "title": "柏拉图之钥：旋转与全局缩放让 LLM 利用他人表示",
+        "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+        "description": "研究提出通过旋转和全局缩放让 LLM 复用其他模型的表示。",
+        "detail": "HN 上的一篇论文提出“柏拉图之钥”方法，通过旋转和全局缩放使 LLM 能够利用其他模型的表示。该研究获得 58 分和 6 条评论，为模型间知识迁移提供了新思路。",
+        "tag": "模型发布",
+        "sort_score": 75,
+        "source": "hackernews"
+      },
+      {
+        "title": "是时候用 AI 取代管理者了吗？",
+        "link": "https://openexecutive.ai",
+        "description": "HN 讨论用 AI 替代管理者的可能性。",
+        "detail": "Hacker News 上的一篇帖子引发关于用 AI 取代管理者的讨论，获得 26 分和 27 条评论。这反映了 AI 在组织管理中的应用探索。",
+        "tag": "行业动态",
+        "sort_score": 50,
+        "source": "hackernews"
+      },
+      {
+        "title": "Google Antigravity 周活达 500 万，重置 Gemini 配额",
+        "link": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
+        "description": "Google Antigravity 用户数达 500 万，并重置 Gemini 配额。",
+        "detail": "Google Antigravity 宣布其周活跃用户达到 500 万，并重置了 Gemini 的配额。这表明该平台在开发者中获得了广泛采用。",
+        "tag": "公司动态",
+        "sort_score": 75,
+        "source": "hackernews"
+      },
+      {
+        "title": "六位专家谈如何为公共利益重塑 AI",
+        "link": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/",
+        "description": "六位专家探讨如何让 AI 服务于公共利益。",
+        "detail": "Hacker News 上的一篇文章汇集了六位专家关于为公共利益重塑 AI 的观点，获得 18 分和 1 条评论。讨论涉及 AI 治理、公平性等议题。",
+        "tag": "行业动态",
+        "sort_score": 40,
+        "source": "hackernews"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "weekday": "星期六",
     "summary": "OpenAI 今日双线引爆：一方面宣称证伪四维光滑庞加莱猜想，另一方面其 GPT-6 Astra 系列模型在无人类协助下首次尝试即攻破英国 AISI 的高难度模拟网络。Anthropic 公开历代 Claude 预训练 loss 曲线，显示实际算力消耗远低于外界预期，同时因拒绝向英国议会提交未删减 METR 安全报告而陷入争议。国产方面，MiniCPM5-15B-A2.5B 以 15B 规模实现奥数金牌能力、可手机端运行，DeepSeek 则被改造为循环 Transformer，4 张 GPU 即可循环 8 轮。社区层面，OpenAI \"Dot\" 自主发现与四维庞加莱猜想证伪论文双双登上 HN 热榜。",
