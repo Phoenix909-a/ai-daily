@@ -1,5 +1,327 @@
 [
   {
+    "date": "2026-12-07",
+    "weekday": "星期一",
+    "summary": "今日最受关注的是 OpenAI 与 Anthropic 罕见发布措辞一致的联合声明，涉及内部 AI 安全风险并紧急锁定模型。Agent 领域进展密集：OpenAI 的 Dot 主动做出数学新发现，中山大学开源首个多智能体具身智能后训练框架。谷歌 DeepMind 开源 formal-papers 项目，用 AI 重验人类数学论文。此外，中国电信正式发布 285B 大模型，Gemini 4 Live 上线实时翻译功能。",
+    "news": [
+      {
+        "title": "LLM UI 设计缺陷及规避方法",
+        "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+        "description": "探讨 LLM 生成 UI 的常见问题与解决方案。",
+        "detail": "文章分析了 LLM 生成用户界面时出现的典型设计缺陷（UI smells），并提供了避免这些问题的实用建议，帮助开发者提升 AI 生成界面的质量。",
+        "tag": "工具与生态",
+        "sort_score": 70,
+        "source": "Simon Willison"
+      },
+      {
+        "title": "Xtensio 为 Claude 和 ChatGPT 推出集成功能",
+        "link": "https://www.producthunt.com/products/xtensio",
+        "description": "Xtensio 宣布与 Claude 和 ChatGPT 集成。",
+        "detail": "Xtensio 平台新增对 Claude 和 ChatGPT 的支持，用户可以在这些 AI 助手中直接使用 Xtensio 的功能，提升工作效率。",
+        "tag": "新功能",
+        "sort_score": 65,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "Gemini 4 发布直播与实时翻译功能",
+        "link": "https://www.producthunt.com/products/gemini-6",
+        "description": "谷歌发布 Gemini 4 并推出实时翻译功能。",
+        "detail": "谷歌正式发布 Gemini 4 模型，并推出 Live & Live Translate 功能，支持实时翻译，进一步提升多语言交互体验。",
+        "tag": "模型发布",
+        "sort_score": 95,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "评测成为端侧 AI 的最后一公里",
+        "link": "https://www.qbitai.com/2026/12/515814.html",
+        "description": "评测正成为端侧 AI 发展的关键环节。",
+        "detail": "文章指出评测已从研发流程末端的一道工序，演变为与算力、模型并列的第三种产能，对端侧 AI 落地至关重要。",
+        "tag": "行业动态",
+        "sort_score": 75,
+        "source": "量子位"
+      },
+      {
+        "title": "无问芯穹亮相腾冲科学家论坛，提出算力基础设施自进化",
+        "link": "https://www.qbitai.com/2026/12/515803.html",
+        "description": "无问芯穹分享算力基础设施自进化愿景。",
+        "detail": "在 2026 腾冲科学家论坛上，无问芯穹提出算力基础设施的下一站是基于 RSI 的自进化，推动算力设施向智能化演进。",
+        "tag": "公司动态",
+        "sort_score": 65,
+        "source": "量子位"
+      },
+      {
+        "title": "MEET2027 科技盛会将于周三举行",
+        "link": "https://www.qbitai.com/2026/12/515731.html",
+        "description": "MEET2027 大会即将于本周三开幕。",
+        "detail": "MEET2027 是 AI 圈一年一度的科技盛宴，将于本周三举行，预计吸引众多业内人士参与。",
+        "tag": "行业动态",
+        "sort_score": 60,
+        "source": "量子位"
+      },
+      {
+        "title": "中国电信发布 285B 大模型，实测 7 个场景",
+        "link": "https://www.qbitai.com/2026/12/515753.html",
+        "description": "中国电信正式发布 285B 参数大模型。",
+        "detail": "中国电信推出 285B 大模型，并在 7 个场景中进行了实测，展示了其在多个应用领域的性能表现。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "量子位"
+      },
+      {
+        "title": "奥特曼个人 Agent 主动刷新数学世界纪录",
+        "link": "https://www.qbitai.com/2026/12/515687.html",
+        "description": "奥特曼的个人 Agent 意外刷新数学纪录。",
+        "detail": "奥特曼表示并未派活，但其个人 Agent 主动进行了数学研究并刷新了世界纪录，展示了 Agent 的自主能力。",
+        "tag": "Agent 进展",
+        "sort_score": 88,
+        "source": "量子位"
+      },
+      {
+        "title": "AI 初创公司开源模型、数据与训练框架，降低大模型门槛",
+        "link": "https://www.qbitai.com/2026/12/515669.html",
+        "description": "初创公司开源全套大模型资源，让模型开发不再是大厂专利。",
+        "detail": "一家 AI 初创公司以百万美金成本开源了模型、数据和训练框架，旨在让更多开发者能够参与大模型开发，打破大厂垄断。",
+        "tag": "模型发布",
+        "sort_score": 85,
+        "source": "量子位"
+      },
+      {
+        "title": "脸谱心智发布回环模型基准 LoopBench",
+        "link": "https://www.qbitai.com/2026/12/515661.html",
+        "description": "脸谱心智推出 LoopBench 基准，评估回环模型。",
+        "detail": "脸谱心智发布回环模型基准 LoopBench，并预告即将发布大规模回环 DiT 视频生成模型，推动视频生成技术发展。",
+        "tag": "模型发布",
+        "sort_score": 80,
+        "source": "量子位"
+      },
+      {
+        "title": "ShoaI 开启千禧年数学难题全网直播，利用闲置 Token 攻坚",
+        "link": "https://www.qbitai.com/2026/12/515631.html",
+        "description": "ShoaI 直播用闲置 Token 攻克千禧年数学难题。",
+        "detail": "ShoaI 平台开启全网直播，鼓励用户利用闲置 Token 参与解决千禧年七大数学难题，探索众包式 AI 数学研究。",
+        "tag": "行业动态",
+        "sort_score": 70,
+        "source": "量子位"
+      },
+      {
+        "title": "通明湖论坛探讨开源底座与 AI 硬件创意落地",
+        "link": "https://www.qbitai.com/2026/12/515608.html",
+        "description": "通明湖论坛聚焦开源底座与 AI 硬件创新。",
+        "detail": "2026 通明湖论坛在北京举行，与会者讨论了经过 1.8 亿台设备验证的开源底座如何推动新一代 AI 硬件创意落地。",
+        "tag": "行业动态",
+        "sort_score": 65,
+        "source": "量子位"
+      },
+      {
+        "title": "上汽通用五菱发布车规级智慧运力装备，订单破万台",
+        "link": "https://aiera.com.cn/2026/12/07/other/admin/127021/%e4%b8%8a%e6%b1%bd%e9%80%9a%e7%94%a8%e4%ba%94%e8%8f%b1%e5%8f%91%e5%b8%83%e8%bd%a6%e8%a7%84%e7%ba%a7%e6%99%ba%e6%85%a7%e8%bf%90%e5%8a%9b%e8%a3%85%e5%a4%87%ef%bc%8c%e8%ae%a2%e5%8d%95%e7%aa%81%e7%a0%b4/",
+        "description": "五菱发布车规级智慧运力装备，订单超一万台。",
+        "detail": "上汽通用五菱推出车规级智慧运力装备，订单突破一万台，依托其 2200 万用户基盘和供应链优势，布局未来运力市场。",
+        "tag": "行业动态",
+        "sort_score": 40,
+        "source": "新智元"
+      },
+      {
+        "title": "OpenAI 与 Anthropic 紧急声明，内部 AI 或威胁全网安全",
+        "link": "https://aiera.com.cn/2026/12/07/other/admin/127013/%e7%aa%81%e5%8f%91%ef%bc%81openai%e3%80%81anthropic%e7%b4%a7%e6%80%a5%e5%a3%b0%e6%98%8e%ef%bc%8c%e5%86%85%e9%83%a8ai%e6%88%96%e5%a8%81%e8%83%81%e5%85%a8%e7%bd%91%e5%ae%89%e5%85%a8%ef%bc%8c%e4%b8%a4/",
+        "description": "OpenAI 和 Anthropic 联合声明，紧急锁定模型。",
+        "detail": "OpenAI 和 Anthropic 罕见联手发布联合声明，警告内部 AI 可能对全网安全构成威胁，并采取紧急措施锁定相关模型。",
+        "tag": "公司动态",
+        "sort_score": 85,
+        "source": "新智元"
+      },
+      {
+        "title": "OpenAI 总裁力挺 Dot Agent 做出数学新发现",
+        "link": "https://aiera.com.cn/2026/12/07/other/admin/126995/openai%e6%80%bb%e8%a3%81%e5%8a%9b%e6%8c%ba%ef%bc%8cdot%e4%b8%bb%e5%8a%a8%e5%81%9a%e5%87%ba%e6%95%b0%e5%ad%a6%e6%96%b0%e5%8f%91%e7%8e%b0%ef%bc%81/",
+        "description": "OpenAI 总裁支持 Dot Agent 的数学新发现。",
+        "detail": "编码理论研究者 Will Echols 收到其 OpenAI Dot Agent 的消息，该 Agent 主动做出了数学新发现，获得 OpenAI 总裁力挺。",
+        "tag": "Agent 进展",
+        "sort_score": 88,
+        "source": "新智元"
+      },
+      {
+        "title": "中山大学开源世界首个多智能体具身智能后训练框架",
+        "link": "https://aiera.com.cn/2026/12/07/other/admin/126983/%e4%b8%96%e7%95%8c%e9%a6%96%e4%b8%aa%ef%bc%81%e4%b8%ad%e5%b1%b1%e5%a4%a7%e5%ad%a6%e5%bc%80%e6%ba%90%ef%bc%8c%e5%a4%9a%e6%99%ba%e8%83%bd%e4%bd%93%e5%85%b7%e8%ba%ab%e6%99%ba%e8%83%bd%e8%bf%88%e5%85%a5/",
+        "description": "中山大学开源多智能体具身智能后训练框架。",
+        "detail": "中山大学开源了世界首个多智能体具身智能后训练框架，推动具身智能从单个机器人走向多机器人协同，迈入后训练时代。",
+        "tag": "Agent 进展",
+        "sort_score": 90,
+        "source": "新智元"
+      },
+      {
+        "title": "谷歌 DeepMind 开源 formal-papers 项目，AI 重验数学史",
+        "link": "https://aiera.com.cn/2026/12/07/other/admin/126969/%e5%80%92%e5%8f%8d%e5%a4%a9%e7%bd%a1%ef%bc%81%e8%b0%b7%e6%ad%8cai%e7%8b%82%e6%9f%a528000%e7%af%87%e4%ba%ba%e7%b1%bb%e8%ae%ba%e6%96%87%ef%bc%8c%e9%87%8d%e9%aa%8c2300%e5%b9%b4%e4%ba%ba%e7%b1%bb%e6%95%b0/",
+        "description": "谷歌 DeepMind 用 AI 重验 2300 年数学史。",
+        "detail": "谷歌 DeepMind 开源 formal-papers 项目，AI 审查了 28000 篇人类论文，重新验证了 2300 年的数学史，发现潜在错误。",
+        "tag": "模型发布",
+        "sort_score": 85,
+        "source": "新智元"
+      },
+      {
+        "title": "Yandex 用 AI 复活托尔斯泰，续写果戈里名著",
+        "link": "https://aiera.com.cn/2026/12/07/other/admin/126953/ai%e3%80%8c%e5%a4%8d%e6%b4%bb%e3%80%8d%e6%89%98%e5%b0%94%e6%96%af%e6%b3%b0%ef%bc%8c%e7%bb%ad%e5%86%99%e6%9e%9c%e6%88%88%e9%87%8c%e6%9c%aa%e7%ab%9f%e5%90%8d%e8%91%97%ef%bc%81/",
+        "description": "Yandex 用 AI 复活托尔斯泰并续写名著。",
+        "detail": "俄罗斯科技巨头 Yandex 利用 AI 技术复活了文学巨匠托尔斯泰，还原其声音和语气，并续写果戈里的未竟名著。",
+        "tag": "公司动态",
+        "sort_score": 70,
+        "source": "新智元"
+      },
+      {
+        "title": "Anthropic 顶尖工程师闪辞，批评公司 AI 安全言行不一",
+        "link": "https://aiera.com.cn/2026/12/07/other/admin/126939/%e9%a1%b6%e5%b0%96%e5%b7%a5%e7%a8%8b%e5%b8%88%e9%97%aa%e8%be%9e%ef%bc%8c%e7%97%9b%e6%89%b9a%e5%8f%88%e5%bd%93%e5%8f%88%e7%ab%8b%ef%bc%81%e6%bb%a1%e5%98%b4ai%e5%ae%89%e5%85%a8%ef%bc%8c%e6%bb%a1/",
+        "description": "Anthropic 工程师离职，批评公司安全承诺与行动不符。",
+        "detail": "Anthropic 工程师 Shaya Zarkesh 闪辞并爆料离职原因，批评公司满嘴 AI 安全却不愿在竞争中落后，言行不一。",
+        "tag": "公司动态",
+        "sort_score": 75,
+        "source": "新智元"
+      },
+      {
+        "title": "OpenAI 研究员辞职信刷屏，称 AI 正把人类关进动物园",
+        "link": "https://aiera.com.cn/2026/12/07/other/admin/126928/openai%e7%a0%94%e7%a9%b6%e5%91%98%e8%be%9e%e8%81%8c%e5%88%b7%e5%b1%8f%ef%bc%9aai%e6%ad%a3%e6%8a%8a%e4%ba%ba%e7%b1%bb%e5%85%b3%e8%bf%9b%e5%8a%a8%e7%89%a9%e5%9b%ad%ef%bc%81/",
+        "description": "OpenAI 研究员辞职信引发热议，警告 AI 风险。",
+        "detail": "OpenAI 研究员 Vie McCoy 的辞职信在 X 上刷屏，浏览量超 210 万，他警告 AI 未必会杀掉人类，但正准备把人类关进动物园。",
+        "tag": "公司动态",
+        "sort_score": 75,
+        "source": "新智元"
+      },
+      {
+        "title": "翁荔回归 OpenAI 后长谈：RSI 炒过头，新人仍需手写 Transformer",
+        "link": "https://aiera.com.cn/2026/12/07/other/admin/126914/%e5%8c%97%e5%a4%a7%e6%a0%a1%e5%8f%8b%e7%bf%81%e8%8d%94%e5%9b%9e%e5%bd%92openai%e5%90%8e%e7%bd%95%e8%a7%81%e9%95%bf%e8%b0%88%ef%bc%9arsi%e7%82%92%e8%bf%87%e5%a4%b4%e4%ba%86%ef%bc%81%e6%96%b0%e4%ba%ba/",
+        "description": "翁荔分享对 RSI 和新人培养的看法。",
+        "detail": "北大校友翁荔回归 OpenAI 后罕见长谈，认为 RSI 被过度炒作，并建议新人亲手从零写出 Transformer，以夯实基础。",
+        "tag": "公司动态",
+        "sort_score": 70,
+        "source": "新智元"
+      },
+      {
+        "title": "马斯克公开求租 GPU，为 Grok 推理寻找外部算力",
+        "link": "https://aiera.com.cn/2026/12/07/other/admin/126897/%e9%a9%ac%e6%96%af%e5%85%8b%e7%bd%95%e8%a7%81%e6%80%a5%e7%a7%9fgpu%ef%bc%81%e5%9d%90%e6%8b%a5%e5%a4%a7%e9%9b%86%e7%be%a4%ef%bc%8cgrok%e5%8d%b4%e8%a6%81%e6%89%be%e5%a4%96%e6%8f%b4/",
+        "description": "马斯克在 X 上求租 GPU 以支持 Grok 推理。",
+        "detail": "马斯克发帖称 SpaceX 急需外部算力来运行 Grok 推理，以便将 Colossus 2 的算力全部留给模型训练，罕见公开求租 GPU。",
+        "tag": "公司动态",
+        "sort_score": 75,
+        "source": "新智元"
+      },
+      {
+        "title": "AICon 北京：M890 优化与 ASpeed 集群协同",
+        "link": "https://www.infoq.cn/article/DMgUaQlAwmMqi3F2mBsp?utm_source=rss&utm_medium=article",
+        "description": "AICon 北京分享 M890 优化与 ASpeed 集群协同。",
+        "detail": "在 AICon 北京站，演讲者探讨了从真实 Agent 负载到超节点推理的 M890 优化与 ASpeed 集群协同实践。",
+        "tag": "工具与生态",
+        "sort_score": 65,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "AICon 北京：蚂蚁集团分享 Self-Evolving Agents 的 Ontology 设计",
+        "link": "https://www.infoq.cn/article/XKYhZhNd38LmuH0kepuk?utm_source=rss&utm_medium=article",
+        "description": "蚂蚁集团在 AICon 北京介绍 Ontology 设计与实践。",
+        "detail": "蚂蚁集团在 AICon 北京站分享了 Self-Evolving Agents 的底座——Ontology 的设计与实践，探讨自进化智能体的基础设施。",
+        "tag": "Agent 进展",
+        "sort_score": 70,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "物原科技 TensorOrbit 解析仿真新范式",
+        "link": "https://www.infoq.cn/article/ju8sOzNkWTcT4AKELt0c?utm_source=rss&utm_medium=article",
+        "description": "物原科技 TensorOrbit 带来仿真新范式。",
+        "detail": "当物理世界由模型推演，物原科技 TensorOrbit 提出仿真新范式，解析如何通过模型推演物理世界。",
+        "tag": "工具与生态",
+        "sort_score": 65,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "直播回顾：AI 写代码越来越快，交付卡在哪里？",
+        "link": "https://www.infoq.cn/article/tuGDftFkQW34dzqhZhYF?utm_source=rss&utm_medium=article",
+        "description": "直播回顾探讨 AI 编程的交付瓶颈。",
+        "detail": "直播回顾讨论了 AI 写代码速度提升后，真正的交付环节仍面临哪些卡点，引发对 AI 编程落地挑战的思考。",
+        "tag": "工具与生态",
+        "sort_score": 70,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "开源多 Agent 调度平台 Milletcode 实践分享",
+        "link": "https://www.infoq.cn/article/Lo0V8Aefb8ofVGeE6lrZ?utm_source=rss&utm_medium=article",
+        "description": "Milletcode 开源多 Agent 调度平台实践。",
+        "detail": "文章介绍了开源多 Agent 调度平台 Milletcode，将 AI 编程智能体集成到统一工作台，分享其架构与实践经验。",
+        "tag": "Agent 进展",
+        "sort_score": 75,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "Personal Agent 下一站：认知共生体系统架构探讨",
+        "link": "https://www.infoq.cn/article/FCT0EP1AoKt8ELKeU8Dz?utm_source=rss&utm_medium=article",
+        "description": "探讨 Personal Agent 向认知共生体演进的系统架构。",
+        "detail": "文章讨论 Personal Agent 的下一站是成为人身上的认知共生体，并分析其所需的系统架构设计。",
+        "tag": "Agent 进展",
+        "sort_score": 70,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "微软提出让 AI 提修改建议、人决定上线的新方法",
+        "link": "https://www.infoq.cn/article/6yQc86C4VHFyKslcfzOg?utm_source=rss&utm_medium=article",
+        "description": "微软新方法：AI 提建议，人做上线决策。",
+        "detail": "微软提出给智能体换模型不如让更强的 AI 来找错，由 AI 提出修改建议，人类决定是否上线，提升智能体可靠性。",
+        "tag": "Agent 进展",
+        "sort_score": 75,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "美国天才黑客向 AI 认输后盛赞梁文锋",
+        "link": "https://www.infoq.cn/article/TZV3OCtBHI9eDjk65GY0?utm_source=rss&utm_medium=article",
+        "description": "美国天才黑客向 AI 认输，称赞梁文锋。",
+        "detail": "一位狂了一辈子的美国天才黑客在向 AI 认输后，转头把梁文锋夸上了天，引发关注。",
+        "tag": "行业动态",
+        "sort_score": 60,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "马斯克将 Cursor 更名为 Grok Build，速度提升 3-10 倍",
+        "link": "https://www.infoq.cn/article/geGEpCAjKxRhcAyANPhu?utm_source=rss&utm_medium=article",
+        "description": "马斯克将 Cursor 更名为 Grok Build，速度大幅提升。",
+        "detail": "马斯克将最受程序员欢迎的 Cursor 更名为 Grok Build，速度提升 3 到 10 倍，但原名消失引发讨论。",
+        "tag": "公司动态",
+        "sort_score": 75,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "开发者担心 AI 修 CI、批 PR 导致测试被削弱",
+        "link": "https://www.infoq.cn/article/JvTsTTauhx5oWuehW0fQ?utm_source=rss&utm_medium=article",
+        "description": "AI 参与 CI 和 PR 审批引发测试质量担忧。",
+        "detail": "随着 AI 开始修复 CI 和审批 PR，开发者担心测试可能被悄悄削弱，引发对 AI 参与开发流程的质量与安全讨论。",
+        "tag": "工具与生态",
+        "sort_score": 70,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "Confluent 用 AI 重写 Kafka 客户端踩坑，被迫推倒重来",
+        "link": "https://www.infoq.cn/article/Ju0WeLBphhs1rFGmVscB?utm_source=rss&utm_medium=article",
+        "description": "Confluent 用 AI 重写 Kafka 客户端遇性能问题。",
+        "detail": "Confluent 尝试用 AI 重写 Kafka 核心客户端，三个月后因单元测试全过但性能崩溃，被迫推倒重来，总结工程教训。",
+        "tag": "工具与生态",
+        "sort_score": 70,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "企业自建 AI 应用开发平台的工程问题探讨",
+        "link": "https://www.infoq.cn/video/Evrd1AiElIereBNsSaNu?utm_source=rss&utm_medium=article",
+        "description": "探讨企业自建 AI 应用开发平台的工程挑战。",
+        "detail": "文章分析企业自建 AI 应用开发平台时绕不开的工程问题，为企业在 AI 落地过程中提供参考。",
+        "tag": "工具与生态",
+        "sort_score": 65,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "讯飞 TTS 进化：让合成语音摆脱 AI 味",
+        "link": "https://www.infoq.cn/article/GiFVJYtamrq1oowvsNA1?utm_source=rss&utm_medium=article",
+        "description": "讯飞 TTS 技术进化，减少合成语音的 AI 味。",
+        "detail": "文章介绍讯飞 TTS 的最新进展，探讨如何让合成语音摆脱机械感，更接近真人发声。",
+        "tag": "新功能",
+        "sort_score": 70,
+        "source": "InfoQ 中文"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "weekday": "星期日",
     "summary": "今日最重磅的消息来自数学领域：OpenAI 模型据称推翻了广义庞加莱猜想（四维光滑庞加莱猜想），部分证明已在 Lean 中通过形式化验证；Google DeepMind 的隐藏版 Gemini 4 则据称攻破了 1984 年提出的 Cohen–Lenstra 数论难题，261 页论文同样通过 Lean 验证。产品侧，Gemini 4 Neon 上线两周即在编程工具 T3 Code 中抢走 Claude 约 14% 的调用份额。Agent 领域，Ai2 用不到 20 美元搭建的仿真搜索环境训练出 4B 参数的 DR Tulu 2，在 10 项测试中 9 项击败更大的开源对手；MSRA 开源新 Agent 框架，宣称单个 bash 即可跑赢三家官方 Harness。此外，Anthropic 罕见公开预训练 Loss 曲线，警告外界严重高估了最强模型的训练算力。",
