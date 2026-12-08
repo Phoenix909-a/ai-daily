@@ -2,148 +2,274 @@
   {
     "date": "2026-12-08",
     "weekday": "星期二",
-    "summary": "今日焦点集中在基座模型的密集迭代：GPT-6.3 与 Sonnet 5.6 双双传出偷跑/灰测消息，OpenAI 被指\"回来了\"。Agent 领域迎来重要评测——斯坦福实测 23 款 Agent 日常任务，最强仅能完成一半，引发对 Agent 可靠性的反思。国内方面，讯飞医疗影像大模型在哈佛 ReXrank 榜单夺冠，MiniMax 将 KV Cache 成本降低 99.",
+    "summary": "Anthropic 发布 AI Agent 生产落地指南，强调先评估简单代码能否替代 Agent，并给出五阶段流程。GPT-6.3 与 Sonnet 5.6 传出\"偷跑\"消息，基础模型竞争持续升温。阿里发布视频生成模型 HappyWan，号称准 SOTA，支持 45 秒直出与 70 个全模态参考。",
     "news": [
       {
-        "title": "Suno 将推出 AI 音乐透明度标签，但未解释如何衡量人类贡献",
-        "link": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
-        "description": "Suno 计划在未来几周推出新透明度功能，按人类努力程度标注 AI 音乐。",
-        "detail": "Suno 宣布将推出新的透明度功能，旨在根据人类在音乐创作中的努力程度对 AI 音乐进行标注。然而，公司并未详细说明如何衡量创造力或人类贡献的具体标准。此举可能旨在回应外界对 AI 音乐版权和原创性的质疑。",
-        "tag": "公司动态",
+        "title": "Anthropic 发布 AI Agent 生产落地指南",
+        "link": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+        "description": "Anthropic 发布实用指南，建议企业构建 AI Agent 前先评估简单代码是否足够。",
+        "detail": "Anthropic 发布了一份关于将 AI Agent 投入生产的实用指南，基于其自身经验。指南建议企业在构建复杂 AI Agent 之前，先检查简单的代码方案是否能满足需求，以避免过度工程化。",
+        "tag": "Agent 进展",
+        "sort_score": 85,
+        "source": "The Decoder"
+      },
+      {
+        "title": "AI 加速抗衰老药物研发，但证据仍不明确",
+        "link": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
+        "description": "AI 正使抗衰老药物研发更快更便宜，但疗效证明仍难以实现。",
+        "detail": "哈佛遗传学家 David Sinclair 表示长寿研究正迎来其“ChatGPT 时刻”。AI 技术正在加速抗衰老药物的发现过程并降低成本，然而临床证据仍然难以获得，距离真正有效的抗衰老药物还有距离。",
+        "tag": "行业动态",
         "sort_score": 65,
         "source": "The Decoder"
       },
       {
-        "title": "Suncly 推出 Agent 工具保障服务",
-        "link": "https://www.producthunt.com/products/suncly",
-        "description": "Suncly 发布面向 Agent 工具保障的新服务，确保工具可靠性与安全性。",
-        "detail": "Suncly 推出了名为 Agent Tool Assurance 的服务，旨在为 AI Agent 使用的工具提供保障，确保其可靠性和安全性。该服务可能包括工具验证、监控和故障恢复等功能，帮助开发者构建更稳健的 Agent 应用。",
-        "tag": "工具与生态",
+        "title": "研究显示 AI 系统在筹款和签名收集上超越资深人士",
+        "link": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
+        "description": "英国 AI 安全研究所回顾两年研究，发现 AI 在影响力操作中表现优于人类专家。",
+        "detail": "英国 AI 安全研究所审查了两年关于 AI 影响力的研究，发现 AI 系统在筹集资金和收集签名方面比经验丰富的人类专业人士更有效。这引发了对 AI 被用于政治操纵和虚假信息活动的担忧。",
+        "tag": "行业动态",
         "sort_score": 70,
+        "source": "The Decoder"
+      },
+      {
+        "title": "中国政策声音呼吁欧洲将美国 AI 主导视为真正威胁",
+        "link": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/",
+        "description": "中国分析师 Victor Gao 认为开源 AI 是应对美国技术主导的关键武器。",
+        "detail": "中国分析师 Victor Gao 表示，欧洲应该将美国 AI 主导地位视为真正的威胁，而非中国产能过剩。他认为开源 AI 是应对美国技术霸权的关键武器，并呼吁中欧在此领域合作。",
+        "tag": "行业动态",
+        "sort_score": 60,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Suno 推出 AI 音乐透明度标签但未解释创造力衡量标准",
+        "link": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
+        "description": "Suno 将推出新透明度功能，按人类参与度标注 AI 音乐，但未说明如何衡量创造力。",
+        "detail": "Suno 计划在未来几周推出新的透明度功能，旨在根据人类努力程度对 AI 音乐进行标注。然而，该公司并未解释如何衡量创造力或人类参与度，引发了对标签准确性和实用性的质疑。",
+        "tag": "新功能",
+        "sort_score": 70,
+        "source": "The Decoder"
+      },
+      {
+        "title": "纽约时报起诉 SpaceXAI 涉嫌用版权作品训练 Grok",
+        "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+        "description": "纽约时报对 SpaceXAI 提起诉讼，指控其未经授权使用版权作品训练 Grok 模型。",
+        "detail": "纽约时报已对 SpaceXAI 提起诉讼，指控该公司未经授权使用其版权作品训练 Grok 模型。此前，纽约时报已对 OpenAI、微软和 Perplexity 提起过类似诉讼，显示出媒体对 AI 版权问题的持续关注。",
+        "tag": "公司动态",
+        "sort_score": 75,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "Grubhub 联合创始人 AI 食品订购初创公司 Bites 融资 600 万美元",
+        "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+        "description": "Bites 专注于通过连接消费者和餐厅来颠覆在线食品订购和配送市场。",
+        "detail": "由 Grubhub 联合创始人创办的 AI 原生食品订购初创公司 Bites 成功融资 600 万美元。该公司利用 AI 技术连接消费者与餐厅，旨在颠覆现有的在线食品订购和配送市场。",
+        "tag": "公司动态",
+        "sort_score": 60,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "Inco AI 利用 AI Agent 加速 AI 推理",
+        "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+        "description": "成立六个月的 Inco 融资 4500 万美元，使用 AI Agent 优化其他 AI 模型的推理速度。",
+        "detail": "成立仅六个月的初创公司 Inco 已融资 4500 万美元，其核心技术是利用 AI Agent 来加速其他 AI 模型的推理过程。这种方法有望显著提升 AI 系统的运行效率，降低计算成本。",
+        "tag": "Agent 进展",
+        "sort_score": 80,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "纽约时报起诉马斯克 SpaceX 侵犯 Grok 版权",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+        "description": "纽约时报指控 SpaceX 未经授权使用其内容训练 Grok，提起版权侵权诉讼。",
+        "detail": "纽约时报对埃隆·马斯克的 SpaceX 公司提起诉讼，指控其未经授权使用纽约时报的内容来训练 Grok 模型。这是纽约时报针对 AI 公司系列版权诉讼中的最新一起，凸显了内容创作者与 AI 开发者之间的法律冲突。",
+        "tag": "公司动态",
+        "sort_score": 75,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "英伟达秘密中国交易、蓝色起源达 1400 亿美元、Agentic 工程现状",
+        "link": "https://tldr.tech/tech/2026-12-08",
+        "description": "综合新闻简报：英伟达中国交易、蓝色起源估值、Agentic 工程发展现状。",
+        "detail": "本期新闻简报涵盖多个话题：英伟达被曝与中国达成秘密交易；蓝色起源估值达到 1400 亿美元；以及 Agentic 工程（智能体工程）的当前发展状况和趋势。",
+        "tag": "行业动态",
+        "sort_score": 50,
+        "source": "TLDR AI"
+      },
+      {
+        "title": "个人随笔：我为何制作某些东西",
+        "link": "https://www.bensbites.com/p/i-dunno-why-i-make-some-things",
+        "description": "一篇关于创作动机的个人随笔，与 AI 无关。",
+        "detail": "这是一篇个人随笔，作者探讨了自己制作某些东西的原因，并澄清这并非拖延症。内容与 AI 模型或 Agent 无关。",
+        "tag": "行业动态",
+        "sort_score": 10,
+        "source": "Ben's Bites"
+      },
+      {
+        "title": "Millennium 扩大对 OpenAI 模型和专家的访问权限",
+        "link": "https://openai.com/index/millennium-expands-openai-access",
+        "description": "Millennium 与 OpenAI 达成多年协议，扩大对 ChatGPT 和 Codex 的访问。",
+        "detail": "Millennium 宣布扩大与 OpenAI 的多年合作协议，将获得更广泛的 ChatGPT 和 Codex 模型访问权限。OpenAI 的工程师也将与 Millennium 团队更紧密合作，共同推进 AI 在金融领域的应用。",
+        "tag": "公司动态",
+        "sort_score": 65,
+        "source": "OpenAI News"
+      },
+      {
+        "title": "AdFusion AI 产品发布",
+        "link": "https://www.producthunt.com/products/adfusion-ai",
+        "description": "AdFusion AI 相关产品信息，缺乏详细内容。",
+        "detail": "关于 AdFusion AI 的新闻条目，但缺乏具体细节和背景信息，无法提供详细摘要。",
+        "tag": "工具与生态",
+        "sort_score": 30,
         "source": "Product Hunt"
       },
       {
-        "title": "AXL 推出 AI 技能网络研讨会",
-        "link": "https://www.producthunt.com/products/axl-2",
-        "description": "AXL 举办网络研讨会，分享 AI 技能相关知识与实践。",
-        "detail": "AXL 举办了一场关于 AI 技能的网络研讨会，内容可能涵盖 AI 技能的发展趋势、应用案例和最佳实践。该活动旨在帮助参与者提升 AI 技能，了解行业最新动态。",
-        "tag": "行业动态",
+        "title": "Agnost AI 推出 Evals 评估工具",
+        "link": "https://www.producthunt.com/products/agnost-ai",
+        "description": "Agnost AI 发布 Evals 产品，具体功能未详细说明。",
+        "detail": "Agnost AI 推出了名为 Evals 的评估工具，但新闻条目缺乏具体细节，无法确定其具体功能和目标用户。",
+        "tag": "工具与生态",
         "sort_score": 40,
         "source": "Product Hunt"
       },
       {
         "title": "Trigger.dev 推出 Agent 可观测性功能",
         "link": "https://www.producthunt.com/products/trigger-dev",
-        "description": "Trigger.dev 发布 Agent 可观测性工具，帮助开发者监控和调试 Agent。",
-        "detail": "Trigger.dev 推出了 Agent 可观测性功能，使开发者能够监控、追踪和调试 AI Agent 的运行状态。该功能可能包括日志记录、性能指标和错误追踪等，有助于提升 Agent 的可靠性和开发效率。",
-        "tag": "工具与生态",
-        "sort_score": 75,
-        "source": "Product Hunt"
-      },
-      {
-        "title": "Agnost AI 推出评估工具 Evals",
-        "link": "https://www.producthunt.com/products/agnost-ai",
-        "description": "Agnost AI 发布 Evals 评估工具，用于衡量 AI 模型和 Agent 性能。",
-        "detail": "Agnost AI 推出了名为 Evals 的评估工具，旨在帮助开发者系统化地评估 AI 模型和 Agent 的性能。该工具可能提供多种评估指标和自动化测试流程，助力模型选型和优化。",
+        "description": "Trigger.dev 发布针对 AI Agent 的可观测性工具，帮助开发者监控 Agent 运行。",
+        "detail": "Trigger.dev 推出了 Agent 可观测性功能，旨在帮助开发者监控和调试 AI Agent 的运行状态。该工具可能提供日志、追踪和性能指标等功能，提升 Agent 应用的可靠性和可维护性。",
         "tag": "工具与生态",
         "sort_score": 70,
         "source": "Product Hunt"
       },
       {
-        "title": "国内公司跑通芯片级抗量子安全底座底层固件",
-        "link": "https://www.qbitai.com/2026/12/515980.html",
-        "description": "国内公司成功研发芯片级抗量子安全底座，并完成底层固件验证。",
-        "detail": "在科技巨头呼吁密码升级的背景下，国内已有公司跑通了芯片级抗量子安全底座的底层固件，能够守护从终端到边缘的核心数据资产。这标志着抗量子密码技术在实际硬件层面的应用取得进展，为未来安全通信奠定基础。",
+        "title": "AXL 举办 AI 技能网络研讨会",
+        "link": "https://www.producthunt.com/products/axl-2",
+        "description": "AXL 举办关于 AI 技能的网络研讨会，具体内容未详细说明。",
+        "detail": "AXL 将举办一场关于 AI 技能的网络研讨会，但新闻条目缺乏具体细节，无法确定研讨会的主题和讲师信息。",
         "tag": "行业动态",
-        "sort_score": 75,
+        "sort_score": 30,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "Tarrasmart 推出 Agent+ 产品",
+        "link": "https://www.producthunt.com/products/agent-by-tarrasmart",
+        "description": "Tarrasmart 发布 Agent+ 产品，具体功能未详细说明。",
+        "detail": "Tarrasmart 推出了名为 Agent+ 的产品，但新闻条目缺乏具体细节，无法确定其功能和应用场景。",
+        "tag": "Agent 进展",
+        "sort_score": 40,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "MEET2027 大会倒计时 1 天",
+        "link": "https://www.qbitai.com/2026/12/515992.html",
+        "description": "MEET2027 大会即将于明天举行，敬请期待。",
+        "detail": "MEET2027 大会进入倒计时最后一天，活动将于明天正式举行。主办方提醒参与者不见不散，但未透露具体议程和嘉宾信息。",
+        "tag": "行业动态",
+        "sort_score": 30,
         "source": "量子位"
       },
       {
-        "title": "GPT-6.3 和 Sonnet 5.6 疑似提前泄露，基模竞争白热化",
+        "title": "国内公司实现芯片级抗量子安全底座固件级突破",
+        "link": "https://www.qbitai.com/2026/12/515980.html",
+        "description": "国内公司跑通芯片级抗量子密码升级底层固件，守护核心数据资产。",
+        "detail": "在科技巨头呼吁密码升级的背景下，国内已有公司成功跑通芯片级抗量子安全底座的底层固件。该技术旨在守护从终端到边缘的核心数据资产，应对未来量子计算对现有加密体系的威胁。",
+        "tag": "行业动态",
+        "sort_score": 60,
+        "source": "量子位"
+      },
+      {
+        "title": "GPT-6.3 和 Sonnet 5.6 疑似泄露，基础模型竞争加剧",
         "link": "https://www.qbitai.com/2026/12/515954.html",
-        "description": "GPT-6.3 和 Sonnet 5.6 模型信息偷跑，显示基础模型竞争持续升温。",
-        "detail": "有消息称 GPT-6.3 和 Sonnet 5.6 两款模型信息提前泄露，表明基础模型领域的竞争愈发激烈。报道还提到以 87 美元成本生成复杂 3D 大作，可能涉及模型能力展示。这些进展预示着新一轮模型发布潮即将到来。",
+        "description": "GPT-6.3 和 Sonnet 5.6 信息偷跑，基础模型竞争持续白热化。",
+        "detail": "有消息称 GPT-6.3 和 Sonnet 5.6 两款模型信息提前泄露，显示基础模型领域的竞争仍在激烈进行。报道还提到仅用 87 美元就能生成复杂 3D 大作，展示了 AI 能力的快速进步。",
+        "tag": "模型发布",
+        "sort_score": 95,
+        "source": "量子位"
+      },
+      {
+        "title": "光合智能推出物理 AI 引擎优化数据中心算力调度",
+        "link": "https://www.qbitai.com/2026/12/515936.html",
+        "description": "光合智能发布物理 AI 引擎，重构算力基础设施“算电热冷”调度确定性。",
+        "detail": "面对算力狂奔带来的挑战，光合智能推出了物理 AI 引擎，旨在解决数据中心“算电热冷”的协同调度问题。该引擎通过物理 AI 技术提升算力基础设施的确定性和效率，优化能源使用。",
+        "tag": "工具与生态",
+        "sort_score": 65,
+        "source": "量子位"
+      },
+      {
+        "title": "阿里发布视频生成模型 HappyWan，实测准 SOTA",
+        "link": "https://www.qbitai.com/2026/12/515917.html",
+        "description": "阿里视频生成模型 HappyWan 实测接近 SOTA，支持 45 秒直出和 70 个全模态参考。",
+        "detail": "阿里推出了视频生成模型 HappyWan，实测表现接近 SOTA 水平。该模型支持 45 秒视频直接生成，并可利用多达 70 个全模态参考输入，由 LibTV 联合首发。",
         "tag": "模型发布",
         "sort_score": 90,
         "source": "量子位"
       },
       {
-        "title": "光合智能推出物理 AI 引擎，优化数据中心算力基础设施",
-        "link": "https://www.qbitai.com/2026/12/515936.html",
-        "description": "光合智能发布物理 AI 引擎，用于调度数据中心算电热冷，提升确定性。",
-        "detail": "光合智能推出了物理 AI 引擎，旨在解决算力狂奔下数据中心的“算电热冷”调度问题。该引擎通过物理 AI 技术重构算力基础设施的“确定性”，可能提高能源效率和运行稳定性。这反映了 AI 在基础设施管理领域的应用深化。",
-        "tag": "行业动态",
-        "sort_score": 70,
-        "source": "量子位"
-      },
-      {
-        "title": "阿里视频生成模型 HappyWan 实测达准 SOTA，LibTV 联合首发",
-        "link": "https://www.qbitai.com/2026/12/515917.html",
-        "description": "阿里推出视频生成模型 HappyWan，实测接近 SOTA，支持 45 秒直出。",
-        "detail": "阿里视频生成模型 HappyWan 在实测中表现接近 SOTA，能够 45 秒直出视频，并支持 70 个全模态参考。该模型由 LibTV 联合首发，展示了在视频生成领域的强大能力，可能推动内容创作效率提升。",
-        "tag": "模型发布",
-        "sort_score": 85,
-        "source": "量子位"
-      },
-      {
-        "title": "OmAI 发布面向物理 AI 的 VLX-Decide 决策模型",
+        "title": "OmAI 发布端侧多模态决策模型 VLX-Decide",
         "link": "https://www.qbitai.com/2026/12/515914.html",
-        "description": "OmAI 联汇发布端侧原生多模态模型 VLX-Decide，构建通用大脑底座。",
-        "detail": "OmAI 联汇正式发布了面向物理 AI 的端侧原生多模态模型 VLX-Decide，旨在构建完整的端侧通用大脑底座。该模型可能具备决策能力，适用于机器人、自动驾驶等物理场景，推动端侧 AI 发展。",
+        "description": "OmAI 联汇发布面向物理 AI 的 VLX-Decide 决策模型，构建端侧通用大脑底座。",
+        "detail": "OmAI 联汇正式发布了全新端侧原生多模态模型 VLX-Decide，面向物理 AI 场景。该模型旨在构建完整的端侧通用大脑底座，为物理世界中的 AI 决策提供支持。",
         "tag": "模型发布",
         "sort_score": 85,
         "source": "量子位"
       },
       {
-        "title": "比亚迪董事长王传福与匈牙利总理会面，深化欧洲新能源布局",
+        "title": "比亚迪董事长王传福与匈牙利总理会面，深化欧洲布局",
         "link": "https://www.qbitai.com/2026/12/515904.html",
-        "description": "王传福与匈牙利总理会面，比亚迪将继续加大在匈投资与运营。",
-        "detail": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，讨论深化欧洲新能源产业布局。比亚迪表示将继续加大在匈牙利的投资与运营投入，深化本土产业链合作。此举有助于比亚迪拓展欧洲市场。",
+        "description": "比亚迪董事长王传福与匈牙利总理会面，计划加大在匈投资与运营。",
+        "detail": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，讨论深化欧洲新能源产业布局。比亚迪表示将继续加大在匈牙利的投资与运营投入，深化本土产业链合作。",
         "tag": "公司动态",
         "sort_score": 40,
         "source": "量子位"
       },
       {
-        "title": "比亚迪 11 月销量超 50 万辆创新高，连续 7 个月同比增长",
+        "title": "比亚迪 11 月销量超 50 万辆创新高",
         "link": "https://www.qbitai.com/2026/12/515899.html",
-        "description": "比亚迪 11 月新能源汽车销量达 500170 辆，同比增长 4.16%。",
-        "detail": "比亚迪 11 月新能源汽车销量达到 500170 辆，创下新高，同比增长 4.16%，连续 7 个月实现单月销量同比增长。这显示比亚迪在新能源汽车市场的强劲表现和持续增长势头。",
+        "description": "比亚迪 11 月新能源汽车销量达 500170 辆，连续 7 个月同比增长。",
+        "detail": "比亚迪公布 11 月销量数据，当月新能源汽车销量达到 500170 辆，同比增长 4.16%，创下新高。这也是比亚迪连续第 7 个月实现单月销量同比增长。",
         "tag": "公司动态",
         "sort_score": 40,
         "source": "量子位"
       },
       {
-        "title": "讯飞医疗影像大模型 XONE 登顶哈佛 ReXrank 榜单",
+        "title": "讯飞医疗影像大模型登顶哈佛 ReXrank 榜首",
         "link": "https://www.qbitai.com/2026/12/515891.html",
         "description": "讯飞医疗影像大模型在哈佛 ReXrank 盲测中排名第一，1 万例未公开病例测试。",
-        "detail": "讯飞医疗研发的医学影像大模型 XONE 在哈佛医学院主导的 ReXrank 评测中，对 1 万例未公开病例进行盲测，获得第一。该模型还开创了“影像云平台+大模型”的长期运营新模式，展示了中国 AI 在医疗影像领域的实力。",
+        "detail": "讯飞医疗研发的医学影像大模型 XONE 在哈佛医学院主导的 ReXrank 评测中登顶，在 1 万例未公开病例的盲测中排名第一。该模型还推动了“影像云平台+大模型”的长期运营新模式。",
         "tag": "模型发布",
         "sort_score": 85,
         "source": "量子位"
       },
       {
-        "title": "MiniMax 优化 KV Cache，成本狂降 99.4%",
+        "title": "MiniMax 开源技术将 KV Cache 成本降低 99.4%",
         "link": "https://www.qbitai.com/2026/12/515883.html",
-        "description": "MiniMax 在 M4 模型中大幅降低 KV Cache 成本，降幅达 99.4%。",
-        "detail": "MiniMax 宣布在 M4 模型中通过优化 KV Cache，将成本狂降 99.4%。这一技术突破可能显著降低大模型推理成本，提升效率，对行业产生积极影响。MiniMax M4 仍在持续发力。",
+        "description": "MiniMax 发布新技术，大幅降低 KV Cache 成本，M4 模型持续发力。",
+        "detail": "MiniMax 宣布其源神技术将 KV Cache 成本狂降 99.4%，显著降低大模型推理成本。同时，MiniMax M4 模型仍在持续迭代发力，提升性能。",
         "tag": "模型发布",
-        "sort_score": 85,
+        "sort_score": 90,
         "source": "量子位"
       },
       {
-        "title": "OpenAI、Anthropic 被曝叫停密码学研究，最强模型紧急撤回",
-        "link": "https://aiera.com.cn/2026/12/08/other/admin/127157/%e7%aa%81%e5%8f%91%ef%bc%81openai%e3%80%81anthropic%e8%a2%ab%e6%9b%9d%e5%8f%ab%e5%81%9c%e5%af%86%e7%a0%81%e5%ad%a6%e7%a0%94%e7%a9%b6%ef%bc%8c%e6%9c%80%e5%bc%ba%e6%a8%a1%e5%9e%8b%e5%b7%b2%e8%a2%ab/",
-        "description": "报道称美国政府秘密驳回或撤回多款未问世 AI 模型，涉及密码学研究。",
-        "detail": "多个报道称，OpenAI 和 Anthropic 被曝叫停密码学研究，最强模型已被紧急撤回。据称美国政府秘密驳回或撤回了多款尚未问世的 AI 模型，内幕引发关注。此事可能涉及国家安全和 AI 安全监管。",
+        "title": "2026 昇腾开源软件大会将于 12 月 12 日召开",
+        "link": "https://aiera.com.cn/2026/12/08/other/admin/127159/ai%e6%96%b0%e6%97%b6%e4%bb%a3-%e5%85%b1%e5%bb%ba%e6%96%b0%e7%94%9f%e6%80%81%e4%b8%a82026%e6%98%87%e8%85%be%e5%bc%80%e6%ba%90%e8%bd%af%e4%bb%b6%e5%a4%a7%e4%bc%9a%e5%b0%86%e4%ba%8e12%e6%9c%8812%e6%97%a5/",
+        "description": "昇腾开源软件大会聚焦 Agentic AI 时代的技术演进与开源生态。",
+        "detail": "2026 昇腾开源软件大会将于 12 月 12 日在北京召开，主题为“AI 新时代 共建新生态”。大会将探讨 Agentic AI 时代的技术高速演进如何重塑开发范式，以及开源开放软件在驱动 AI 产业创新中的关键作用。",
         "tag": "行业动态",
-        "sort_score": 80,
+        "sort_score": 50,
         "source": "新智元"
       },
       {
-        "title": "Grok 5 能力引发猜测，马斯克曾称其将成全球最聪明 AI",
+        "title": "OpenAI、Anthropic 被曝叫停密码学研究，最强模型被紧急撤回",
+        "link": "https://aiera.com.cn/2026/12/08/other/admin/127157/%e7%aa%81%e5%8f%91%ef%bc%81openai%e3%80%81anthropic%e8%a2%ab%e6%9b%9d%e5%8f%ab%e5%81%9c%e5%af%86%e7%a0%81%e5%ad%a6%e7%a0%94%e7%a9%b6%ef%bc%8c%e6%9c%80%e5%bc%ba%e6%a8%a1%e5%9e%8b%e5%b7%b2%e8%a2%ab/",
+        "description": "报道称美国政府秘密驳回或撤回多款未问世的 AI 模型，涉及密码学研究。",
+        "detail": "多个报道称，OpenAI 和 Anthropic 被曝叫停密码学研究，美国政府秘密驳回或撤回了多款尚未问世的 AI 模型。据称，硅谷最强 AI 模型已被紧急撤回，但具体内幕和原因尚不明确。",
+        "tag": "公司动态",
+        "sort_score": 85,
+        "source": "新智元"
+      },
+      {
+        "title": "Grok 5 性能展望：马斯克承诺全面领先",
         "link": "https://aiera.com.cn/2026/12/08/other/admin/127146/grok-5%ef%bc%8c%e7%a9%b6%e7%ab%9f%e8%83%bd%e6%9c%89%e5%a4%9a%e5%bc%ba%ef%bc%9f/",
-        "description": "文章探讨 Grok 5 的潜在能力，马斯克曾豪言其将在所有指标上领先。",
-        "detail": "文章讨论了 Grok 5 究竟能有多强，回顾了马斯克一年前的豪言：Grok 5 将以显著优势在所有指标上成为全球最聪明的 AI。随着发布时间临近，外界对这款模型的期待和猜测不断升温。",
+        "description": "马斯克曾豪言 Grok 5 将在所有指标上成为全球最聪明的 AI。",
+        "detail": "文章探讨了 Grok 5 的潜在能力。一年前，马斯克曾公开放下豪言，称 Grok 5 将以显著优势在所有指标上成为全球最聪明的 AI，无一例外。如今业界关注马斯克是否在憋大招。",
         "tag": "模型发布",
         "sort_score": 80,
         "source": "新智元"
@@ -151,8 +277,8 @@
       {
         "title": "哈佛 ReXrank 榜单放榜，中国 AI 包揽四项冠军",
         "link": "https://aiera.com.cn/2026/12/08/other/admin/127132/%e5%93%88%e4%bd%9b%e3%80%8c%e5%88%80%e5%b0%96%e8%80%83%e5%9c%ba%e3%80%8d%e6%94%be%e6%a6%9c%ef%bc%81%e4%b8%ad%e5%9b%bdai%e5%8a%9b%e5%8e%8b%e5%be%ae%e8%bd%af%e3%80%81%e8%b0%b7%e6%ad%8c%ef%bc%8c%e5%8c%85/",
-        "description": "国产 AI 团队在哈佛 ReXrank 评测中战胜微软、谷歌等，包揽四项冠军。",
-        "detail": "在哈佛医学院主导的权威评测榜单 ReXrank 上，由讯飞医疗研发的医学影像大模型 XONE 一举拿下胸部 X 光影像等四项冠军，战胜了微软、谷歌、哈佛和斯坦福等团队。这显示中国 AI 在医学影像领域的领先地位。",
+        "description": "讯飞医疗 XONE 模型在哈佛医学院 ReXrank 评测中力压微软、谷歌，包揽四项冠军。",
+        "detail": "在哈佛医学院主导的权威评测榜单 ReXrank 上，由讯飞医疗研发的医学影像大模型 XONE 一举拿下胸部 X 光影像等四项冠军，战胜了微软、谷歌、哈佛和斯坦福的团队。这显示了中国 AI 在医学影像领域的强劲实力。",
         "tag": "对比评测",
         "sort_score": 85,
         "source": "新智元"
@@ -160,8 +286,8 @@
       {
         "title": "美司法部长称无证据显示黄仁勋及英伟达犯罪",
         "link": "https://aiera.com.cn/2026/12/08/other/admin/127120/%e7%be%8e%e5%8f%b8%e6%b3%95%e9%83%a8%e9%95%bf%ef%bc%9a%e7%9b%ae%e5%89%8d%e6%b2%a1%e6%9c%89%e8%af%81%e6%8d%ae%e6%98%be%e7%a4%ba%e9%bb%84%e4%bb%81%e5%8b%8b%e5%8f%8a%e8%8b%b1%e4%bc%9f%e8%be%be%e7%8a%af/",
-        "description": "美国司法部长表示没有证据表明黄仁勋或英伟达存在犯罪行为。",
-        "detail": "美国司法部长布兰奇在接受电视采访时明确表示，目前没有证据显示黄仁勋或英伟达犯罪。这一表态可能缓解英伟达面临的法律压力，对公司的市场信心有积极影响。",
+        "description": "美国司法部长布兰奇表示，目前没有证据显示黄仁勋或英伟达存在犯罪行为。",
+        "detail": "美国司法部长布兰奇在接受电视采访时明确表示，目前没有证据显示黄仁勋或英伟达犯罪。这一表态可能缓解了英伟达面临的法律不确定性。",
         "tag": "公司动态",
         "sort_score": 60,
         "source": "新智元"
@@ -169,155 +295,29 @@
       {
         "title": "GPT-6.3 大量灰测流出，OpenAI 即将发布新模型",
         "link": "https://aiera.com.cn/2026/12/08/other/admin/127111/gpt-6-3%e5%a4%a7%e9%87%8f%e7%81%b0%e6%b5%8b%e6%b5%81%e5%87%ba%ef%bc%8copenai%e5%9b%9e%e6%9d%a5%e4%ba%86%ef%bc%81/",
-        "description": "GPT-6.3 灰测信息大量流出，OpenAI 或将发布 Astra 与 Sol 版本。",
-        "detail": "有消息称 OpenAI 即将发布 GPT-6.3 Astra 与 GPT-6.3 Sol，大量灰测信息已在网络流传。这预示着 OpenAI 可能重返模型竞争的前沿，引发广泛关注。新模型的具体能力尚未完全披露。",
+        "description": "GPT-6.3 Astra 与 GPT-6.3 Sol 即将发布的消息传遍全网，大量灰测信息流出。",
+        "detail": "有消息称 OpenAI 即将发布 GPT-6.3 Astra 与 GPT-6.3 Sol 两款模型，大量灰度测试信息已在网上流出。报道称“OpenAI 回来了”，暗示新模型可能带来显著性能提升。",
         "tag": "模型发布",
-        "sort_score": 90,
+        "sort_score": 95,
         "source": "新智元"
       },
       {
-        "title": "奥特曼预言人类已站在奇点前夜，无法预测 2029 年",
+        "title": "奥特曼预言人类已站在奇点前夜，2029 年无法预测",
         "link": "https://aiera.com.cn/2026/12/08/other/admin/127080/%e5%a5%a5%e7%89%b9%e6%9b%bc%e6%9c%80%e6%96%b0%e9%a2%84%e8%a8%80%e6%91%8a%e7%89%8c%ef%bc%9a%e4%ba%ba%e7%b1%bb%e5%b7%b2%e7%ab%99%e5%9c%a8%e5%a5%87%e7%82%b9%e5%89%8d%e5%a4%9c%ef%bc%81%e6%a0%b9%e6%9c%ac/",
-        "description": "奥特曼在访谈中表示人类已站在奇点前夜，2029 年难以预测。",
-        "detail": "奥特曼在 a16z 一场长达 46 分钟的访谈中抛出惊人判断：人类已经站在奇点前夜，根本无法预测 2029 年的情况。这一言论引发对 AI 发展速度和未来社会影响的广泛讨论。",
+        "description": "奥特曼在访谈中表示人类已站在奇点前夜，根本无法预测 2029 年的情况。",
+        "detail": "OpenAI CEO 奥特曼在 a16z 一场长达 46 分钟的访谈中抛出惊人判断：人类已经站在奇点前夜。他表示，由于技术发展速度过快，根本无法预测 2029 年世界会是什么样子。",
         "tag": "行业动态",
-        "sort_score": 70,
+        "sort_score": 75,
         "source": "新智元"
       },
       {
-        "title": "中国 AI 模型在美榜单排名不佳，换中国考卷后反转",
+        "title": "中国 AI 模型在西方榜单排名失真，换中国考卷后反转",
         "link": "https://aiera.com.cn/2026/12/08/other/admin/127066/%e4%b8%ad%e5%9b%bdai%e8%a2%ab%e7%be%8e%e5%9b%bd%e6%a6%9c%e5%8d%95%e5%9d%91%e6%83%a8%e4%ba%86%ef%bc%81%e6%8d%a2%e5%bc%a0%e4%b8%ad%e5%9b%bd%e8%80%83%e5%8d%b7%ef%bc%8c%e5%8d%83%e9%97%ae%e3%80%81kimi/",
-        "description": "Vals Index 更新显示中国模型排名靠后，但换中国考卷后千问、Kimi 排名反转。",
-        "detail": "12 月 3 日 Vals Index 更新，千问 Qwen4 Max 得分 61.66%，Kimi K3.1 Pro 得分 60.88%，排名不佳。但文章指出换用中国考卷后，这些模型的排名当场反转，质疑美国榜单的公平性。这反映了 AI 评测标准的地域差异问题。",
+        "description": "Vals Index 更新显示千问、Kimi 排名靠后，但换用中国考卷后排名当场反转。",
+        "detail": "12 月 3 日 Vals Index 更新，千问 Qwen4 Max 得分 61.66%，Kimi K3.1 Pro 得分 60.88%，排名靠后。然而文章指出，中国 AI 被美国榜单“坑惨了”，换用中国考卷后，千问和 Kimi 的排名当场反转，引发对评测基准公平性的讨论。",
         "tag": "对比评测",
         "sort_score": 80,
         "source": "新智元"
-      },
-      {
-        "title": "斯坦福实测 23 款 Agent，最强仅能完成一半日常任务",
-        "link": "https://aiera.com.cn/2026/12/08/other/admin/127051/agent%e6%97%a5%e5%b8%b8%e4%bb%bb%e5%8a%a1%e9%9d%a0%e5%be%97%e4%bd%8f%e5%90%97%ef%bc%9f%e6%96%af%e5%9d%a6%e7%a6%8f%e5%ae%9e%e6%b5%8b23%e6%ac%be%ef%bc%8c%e6%9c%80%e5%bc%ba%e5%8f%aa%e8%83%bd%e5%ae%8c/",
-        "description": "斯坦福对 23 款 AI Agent 进行日常任务测试，最强模型仅完成一半。",
-        "detail": "斯坦福大学对 23 款 AI Agent 进行了日常任务可靠性测试，发现即使最强的 Agent 也只能完成约一半的任务。研究指出，Agent 能自己上网、开浏览器、写文件、跑代码，但交上来的成果是否算“做完了”仍存疑。这揭示了 Agent 在实际应用中的局限性。",
-        "tag": "对比评测",
-        "sort_score": 85,
-        "source": "新智元"
-      },
-      {
-        "title": "Anthropic CEO 呼吁全球 AI 研发暂停",
-        "link": "https://aiera.com.cn/2026/12/08/other/admin/127039/anthropic-ceo%e6%9c%80%e6%96%b0%e6%9a%b4%e8%ae%ba%ef%bc%9a%e5%85%a8%e7%90%83ai%e9%83%bd%e8%af%a5%e4%b8%80%e8%b5%b7%e8%b8%a9%e5%88%b9%e8%bd%a6%ef%bc%81/",
-        "description": "Anthropic CEO Dario Amodei 公开支持全球 AI 研发暂停。",
-        "detail": "Anthropic CEO Dario Amodei 公开表态，支持全球 AI 研发暂停，认为所有 AI 发展都应一起踩刹车。这一“暴论”引发行业热议，反映了对 AI 安全风险的担忧。",
-        "tag": "行业动态",
-        "sort_score": 75,
-        "source": "新智元"
-      },
-      {
-        "title": "火山引擎为 PICO 注入 AI 画质增强引擎",
-        "link": "https://www.infoq.cn/article/iSXCj5Gk1wTTlZXIPPvi?utm_source=rss&utm_medium=article",
-        "description": "火山引擎为 PICO 提供 AI 画质增强技术，提升超高清画质。",
-        "detail": "火山引擎为 PICO 注入了 AI 画质增强“引擎”，在硬件就位的情况下提升超高清画质。该技术可能通过 AI 算法优化图像和视频质量，改善 VR 设备的视觉体验。",
-        "tag": "新功能",
-        "sort_score": 70,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "Strands Evals 与 Amazon Bedrock AgentCore 实践指南发布",
-        "link": "https://www.infoq.cn/article/jKXQiuzE2GiZ8U5cklHE?utm_source=rss&utm_medium=article",
-        "description": "文章介绍如何评估具备 Skills 能力的 Agent，使用 Strands Evals 和 AgentCore。",
-        "detail": "文章提供了如何评估具备 Skills 能力的 AI Agent 的实践指南，结合 Strands Evals 和 Amazon Bedrock AgentCore 进行说明。内容可能涵盖评估指标、工具使用和最佳实践，帮助开发者构建更可靠的 Agent。",
-        "tag": "工具与生态",
-        "sort_score": 70,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "700 万行引擎用 AI 几周重写 5 遍，性能暴涨 900 倍",
-        "link": "https://www.infoq.cn/article/SmCqbOdFjDCoRGBVKeFJ?utm_source=rss&utm_medium=article",
-        "description": "案例显示 AI 智能体重写 700 万行引擎代码，性能提升 900 倍，但游戏灵魂仍需手写。",
-        "detail": "有案例显示，使用 AI 智能体重写 700 万行游戏引擎代码，几周内重写 5 遍，性能暴涨 900 倍。然而文章指出，智能体只改进 1%，游戏的灵魂依然靠手写。这展示了 AI 在代码重构中的潜力与局限。",
-        "tag": "行业动态",
-        "sort_score": 75,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "讯飞语音大模型支持 202 种方言和 99 种语言",
-        "link": "https://www.infoq.cn/article/dAKBfMI3NSLxcRyimKrp?utm_source=rss&utm_medium=article",
-        "description": "讯飞语音大模型展示多语言能力，支持 202 种方言和 99 种语言。",
-        "detail": "在技术开放麦活动中，讯飞展示了其语音大模型的多语言能力，支持 202 种方言和 99 种语言。这体现了讯飞在语音识别和处理领域的深厚积累，有助于打破语言障碍。",
-        "tag": "模型发布",
-        "sort_score": 75,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "Amodei 回应 Anthropic 质疑，Altman 呼吁行业冷静",
-        "link": "https://www.infoq.cn/article/SK9DfNCf6Ph06yrSoG2D?utm_source=rss&utm_medium=article",
-        "description": "Amodei 怒怼“Anthropic 两张皮”质疑，Altman 奔走呼吁“别发疯”。",
-        "detail": "Anthropic CEO Amodei 对“Anthropic 两张皮”的质疑进行回应，而 OpenAI CEO Altman 则奔走“传道”，疾呼“别发疯”。这反映了 AI 行业领袖在安全与发展问题上的分歧和公开辩论。",
-        "tag": "行业动态",
-        "sort_score": 65,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "基于 AgentCore 构建自学习文旅行业信息抽取 Agent",
-        "link": "https://www.infoq.cn/article/KwlDqLwzoZ5MhFhBcfy8?utm_source=rss&utm_medium=article",
-        "description": "文章介绍如何基于 Amazon Bedrock AgentCore 构建自学习、可进化的文旅信息抽取 Agent。",
-        "detail": "文章分享了基于 Amazon Bedrock AgentCore 构建自学习、可进化的文旅行业近似信息抽取 Agent 的实践。内容可能涉及 Agent 的设计、训练和部署，展示 Agent 在垂直行业的应用。",
-        "tag": "工具与生态",
-        "sort_score": 70,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "HPE ProLiant Gen13 服务器针对 Agent 长期稳定运行优化",
-        "link": "https://www.infoq.cn/article/JQNQkMy5oOPLO8q1CjbH?utm_source=rss&utm_medium=article",
-        "description": "HPE 推出 ProLiant Gen13 服务器，针对 Agent 不下班场景优化长期稳定性和 Token 经济。",
-        "detail": "HPE 推出 ProLiant Gen13 服务器，针对 Agent 不下班、服务器不能只拼峰值的需求，开始计算“长期稳定+Token 经济”。该服务器可能通过硬件优化提升 AI 工作负载的效率和可靠性。",
-        "tag": "工具与生态",
-        "sort_score": 65,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化",
-        "link": "https://www.infoq.cn/article/eKxYqr30hqcMN2NLGf2g?utm_source=rss&utm_medium=article",
-        "description": "AICon 北京分享 AgentLoop 实践，通过观测、评估与实验优化 Agent。",
-        "detail": "在 AICon 北京大会上，分享了 AgentLoop 的实践方法，即通过观测、评估与实验来驱动 Agent 的持续优化。内容可能涵盖工具链和流程，帮助开发者提升 Agent 性能。",
-        "tag": "工具与生态",
-        "sort_score": 70,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "使用 Amazon Bedrock AgentCore 可观察性优化生产代理",
-        "link": "https://www.infoq.cn/article/IZvINEkLzbW61GYEWYfR?utm_source=rss&utm_medium=article",
-        "description": "文章介绍如何利用 Amazon Bedrock AgentCore 的可观察性功能优化生产环境 Agent。",
-        "detail": "文章详细介绍了如何使用 Amazon Bedrock AgentCore 的可观察性功能来优化生产环境中的 AI 代理。内容可能包括监控、日志和性能分析，帮助提升代理的稳定性和效率。",
-        "tag": "工具与生态",
-        "sort_score": 70,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "通过高效提示工程优化 Agent 成本令牌消耗",
-        "link": "https://www.infoq.cn/article/GjsXfPHYx1ArQwQCmJix?utm_source=rss&utm_medium=article",
-        "description": "文章探讨如何通过高效提示工程降低 Agent 的令牌消耗成本。",
-        "detail": "文章属于 AGENTCOST02-BP02 最佳实践，探讨通过高效的提示工程来优化 Agent 成本令牌消耗。内容可能提供提示设计技巧和成本控制策略，帮助降低 AI 应用运营成本。",
-        "tag": "工具与生态",
-        "sort_score": 65,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "OpenCloudOS 重构 AI 时代操作系统，面向 Agent 使用",
-        "link": "https://www.infoq.cn/article/m8S12ZOpLQAYHG1LZ7wE?utm_source=rss&utm_medium=article",
-        "description": "OpenCloudOS 探讨如何从给人用到给 Agent 用，重做 AI 时代的操作系统。",
-        "detail": "文章讨论了 OpenCloudOS 如何针对 AI 时代重做操作系统，从传统的人机交互转向为 Agent 使用设计。这可能涉及系统架构、资源调度和安全机制的变革，以适应 Agent 的广泛部署。",
-        "tag": "工具与生态",
-        "sort_score": 70,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "亚马逊云科技 Strands 团队开源 Factory 智能体",
-        "link": "https://www.infoq.cn/article/eMNgzOP0sk3s9ko8JONB?utm_source=rss&utm_medium=article",
-        "description": "Strands 团队开源 Factory 智能体，用于自主化工程作业。",
-        "detail": "亚马逊云科技 Strands 团队开源了名为 Factory 的智能体，用于自主化工程作业。该智能体可能具备自动化任务执行能力，帮助提升工程效率，推动 Agent 在开发流程中的应用。",
-        "tag": "Agent 进展",
-        "sort_score": 80,
-        "source": "InfoQ 中文"
       }
     ]
   },
