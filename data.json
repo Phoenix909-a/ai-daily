@@ -1,5 +1,327 @@
 [
   {
+    "date": "2026-12-09",
+    "weekday": "星期三",
+    "summary": "今日最重磅的是 OpenAI、微软、英伟达与 Notion 联手成立「可互操作上下文」工作组，推动 Agent 间共享上下文，但谷歌与 Anthropic 缺席。信通院公布全球大模型评测，代码能力前十中仅 MiniMax M4 一款国产模型入围。昆仑万维发布全球首个全音频一体化模型 SkyAudio，阿里千问创作上线视频生成模型 HappyWan。学术侧，NeurIPS 2026 最佳论文颁给英伟达，清华提出打通世界模型与世界动作模型的 UniW(A)M。",
+    "news": [
+      {
+        "title": "SACR 报告：AI 驱动攻击使企业安全防护滞后数周",
+        "link": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/",
+        "description": "SACR 研究发现，所有权不清与表面化安全检查使企业落后于 AI 驱动攻击者数周。",
+        "detail": "SACR 报告指出，自主 AI 代理已将漏洞发现商品化，但企业因所有权不清和表面化安全检查而落后于 AI 驱动攻击者数周。报告呼吁企业明确安全责任并加强自动化防御。",
+        "tag": "行业动态",
+        "sort_score": 70,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Reflection Robotics 发布新模型，瞄准电子制造一次性完成",
+        "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+        "description": "Reflection Robotics 推出新模型，旨在实现电子制造的一次性完成。",
+        "detail": "在物理 AI 热潮中，Reflection Robotics 采取低调策略，发布新模型目标是一次性完成电子制造任务。该模型可能提升制造效率，减少多步骤流程。",
+        "tag": "模型发布",
+        "sort_score": 85,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "纽约州长借助 AI 完成超 500 项改革",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+        "description": "纽约州长 Hochul 宣布利用 AI 推动数百项监管改革。",
+        "detail": "纽约州长 Kathy Hochul 宣布通过 AI 辅助完成了超过 500 项监管改革和变更，涉及数十个机构。这展示了 AI 在政府行政效率提升中的实际应用。",
+        "tag": "行业动态",
+        "sort_score": 65,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "Switch AI 发布",
+        "link": "https://www.producthunt.com/products/switch-11",
+        "description": "Switch AI 相关产品发布，具体细节待披露。",
+        "detail": "Switch AI 发布，可能为新的 AI 工具或平台，但信息有限，需进一步关注。",
+        "tag": "工具与生态",
+        "sort_score": 60,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "Mistral 发布 Crashtral",
+        "link": "https://www.producthunt.com/products/mistral-7b",
+        "description": "Mistral 推出名为 Crashtral 的新模型或工具。",
+        "detail": "Mistral 发布 Crashtral，可能为新的 AI 模型或功能，具体细节尚未明确，但值得关注。",
+        "tag": "模型发布",
+        "sort_score": 85,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "Switch for Claude 发布",
+        "link": "https://www.producthunt.com/products/switch-for-claude",
+        "description": "针对 Claude 的 Switch 工具发布，可能增强其功能。",
+        "detail": "Switch for Claude 发布，可能为 Claude 模型提供新的切换或管理功能，提升使用体验。",
+        "tag": "工具与生态",
+        "sort_score": 70,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "agent-bridge 工具发布",
+        "link": "https://www.producthunt.com/products/agent-bridge-3",
+        "description": "agent-bridge 发布，可能用于连接或桥接 AI 代理。",
+        "detail": "agent-bridge 工具发布，旨在促进 AI 代理之间的互操作或连接，具体功能待进一步了解。",
+        "tag": "工具与生态",
+        "sort_score": 70,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "AI4S 升温，太初元碁强调传统超算与智算深度融合",
+        "link": "https://www.qbitai.com/2026/12/516191.html",
+        "description": "太初元碁在 MEET2027 上指出 AI4S 需超算与智算深度融合。",
+        "detail": "在 MEET2027 大会上，太初元碁表示 AI for Science 升温，技术闭环取决于核心业务场景，传统超算与智算需要深度融合以支撑科学发现。",
+        "tag": "行业动态",
+        "sort_score": 65,
+        "source": "量子位"
+      },
+      {
+        "title": "微软 CEO 长文暗讽 Dario：仅堆砌天才建不起前沿经济体",
+        "link": "https://www.qbitai.com/2026/12/516185.html",
+        "description": "微软 CEO 发表长文，强调构建智能前沿需结合用智能构建前沿。",
+        "detail": "微软 CEO 在最新长文中暗讽 Dario 的观点，指出仅往数据中心塞天才无法建立前沿经济体，必须同时构建智能的前沿和用智能去构建的前沿。",
+        "tag": "公司动态",
+        "sort_score": 70,
+        "source": "量子位"
+      },
+      {
+        "title": "浙大校友三年两夺 NeurIPS 最佳论文，英伟达开源模型加冕",
+        "link": "https://www.qbitai.com/2026/12/516163.html",
+        "description": "英伟达开源模型获 NeurIPS 最佳论文，浙大校友三年内第二次获奖。",
+        "detail": "英伟达在 12 月获得学术界最高认可，其开源模型荣获 NeurIPS 最佳论文奖。获奖者中包括浙大校友，这是该校友三年内第二次获此殊荣。",
+        "tag": "行业动态",
+        "sort_score": 80,
+        "source": "量子位"
+      },
+      {
+        "title": "信通院全球大模型评测：前十仅 MiniMax M4 来自国内",
+        "link": "https://www.qbitai.com/2026/12/516148.html",
+        "description": "信通院公布全球大模型评测结果，代码能力前十中仅 MiniMax M4 为国模。",
+        "detail": "中国信通院公布全球大模型测试结果，代码能力专项 TOP10 中仅 MiniMax M4 来自国内，显示全球大模型代码能力分化明显，国内模型需努力。",
+        "tag": "对比评测",
+        "sort_score": 85,
+        "source": "量子位"
+      },
+      {
+        "title": "信通院全球大模型测试：MiniMax M4 成国模独苗",
+        "link": "https://www.qbitai.com/2026/12/516144.html",
+        "description": "信通院榜单前十中 MiniMax M4 为唯一国内模型。",
+        "detail": "中国信通院全球大模型测试结果公布，榜单前十中仅 MiniMax M4 来自国内，代码能力专项 TOP10 国模仅剩 MiniMax M4，凸显国内模型在代码能力上的差距。",
+        "tag": "对比评测",
+        "sort_score": 85,
+        "source": "量子位"
+      },
+      {
+        "title": "昆仑万维 Skywork AI 推出全球首个全音频一体化模型 SkyAudio",
+        "link": "https://www.qbitai.com/2026/12/516116.html",
+        "description": "SkyAudio 将声音理解、生成与编辑连接至创作流程。",
+        "detail": "昆仑万维旗下 Skywork AI 发布全球首个全音频一体化模型 SkyAudio，该模型将声音理解、生成与编辑功能整合到具体创作流程中，提升音频创作效率。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "量子位"
+      },
+      {
+        "title": "MEET2027 智能未来大会揭晓 2026 中国 AI 风向标",
+        "link": "https://www.qbitai.com/2026/12/516096.html",
+        "description": "MEET2027 大会盘点最值得关注的公司、产品、人物和方案。",
+        "detail": "MEET2027 智能未来大会召开，发布了 2026 年中国 AI 领域最值得关注的公司、产品、人物和方案，被视为行业风向标。",
+        "tag": "行业动态",
+        "sort_score": 60,
+        "source": "量子位"
+      },
+      {
+        "title": "千问创作上线 HappyWan，首次生成限时免费",
+        "link": "https://www.qbitai.com/2026/12/516091.html",
+        "description": "千问创作首发阿里新一代视频生成大模型 HappyWan，限时免费。",
+        "detail": "千问创作平台上线阿里新一代视频生成大模型 HappyWan，并推出首次生成限时免费活动，降低用户体验门槛。",
+        "tag": "新功能",
+        "sort_score": 85,
+        "source": "量子位"
+      },
+      {
+        "title": "觅蜂助力破壳 Poke-Aurora，以数据支撑零样本泛化",
+        "link": "https://aiera.com.cn/2026/12/09/other/admin/127304/%e8%a7%85%e8%9c%82%e5%8a%a9%e5%8a%9b%e7%a0%b4%e5%a3%b3poke-aurora%ef%bc%8c%e4%bb%a5%e6%95%b0%e6%8d%ae%e6%94%af%e6%92%91%e9%9b%b6%e6%a0%b7%e6%9c%ac%e6%b3%9b%e5%8c%96/",
+        "description": "觅蜂科技为破壳机器人 RoboAPI 提供数据支持，实现零样本泛化。",
+        "detail": "破壳机器人推出面向真实物理世界的具身智能 API RoboAPI，上线一个月获超 330 万次动作调用。觅蜂科技为其提供数据支撑，助力实现零样本泛化。",
+        "tag": "Agent 进展",
+        "sort_score": 80,
+        "source": "新智元"
+      },
+      {
+        "title": "NeurIPS 2026 揭榜：英伟达获最佳论文奖",
+        "link": "https://aiera.com.cn/2026/12/09/other/admin/127300/neurips-2026%e6%8f%ad%e6%a6%9c%ef%bc%81%e8%8b%b1%e4%bc%9f%e8%be%be%e8%8e%b7%e6%9c%80%e4%bd%b3%e8%ae%ba%e6%96%87%e5%a5%96/",
+        "description": "NeurIPS 2026 颁奖，英伟达荣获最佳论文奖。",
+        "detail": "全球 AI 顶会 NeurIPS 2026 公布获奖名单，英伟达获得最佳论文奖，现场实况曝光，彰显其在学术研究上的影响力。",
+        "tag": "行业动态",
+        "sort_score": 80,
+        "source": "新智元"
+      },
+      {
+        "title": "OpenAI 首席科学家预警：AI 预训练大爆发在即，人类需设停止点",
+        "link": "https://aiera.com.cn/2026/12/09/other/admin/127278/openai%e9%a6%96%e5%b8%ad%e7%a7%91%e5%ad%a6%e5%ae%b6%e7%bd%95%e8%a7%81%e9%a2%84%e8%ad%a6%ef%bc%81ai%e9%a2%84%e8%ae%ad%e7%bb%83%e5%a4%a7%e7%88%86%e5%8f%91%e5%9c%a8%e5%8d%b3%ef%bc%8c%e4%ba%ba%e7%b1%bb/",
+        "description": "OpenAI 首席科学家 Jakub Pachocki 警告 AI 预训练即将大爆发，呼吁设立停止点。",
+        "detail": "OpenAI 首席科学家 Jakub Pachocki 罕见接受专访，警告 AI 预训练大爆发在即，人类必须设立停止点以确保安全。此前奥特曼称人类已站在奇点前夜。",
+        "tag": "行业动态",
+        "sort_score": 75,
+        "source": "新智元"
+      },
+      {
+        "title": "62 年菲奖级难题“奇点消解”被 450 万行代码突破并通过验证",
+        "link": "https://aiera.com.cn/2026/12/09/other/admin/127267/62%e5%b9%b4%e8%8f%b2%e5%a5%96%e7%ba%a7%e9%9a%be%e9%a2%98%e3%80%8c%e5%a5%87%e7%82%b9%e6%b6%88%e8%a7%a3%e3%80%8d%e7%aa%81%e7%a0%b4%ef%bc%81450%e4%b8%87%e8%a1%8c%e7%a5%9e%e7%a7%98%e4%bb%a3%e7%a0%81/",
+        "description": "匿名代码突破代数几何 62 年难题“奇点消解”，已通过机器验证。",
+        "detail": "一道卡了代数几何 62 年的菲奖级难题“奇点消解”被一份 450 万行的匿名代码推过机器验证，标志着 AI 在数学领域的重大突破。",
+        "tag": "行业动态",
+        "sort_score": 75,
+        "source": "新智元"
+      },
+      {
+        "title": "Anthropic 数学家宣称攻克 ABC 猜想，数论半壁江山动摇",
+        "link": "https://aiera.com.cn/2026/12/09/other/admin/127257/%e7%aa%81%e5%8f%91%ef%bc%81%e9%bb%8e%e6%9b%bc%e7%8c%9c%e6%83%b3%e5%90%8e%ef%bc%8canthropic%e6%95%b0%e5%ad%a6%e5%ae%b6%e5%8f%88%e6%94%bb%e5%85%8babc%e7%8c%9c%e6%83%b3%ef%bc%9f%e6%95%b0%e8%ae%ba/",
+        "description": "用 Claude 攻克黎曼猜想的 Levent Alpöge 官宣攻克 ABC 猜想。",
+        "detail": "曾用 Claude 攻克黎曼猜想的数学家 Levent Alpöge 再次官宣，宣称已攻克 ABC 猜想，若属实将震动数论领域。",
+        "tag": "行业动态",
+        "sort_score": 75,
+        "source": "新智元"
+      },
+      {
+        "title": "特斯拉与 SpaceX 合并谈判终止，马斯克 AI 超级帝国梦碎",
+        "link": "https://aiera.com.cn/2026/12/09/other/admin/127242/%e7%89%b9%e6%96%af%e6%8b%89%e4%b8%8espacex%e5%90%88%e5%b9%b6%e5%91%8a%e5%90%b9%ef%bc%81%e9%a9%ac%e6%96%af%e5%85%8bai%e8%b6%85%e7%ba%a7%e5%b8%9d%e5%9b%bd%e6%a2%a6%e7%a2%8e%e4%ba%86/",
+        "description": "特斯拉与 SpaceX 宣布终止合并谈判，马斯克 AI 超级帝国计划受挫。",
+        "detail": "12 月 7 日，特斯拉与 SpaceX 向 SEC 递交文件，宣布正式终止合并谈判。此举意味着马斯克构建 AI 超级帝国的计划遭遇重大挫折。",
+        "tag": "公司动态",
+        "sort_score": 70,
+        "source": "新智元"
+      },
+      {
+        "title": "OpenAI、英伟达等联手成立“可互操作上下文”工作组，谷歌和 Anthropic 未签名",
+        "link": "https://aiera.com.cn/2026/12/09/other/admin/127231/openai%e3%80%81%e8%8b%b1%e4%bc%9f%e8%be%be%e7%ad%89%e8%81%94%e6%89%8b%e5%ae%98%e5%ae%a3%ef%bc%9aagent%e5%85%b1%e4%ba%ab%e4%b8%8a%e4%b8%8b%e6%96%87%ef%bc%81%e8%b0%b7%e6%ad%8c%e5%92%8ca%e7%a4%be/",
+        "description": "OpenAI、微软、英伟达和 Notion 成立工作组，推动 Agent 共享上下文。",
+        "detail": "OpenAI、微软、英伟达和 Notion 四家公司联合宣布成立“可互操作上下文”工作组，旨在实现 AI Agent 之间的上下文共享。谷歌和 Anthropic 未签署该倡议。",
+        "tag": "Agent 进展",
+        "sort_score": 90,
+        "source": "新智元"
+      },
+      {
+        "title": "清华 UniW(A)M 用 MoE 打通世界模型与世界动作模型",
+        "link": "https://aiera.com.cn/2026/12/09/other/admin/127219/%e6%b8%85%e5%8d%8euniwam%ef%bc%9a%e7%94%a8moe%e6%89%93%e9%80%9a%e3%80%8c%e4%b8%96%e7%95%8c%e6%a8%a1%e5%9e%8b%e3%80%8d%e3%80%8c%e4%b8%96%e7%95%8c%e5%8a%a8%e4%bd%9c%e6%a8%a1%e5%9e%8b%e3%80%8d/",
+        "description": "清华提出 UniW(A)M，用 MoE 融合世界模型与世界动作模型。",
+        "detail": "清华大学研究团队提出 UniW(A)M，利用 MoE 架构打通“世界模型”与“世界动作模型”，让机器人兼具物理想象力和精准执行力，提升真实世界操作可靠性。",
+        "tag": "模型发布",
+        "sort_score": 85,
+        "source": "新智元"
+      },
+      {
+        "title": "Nature 年度十大科学人物出炉：硬刚 OpenAI 数学家居首，中国女学者入选",
+        "link": "https://aiera.com.cn/2026/12/09/other/admin/127203/nature%e5%b9%b4%e5%ba%a6%e5%8d%81%e5%a4%a7%e5%87%ba%e7%82%89%ef%bc%81%e6%a6%9c%e9%a6%96%e7%bb%99%e7%a1%ac%e5%88%9aopenai%e6%95%b0%e5%ad%a6%e5%ae%b6%ef%bc%8c%e5%94%af%e4%b8%80%e4%b8%ad%e5%9b%bd/",
+        "description": "《Nature》揭晓 2026 年度十大科学人物，AI 数学家登顶，唯一中国女学者死磕 17 年。",
+        "detail": "《Nature》公布 2026 年度十大科学人物榜单，榜首为硬刚 OpenAI 的数学家，唯一中国女学者因 17 年坚持研究入选。AI 攻克数学难题成为年度亮点。",
+        "tag": "行业动态",
+        "sort_score": 70,
+        "source": "新智元"
+      },
+      {
+        "title": "国产实时视频模型开源，AI 女主播活人感爆棚",
+        "link": "https://aiera.com.cn/2026/12/09/other/admin/127178/ai%e5%a5%b3%e4%b8%bb%e6%92%ad%e6%b4%bb%e4%ba%ba%e6%84%9f%e7%88%86%e6%a3%9a%ef%bc%8c%e8%bf%99%e4%b8%8b%e7%9c%9f%e5%88%86%e4%b8%8d%e6%b8%85%e4%ba%86%ef%bc%81%e6%9c%80%e5%bc%ba%e5%9b%bd%e4%ba%a7%e5%ae%9e/",
+        "description": "最强国产实时视频模型开源，AI 女主播逼真到难以分辨。",
+        "detail": "一款号称最强的国产实时视频模型宣布开源，生成的 AI 女主播活人感极强，连卡点变装博主都感到危机，展示了视频生成技术的飞速进步。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "新智元"
+      },
+      {
+        "title": "JiuwenAgentOS 展示从使用插件到创造插件的自我扩展能力",
+        "link": "https://www.infoq.cn/article/w5ANeToYmfJ3vmkF2WGJ?utm_source=rss&utm_medium=article",
+        "description": "JiuwenAgentOS 实现 Agent 自我扩展，从使用插件到创造插件。",
+        "detail": "JiuwenAgentOS 展示了其自我扩展能力，Agent 不仅能使用现有插件，还能自主创造新插件，标志着 Agent 框架在自主性上的重要进展。",
+        "tag": "Agent 进展",
+        "sort_score": 85,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "AICon 北京：企业服务运营的 Agent 规模化实践",
+        "link": "https://www.infoq.cn/article/VoTkApP0QAOtEV39F1xr?utm_source=rss&utm_medium=article",
+        "description": "AICon 北京分享从单点提效到组织效能的企业 Agent 规模化实践。",
+        "detail": "在 AICon 北京大会上，专家分享了企业服务运营中 Agent 从单点提效到组织效能的规模化实践，探讨如何将 Agent 融入企业流程。",
+        "tag": "Agent 进展",
+        "sort_score": 75,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
+        "link": "https://www.infoq.cn/article/xO2db4iKuCfm1XISKOBh?utm_source=rss&utm_medium=article",
+        "description": "利用 Amazon Bedrock AgentCore 实现 Agentic AI 的规模化运营。",
+        "detail": "文章介绍如何基于 Amazon Bedrock AgentCore 构建 AgentOps，实现 Agentic AI 的规模化运营，涵盖监控、管理和优化等方面。",
+        "tag": "Agent 进展",
+        "sort_score": 75,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "SailPoint 基于 Amazon Bedrock AgentCore 实现 AI Agent 身份安全治理",
+        "link": "https://www.infoq.cn/article/4f6lMwhr64pRY1hEo9FZ?utm_source=rss&utm_medium=article",
+        "description": "SailPoint 利用 AgentCore 实现 AI Agent 的身份安全治理。",
+        "detail": "SailPoint 借助 Amazon Bedrock AgentCore 实现 AI Agent 的身份安全治理，确保 Agent 在规模化应用中的身份认证与授权安全。",
+        "tag": "Agent 进展",
+        "sort_score": 75,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "DigitalOcean MicroVM 正式可用：简化智能体工作流",
+        "link": "https://www.infoq.cn/article/qDA1wQ4PuCjesyjQjSKq?utm_source=rss&utm_medium=article",
+        "description": "DigitalOcean MicroVM 正式上线，通过隔离可恢复虚拟机简化 Agent 工作流。",
+        "detail": "DigitalOcean 宣布 MicroVM 正式可用，提供隔离、可恢复的虚拟机环境，旨在简化智能体工作流的部署与管理，提升安全性和可靠性。",
+        "tag": "工具与生态",
+        "sort_score": 70,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "Depop 从 XCTest 迁至 Swift Testing：AI 跑流程，脚本做转换",
+        "link": "https://www.infoq.cn/article/Uc6JvkayjRqPqUiCXx2p?utm_source=rss&utm_medium=article",
+        "description": "Depop 将 1 万个测试从 XCTest 迁移到 Swift Testing，AI 辅助流程。",
+        "detail": "Depop 分享了将 1 万个测试从 XCTest 迁移到 Swift Testing 的经验，利用 AI 跑流程、脚本做转换，提升迁移效率。",
+        "tag": "工具与生态",
+        "sort_score": 65,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "AICon 北京：生产级业务智能体评测的端到端可控架构与实践",
+        "link": "https://www.infoq.cn/article/N4z6iQidbP5vQJUCeBdy?utm_source=rss&utm_medium=article",
+        "description": "AICon 北京探讨生产级业务智能体的端到端可控架构与评测实践。",
+        "detail": "在 AICon 北京大会上，专家分享了生产级业务智能体的评测方法，强调端到端可控架构与业务实践的结合，确保 Agent 在生产环境中的可靠性。",
+        "tag": "Agent 进展",
+        "sort_score": 75,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "AWS Context 正式上线，为业务智能体提供免费共享图谱",
+        "link": "https://www.infoq.cn/article/zcQEV2AMxuQefvR7BEdX?utm_source=rss&utm_medium=article",
+        "description": "AWS Context 正式上线，为业务智能体提供免费共享知识图谱。",
+        "detail": "AWS 宣布 Context 正式上线，为业务智能体提供免费的共享图谱服务，帮助 Agent 更好地理解和利用上下文信息。",
+        "tag": "新功能",
+        "sort_score": 80,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "Amazon Bedrock AgentCore 推出代理质量优化功能预览",
+        "link": "https://www.infoq.cn/article/ruCp5dFRECoLSTqSI3d9?utm_source=rss&utm_medium=article",
+        "description": "AgentCore 新增代理质量优化功能，目前处于预览阶段。",
+        "detail": "Amazon Bedrock AgentCore 推出代理质量优化功能，目前处于预览阶段，旨在帮助开发者提升 AI Agent 的输出质量和可靠性。",
+        "tag": "新功能",
+        "sort_score": 80,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "Amazon Bedrock AgentCore Identity 正式推出，保障 AI Agent 身份安全",
+        "link": "https://www.infoq.cn/article/CaeqbkGbTJ8qbeHOBdeI?utm_source=rss&utm_medium=article",
+        "description": "AgentCore Identity 正式推出，为 AI Agent 规模化应用提供身份安全保障。",
+        "detail": "Amazon Bedrock AgentCore Identity 正式推出，为 AI Agent 的规模化应用提供身份认证与授权保障，确保 Agent 操作的安全性和合规性。",
+        "tag": "新功能",
+        "sort_score": 80,
+        "source": "InfoQ 中文"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "weekday": "星期二",
     "summary": "Anthropic 发布 AI Agent 生产落地指南，强调先评估简单代码能否替代 Agent，并给出五阶段流程。GPT-6.3 与 Sonnet 5.6 传出\"偷跑\"消息，基础模型竞争持续升温。阿里发布视频生成模型 HappyWan，号称准 SOTA，支持 45 秒直出与 70 个全模态参考。",
