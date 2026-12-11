@@ -2,322 +2,322 @@
   {
     "date": "2026-12-11",
     "weekday": "星期五",
-    "summary": "Anthropic 将内部「Model 7」触发的自动化 AI 研究风险等级上调至「不确定」，并推迟相关发布，成为今日最受关注的模型安全动态。OpenAI 下一代内部模型 GPT-6.3 被曝跑分惊人，引发社区对 AGI 时间表的猜测。产品侧，Claude 相关工具（Claude Explore、Claude Duet）密集登陆 Product Hunt，Agent 应用 Instinct 推出独立 App。开源生态方面，美国政府与前沿实验室被指谋划打压开源权重模型，引发 Hacker News 高热度争论。",
+    "summary": "OpenAI 发布旗舰模型 GPT-6.3 Astra，首次原生支持音视频理解，成为今日最大焦点。Anthropic 内部模型「Model 7」突破预警阈值，公司上调自动化 AI 研究风险等级。Midjourney 推送 V9 大版本更新，支持更长提示词与图表生成。阿里 Qwen 团队推出 Qwen-SVG，以代码形式生成图像、动画与音频。",
     "news": [
       {
-        "title": "Anthropic 将自动化 AI 研究风险上调至“不确定”",
-        "link": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
-        "description": "内部 Model 7 跨过警告阈值，Anthropic 上调自动化 AI 研究风险等级。",
-        "detail": "Anthropic 表示，内部 Model 7 的进展表明 AI 研究自动化正在加速。公司因此将相关风险等级从“低”上调至“不确定”，并加强内部监控。这反映出前沿实验室对模型自我改进能力的担忧。",
-        "tag": "公司动态",
-        "sort_score": 88,
+        "title": "Midjourney 发布 V9 图像生成模型",
+        "link": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+        "description": "Midjourney 推出 V9 更新，所有用户迁移至新模型，支持更长提示词。",
+        "detail": "Midjourney 宣布将全部用户迁移至 V9 图像模型。新版本能够处理更长的提示词，并在图像生成质量与一致性上有所提升。这是 Midjourney 在竞争激烈的 AI 图像生成领域的一次重要升级。",
+        "tag": "模型发布",
+        "sort_score": 92,
         "source": "The Decoder"
       },
       {
-        "title": "AI Agent Instinct 在 WhatsApp 下架前推出独立应用",
-        "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-        "description": "Instinct 赶在 WhatsApp 移除前上线自有 App，Twin 等 Agent 也面临迁移。",
-        "detail": "AI Agent Instinct 正式推出独立应用，以避免被 WhatsApp 移除。此前 WhatsApp 政策调整迫使多个 AI Agent 寻找新平台，Twin 等初创公司也在跟进。这凸显了 Agent 对第三方平台的依赖风险。",
-        "tag": "Agent 进展",
+        "title": "Anthropic 新论文预测 2029 年 AI 爆炸式增长",
+        "link": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+        "description": "Anthropic 经济学家与斯坦福教授用经济模型研究 AI 加速，多数情景指向 2029 年 AI 爆炸。",
+        "detail": "Anthropic 的经济学家与斯坦福大学教授合作，利用经济模型研究近期 AI 加速现象。论文中几乎所有情景都预测到 2029 年将出现 AI 爆炸式增长。该研究为 AI 发展速度的讨论提供了新的量化视角。",
+        "tag": "行业动态",
         "sort_score": 78,
+        "source": "The Decoder"
+      },
+      {
+        "title": "阿里 Qwen 团队发布 Qwen-SVG 模型",
+        "link": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+        "description": "Qwen-SVG 可将图像、动画、文本和声音生成为代码，用于构建卡通场景。",
+        "detail": "阿里巴巴 Qwen 团队推出 Qwen-SVG，这是一个能够生成卡通场景的 AI 模型。它可以将图像、动画、文本和声音统一生成为代码形式。该模型展示了多模态生成与代码生成结合的新方向。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "The Decoder"
+      },
+      {
+        "title": "OpenAI 首次公布使用数据：少数重度用户驱动主要资源负载",
+        "link": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+        "description": "OpenAI 首次详细披露消耗数据，显示典型请求与重度用户间存在巨大差距。",
+        "detail": "OpenAI 首次公布详细的消耗数据，揭示了 AI 资源使用的显著不均衡。典型 ChatGPT 或 Codex 请求的消耗远低于重度用户，少数重度用户驱动了大部分资源负载。这一数据有助于理解 AI 服务的真实成本结构。",
+        "tag": "公司动态",
+        "sort_score": 72,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Anthropic 将自动化 AI 研究风险上调至“不确定”",
+        "link": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+        "description": "内部 Model 7 越过警告阈值，Anthropic 将自动化 AI 研究风险等级上调。",
+        "detail": "Anthropic 表示其内部 Model 7 的进展确认了 AI 研究正在加速。由于该模型越过了预设的警告阈值，公司将自动化 AI 研究的风险等级上调至“不确定”。这反映了对 AI 自我改进速度的担忧。",
+        "tag": "公司动态",
+        "sort_score": 82,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Karman 融资 3.2 亿美元，用热泵技术冷却数据中心",
+        "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+        "description": "受 SpaceX 启发的热泵初创公司 Karman 融资 3.2 亿美元，用于数据中心冷却。",
+        "detail": "Karman 声称其 HPU 可移动 10 兆瓦热量，能替代五台传统冷水机组。该公司受 SpaceX 启发，致力于解决数据中心散热问题。此轮融资将用于扩大其热泵技术的部署。",
+        "tag": "行业动态",
+        "sort_score": 45,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "美国官员探讨 AI “软国有化”面临多重障碍",
+        "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+        "description": "美国官员探索 AI 软国有化，但外国国籍、药物使用和安全许可等问题构成挑战。",
+        "detail": "美国官员正在探索对 AI 行业进行“软国有化”的可能性。然而，外国 citizenship、药物使用和安全许可等问题成为主要障碍。这一讨论反映了政府对 AI 战略重要性的关注。",
+        "tag": "行业动态",
+        "sort_score": 40,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "黄仁勋在国会听证会再遇不顺",
+        "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+        "description": "英伟达 CEO 黄仁勋在国会听证会上遭遇议员尖锐质询。",
+        "detail": "英伟达 CEO 黄仁勋在国会听证会上再次经历艰难一天。众议员 Pat Fallon 对记者表示，不确定是犯罪活动还是严重疏忽。听证会气氛紧张，反映出立法者对 AI 芯片巨头的审视加强。",
+        "tag": "公司动态",
+        "sort_score": 55,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "AI 代理 Instinct 在 WhatsApp 移除前推出独立应用",
+        "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+        "description": "AI 代理 Instinct 推出自有应用，以应对 WhatsApp 的移除。",
+        "detail": "AI 代理 Instinct 在 WhatsApp 移除前推出了自己的独立应用。Instinct 并非唯一被 WhatsApp 移除的 AI 代理，Twin 等初创公司也面临同样情况。这反映了平台对第三方 AI 代理的政策收紧。",
+        "tag": "Agent 进展",
+        "sort_score": 70,
         "source": "TechCrunch AI"
       },
       {
         "title": "英伟达股价回吐黄仁勋带来的涨幅",
         "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-        "description": "黄仁勋 11 月 23 日亮相后英伟达股价短暂上涨，但不到三周已全部回吐。",
-        "detail": "英伟达 CEO 黄仁勋 11 月 23 日公开露面曾引发股价上涨，但不到三周涨幅已完全消失。市场对 AI 芯片需求可持续性的担忧重新浮现。股价波动也受到博通定制芯片竞争等因素影响。",
+        "description": "英伟达股价完全回吐自黄仁勋 11 月 23 日亮相以来的涨幅。",
+        "detail": "黄仁勋在 11 月 23 日受到英雄般欢迎，但不到三周后，英伟达股价已回吐全部涨幅。市场对 AI 芯片需求的预期出现波动。股价走势反映了投资者对英伟达短期前景的重新评估。",
         "tag": "公司动态",
-        "sort_score": 65,
+        "sort_score": 60,
         "source": "TechCrunch AI"
+      },
+      {
+        "title": "OpenAI 发布 GPT-6.3 Astra，原生支持视频和音频理解",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+        "description": "OpenAI 推出更高效旗舰模型 GPT-6.3 Astra，原生理解视频和音频。",
+        "detail": "OpenAI 正式推出 GPT-6.3 Astra，这是其新的更高效旗舰 AI 模型。该模型原生支持视频和音频理解，标志着多模态能力的重大进步。Astra 旨在处理最困难的工作任务，并提升整体效率。",
+        "tag": "模型发布",
+        "sort_score": 98,
+        "source": "The Verge AI"
       },
       {
         "title": "参议员沃伦准备加强对 AI 行业的监管",
         "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-        "description": "沃伦将出任参议院银行委员会主席，计划对 AI 行业施加更严格监管。",
-        "detail": "美国参议员伊丽莎白·沃伦即将担任参议院银行委员会主席，她表示将利用这一职位加强对 AI 行业的监管。沃伦长期批评大型科技公司，其新角色可能影响 AI 立法和金融监管。",
+        "description": "伊丽莎白·沃伦将利用参议院银行委员会主席权力加强对 AI 行业监管。",
+        "detail": "参议员伊丽莎白·沃伦（民主党-马萨诸塞州）准备利用其作为参议院银行委员会候任主席的权力。她计划对 AI 行业施加更严格的监管。此举可能对 AI 公司的运营和融资产生影响。",
         "tag": "行业动态",
-        "sort_score": 60,
+        "sort_score": 50,
         "source": "The Verge AI"
       },
       {
-        "title": "Chamberlain 在舆论压力下放弃用户数据所有权主张",
+        "title": "Chamberlain 在舆论压力下放弃数据所有权主张",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-        "description": "车库门巨头 Chamberlain 此前声称拥有用户数据永久授权，引发抗议后改口。",
-        "detail": "Chamberlain 曾在其服务条款中声称拥有用户数据的永久授权，引发用户和隐私倡导者强烈反对。在舆论压力下，公司决定不再主张该权利。这一事件凸显了智能家居领域的数据隐私争议。",
+        "description": "车库门巨头 Chamberlain 在公众抗议后决定不拥有用户数据。",
+        "detail": "车库门开启器巨头 Chamberlain 此前似乎赋予自己永久使用用户数据的权利。在媒体曝光和公众抗议后，该公司决定不再主张数据所有权。这一事件凸显了用户对数据隐私的敏感度。",
         "tag": "行业动态",
-        "sort_score": 55,
+        "sort_score": 35,
         "source": "The Verge AI"
       },
       {
-        "title": "英伟达芯片战略转向，亚马逊加码 AI 硬件",
+        "title": "英伟达芯片转向、亚马逊 AI 硬件与低产出软件工厂",
         "link": "https://tldr.tech/tech/2026-12-11",
-        "description": "英伟达调整芯片路线，亚马逊推进 AI 硬件，低产出软件工厂模式受关注。",
-        "detail": "英伟达正在调整其芯片战略以应对竞争，亚马逊则加大 AI 硬件投入。同时，低产出软件工厂模式引发讨论，反映出 AI 对软件开发流程的深层影响。",
+        "description": "新闻简报涵盖英伟达芯片战略调整、亚马逊 AI 硬件及低产出软件工厂话题。",
+        "detail": "本期新闻简报讨论了英伟达的芯片战略转向、亚马逊的 AI 硬件布局，以及低产出软件工厂的现象。这些话题反映了 AI 基础设施和开发模式的演变。内容较为宽泛，缺乏具体细节。",
         "tag": "行业动态",
-        "sort_score": 70,
+        "sort_score": 30,
         "source": "TLDR AI"
       },
       {
-        "title": "AI 辩论常见误区解析",
+        "title": "AI 辩论常见问题解析",
         "link": "https://www.bensbites.com/p/ai-debates-debunked",
-        "description": "节日聚会必备：如何回应关于 AI 的常见质疑和误解。",
-        "detail": "文章梳理了节日聚会中常被问及的 AI 相关问题，并给出通俗解释。内容涵盖 AI 能力边界、就业影响和安全性等话题，帮助读者应对讨论。",
+        "description": "针对节日期间可能遇到的 AI 辩论问题提供解析。",
+        "detail": "文章为读者准备了节日期间可能遇到的 AI 相关辩论问题。内容旨在帮助读者应对关于 AI 的常见质疑和讨论。属于科普性内容，与具体模型或 Agent 进展无关。",
         "tag": "行业动态",
-        "sort_score": 40,
+        "sort_score": 20,
         "source": "Ben's Bites"
       },
       {
-        "title": "CANOS 技术助力缓解电网拥堵",
+        "title": "OpenAI 正式介绍 GPT-6.3 Astra 旗舰模型",
+        "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "description": "OpenAI 介绍新旗舰模型 GPT-6.3 Astra，专为最困难的工作设计。",
+        "detail": "OpenAI 正式发文介绍 GPT-6.3 Astra，称其为新的旗舰模型。该模型专为处理最困难的工作任务而设计，并强调效率提升。这是 Astra 模型的官方发布公告。",
+        "tag": "模型发布",
+        "sort_score": 97,
+        "source": "OpenAI News"
+      },
+      {
+        "title": "Mozilla 利用 GPT-6 Cyber 发现 146 个 Firefox 漏洞",
+        "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+        "description": "Mozilla 使用 GPT-6 Cyber 在约三周内发现 146 个 Firefox 漏洞。",
+        "detail": "Mozilla 报告称，在使用 GPT-6 Cyber 进行约三周的测试中，共发现 146 个 Firefox 漏洞。其浏览器团队利用该 AI 模型提升了安全测试效率。这展示了 AI 在网络安全领域的实际应用价值。",
+        "tag": "工具与生态",
+        "sort_score": 80,
+        "source": "OpenAI News"
+      },
+      {
+        "title": "CANOS-PST 与 CANOS-Switch 帮助缓解电网拥堵",
         "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-        "description": "CANOS-PST 和 CANOS-Switch 可在毫秒级帮助电网运营商缓解拥堵。",
-        "detail": "CANOS-PST 和 CANOS-Switch 两项技术能在毫秒级响应电网拥堵，提升电网运营效率。该技术有望在可再生能源占比提高的背景下发挥重要作用。",
+        "description": "CANOS-PST 和 CANOS-Switch 可在毫秒级缓解电网拥堵。",
+        "detail": "CANOS-PST 和 CANOS-Switch 两款工具帮助电网运营商在毫秒级内缓解电网拥堵。该技术旨在提升电力系统的灵活性和响应速度。与 AI 模型或 Agent 无直接关联。",
         "tag": "行业动态",
-        "sort_score": 35,
+        "sort_score": 25,
         "source": "DeepMind Blog"
       },
       {
-        "title": "Claude Explore 新功能曝光",
-        "link": "https://www.producthunt.com/products/claude-explore",
-        "description": "Claude 推出 Explore 功能，具体细节尚未完全披露。",
-        "detail": "Anthropic 为 Claude 上线 Explore 功能，可能用于扩展信息检索或任务探索能力。目前官方披露信息有限，但该功能已出现在产品中。",
-        "tag": "新功能",
-        "sort_score": 80,
-        "source": "Product Hunt"
-      },
-      {
-        "title": "Claude Duet 功能上线",
-        "link": "https://www.producthunt.com/products/claude-cowork-plugins",
-        "description": "Claude 新增 Duet 功能，或支持双模型协作交互。",
-        "detail": "Claude 推出名为 Duet 的新功能，从命名推测可能涉及双模型或人机协同交互。该功能的具体形态和可用范围尚待官方进一步说明。",
-        "tag": "新功能",
-        "sort_score": 80,
-        "source": "Product Hunt"
-      },
-      {
-        "title": "Altertable.ai 工具亮相",
+        "title": "Altertable.ai 产品介绍",
         "link": "https://www.producthunt.com/products/altertable",
-        "description": "Altertable.ai 作为新工具出现，定位尚不明确。",
-        "detail": "Altertable.ai 是一个新出现的 AI 工具，目前公开信息较少。其名称暗示可能与表格数据处理或数据库交互相关。",
+        "description": "Altertable.ai 相关产品信息。",
+        "detail": "Altertable.ai 是一个产品条目，但缺乏具体描述和细节。无法判断其与 AI 模型或 Agent 的直接关联。信息不足，难以评估重要性。",
         "tag": "工具与生态",
-        "sort_score": 60,
+        "sort_score": 30,
         "source": "Product Hunt"
       },
       {
-        "title": "Qwen-SVG 模型发布",
-        "link": "https://www.producthunt.com/products/qwen4-max-preview",
-        "description": "Qwen 推出 SVG 生成模型，专注于矢量图形生成。",
-        "detail": "Qwen 发布 Qwen-SVG，这是一个专注于 SVG 矢量图形生成的模型。该模型可能用于设计、图表和图标生成等场景，扩展了 Qwen 的多模态能力。",
-        "tag": "模型发布",
-        "sort_score": 85,
-        "source": "Product Hunt"
-      },
-      {
-        "title": "Writesonic 推出 AI Search Console",
-        "link": "https://www.producthunt.com/products/writesonic-2",
-        "description": "Writesonic 发布 AI Search Console，帮助优化 AI 搜索可见性。",
-        "detail": "Writesonic 推出 AI Search Console 工具，旨在帮助网站和品牌优化在 AI 搜索中的表现。随着 AI 搜索兴起，此类工具需求增长。",
-        "tag": "工具与生态",
-        "sort_score": 70,
-        "source": "Product Hunt"
-      },
-      {
-        "title": "OpenAI 推出 Dotmail 工具",
-        "link": "https://www.producthunt.com/products/openai",
-        "description": "OpenAI 上线 Dotmail，可能为邮件相关 AI 工具。",
-        "detail": "OpenAI 推出名为 Dotmail 的新工具，从名称看可能与电子邮件处理或生成相关。该工具的具体功能和定位尚待官方详细说明。",
-        "tag": "新功能",
+        "title": "Claude Duet 产品介绍",
+        "link": "https://www.producthunt.com/products/claude",
+        "description": "Claude Duet 相关产品信息。",
+        "detail": "Claude Duet 是一个产品条目，但缺乏具体描述。根据其他新闻，Claude Duet 是 Anthropic 推出的 AI 代理产品。此处信息有限，无法提供更多细节。",
+        "tag": "Agent 进展",
         "sort_score": 75,
         "source": "Product Hunt"
       },
       {
-        "title": "Smooth AI 工具发布",
-        "link": "https://www.producthunt.com/products/smooth-ai-2",
-        "description": "Smooth AI 作为新工具出现，具体功能未明。",
-        "detail": "Smooth AI 是一个新出现的 AI 工具，目前公开信息有限。其名称暗示可能专注于流畅交互或体验优化。",
+        "title": "Claude Explore 产品介绍",
+        "link": "https://www.producthunt.com/products/claude-explore",
+        "description": "Claude Explore 相关产品信息。",
+        "detail": "Claude Explore 是一个产品条目，但缺乏具体描述。可能为 Anthropic 的探索性功能或工具。信息不足，难以评估其具体影响。",
         "tag": "工具与生态",
-        "sort_score": 55,
+        "sort_score": 65,
         "source": "Product Hunt"
       },
       {
-        "title": "AI Race 2026 报告发布",
-        "link": "https://www.producthunt.com/products/arena-5",
-        "description": "AI Race 2026 报告梳理年度 AI 竞争格局。",
-        "detail": "AI Race 2026 报告发布，对当前 AI 领域的竞争态势进行梳理。报告可能涵盖模型能力、市场份额和关键玩家动态。",
-        "tag": "行业动态",
-        "sort_score": 50,
-        "source": "Product Hunt"
-      },
-      {
-        "title": "Gemini Minis 模型发布",
-        "link": "https://www.producthunt.com/products/g-suite-2",
-        "description": "谷歌推出 Gemini Minis 小型模型，主打轻量高效。",
-        "detail": "谷歌发布 Gemini Minis 系列小型模型，旨在以更低成本提供 AI 能力。该系列可能面向端侧或资源受限场景，与同类小模型竞争。",
+        "title": "Qwen-SVG 产品介绍",
+        "link": "https://www.producthunt.com/products/qwen4-max-preview",
+        "description": "Qwen-SVG 模型产品信息。",
+        "detail": "Qwen-SVG 是阿里 Qwen 团队发布的模型，可将图像、动画、文本和声音生成为代码。该条目为产品名称，具体细节见相关新闻。属于模型发布类信息。",
         "tag": "模型发布",
         "sort_score": 88,
         "source": "Product Hunt"
       },
       {
-        "title": "Anthropic 秘密会议曝光：椭圆曲线加密或已被破解",
-        "link": "https://aiera.com.cn/2026/12/11/other/admin/127579/anthropic%e7%a7%98%e5%af%86%e4%bc%9a%e8%ae%ae%e6%9b%9d%e5%85%89%ef%bc%9a%e6%a4%ad%e5%9c%86%e6%9b%b2%e7%ba%bf%e5%8a%a0%e5%af%86%e6%88%96%e5%b7%b2%e8%a2%ab%e7%a0%b4%e8%a7%a3%ef%bc%9fnsa%e7%b4%a7/",
-        "description": "NSA 与 Anthropic 秘密会议讨论新算法，据称可极速破解椭圆曲线密码学。",
-        "detail": "一场涉及 NSA 与 Anthropic 的秘密电话会议被曝光，密码学家在旧金山探讨了一种据称能极速破解椭圆曲线密码学的新算法。若属实，将对现有加密体系构成重大威胁。NSA 紧急介入引发广泛关注。",
-        "tag": "行业动态",
-        "sort_score": 90,
-        "source": "新智元"
-      },
-      {
-        "title": "港中文等 18 校综述：视频模型集体转向生成式渲染器",
-        "link": "https://aiera.com.cn/2026/12/11/other/admin/127567/3%e4%b8%aa%e6%9c%8836%e7%af%87%ef%bc%81%e6%b8%af%e4%b8%ad%e6%96%87%e7%ad%8918%e6%a0%a1%e7%bb%bc%e8%bf%b0%ef%bc%9a%e8%a7%86%e9%a2%91%e6%a8%a1%e5%9e%8b%e9%9b%86%e4%bd%93%e5%8f%98%e3%80%8c%e7%94%9f/",
-        "description": "18 校联合综述指出视频生成与世界模型正融合为生成式渲染器。",
-        "detail": "港中文等 18 所高校联合发布综述，梳理过去半年视频生成与世界模型的交叉融合趋势。研究指出，基模的原生视觉能力正在重塑生成边界，两条路径走向融合。该综述为理解视频模型演进提供了系统框架。",
-        "tag": "行业动态",
-        "sort_score": 75,
-        "source": "新智元"
-      },
-      {
-        "title": "OpenAI 首曝下一代内部模型 GPT-6.3",
-        "link": "https://aiera.com.cn/2026/12/11/other/admin/127553/gpt-6-3%e7%8c%9b%e9%be%99%e5%87%ba%e6%b4%9e%ef%bc%81openal%e9%a6%96%e6%9b%9d%e4%b8%8b%e4%b8%80%e4%bb%a3%e5%86%85%e9%83%a8%e6%a8%a1%e5%9e%8b%ef%bc%8c%e8%b7%91%e5%88%86%e6%83%8a%e4%ba%ba/",
-        "description": "OpenAI 内部模型 GPT-6.3 曝光，跑分惊人，AGI 讨论升温。",
-        "detail": "OpenAI Codex 大使在社交平台透露刚开完会，感慨 AGI 太近，并曝光下一代内部模型 GPT-6.3。据称该模型跑分惊人，引发 AI 圈广泛关注。这可能是 OpenAI 下一代旗舰模型的首次公开线索。",
-        "tag": "模型发布",
-        "sort_score": 95,
-        "source": "新智元"
-      },
-      {
-        "title": "中国世界模型获 SIGGRAPH Asia 大奖，单卡实时重构世界",
-        "link": "https://aiera.com.cn/2026/12/11/other/admin/127532/%e4%b8%ad%e5%9b%bd%e4%b8%96%e7%95%8c%e6%a8%a1%e5%9e%8b%e6%96%a9%e8%8e%b7%e5%9b%bd%e9%99%85%e5%a4%a7%e5%a5%96%ef%bc%81%e5%90%8c%e5%8f%b0runway%ef%bc%8c%e5%8d%95%e5%8d%a1%e5%ae%9e%e6%97%b6%e9%87%8d/",
-        "description": "中国世界模型在 SIGGRAPH Asia 2026 获奖，实现单卡实时世界重构。",
-        "detail": "在 SIGGRAPH Asia 2026 的 Real-Time Live! 单元中，中国世界模型项目获奖，与 Runway 同台竞技。该模型支持单卡实时重构世界，展示了中国在 world model 领域的进展。",
-        "tag": "模型发布",
-        "sort_score": 85,
-        "source": "新智元"
-      },
-      {
-        "title": "黄仁勋年薪降至 1 美元，英伟达 CFO 顶班 11 天赚 2 亿",
-        "link": "https://aiera.com.cn/2026/12/11/other/admin/127507/%e8%80%81%e9%bb%84%e5%b9%b4%e8%96%aa%e9%99%8d%e8%87%b31%e7%be%8e%e5%85%83%ef%bc%81%e8%8b%b1%e4%bc%9f%e8%be%be%e5%a5%b3cfo%e9%a1%b6%e7%8f%ad11%e5%a4%a9%e7%8b%82%e8%b5%9a2%e4%b8%aa%e4%ba%bf/",
-        "description": "英伟达补交财报，黄仁勋年薪降至 1 美元，女 CFO 临时顶班获利丰厚。",
-        "detail": "英伟达压线补交财报，披露黄仁勋年薪被压至 1 美元，且该状态将持续到 2028 财年结束。同时，女 CFO 在顶班 11 天期间因股价变动获利约 2 亿美元。这一安排引发市场关注。",
-        "tag": "公司动态",
-        "sort_score": 70,
-        "source": "新智元"
-      },
-      {
-        "title": "RunningHub 2.0 发布：AI 全能剧组",
-        "link": "https://aiera.com.cn/2026/12/11/other/admin/127493/%e4%b8%ad%e5%9b%bd%e9%98%9f%e9%80%a0%e5%87%baai%e5%85%a8%e8%83%bd%e5%89%a7%e7%bb%84%ef%bc%81runninghub-2-0%e6%9d%a5%e4%ba%86/",
-        "description": "RunningHub 2.0 上线，号称可打造 AI 全能剧组，服务电商物料生产。",
-        "detail": "RunningHub 2.0 正式发布，定位为 AI 全能剧组，可帮助小团队快速生成主图、详情页、海报和短视频等全套物料。该工具面向电商和营销场景，降低内容制作门槛。",
+        "title": "Smooth AI 产品介绍",
+        "link": "https://www.producthunt.com/products/smooth-ai-2",
+        "description": "Smooth AI 相关产品信息。",
+        "detail": "Smooth AI 是一个产品条目，但缺乏具体描述。无法判断其功能或与 AI 模型/Agent 的关联。信息不足，重要性较低。",
         "tag": "工具与生态",
-        "sort_score": 75,
-        "source": "新智元"
+        "sort_score": 30,
+        "source": "Product Hunt"
       },
       {
-        "title": "博通定制芯片发力，AI 五巨头联手围剿英伟达",
-        "link": "https://aiera.com.cn/2026/12/11/other/admin/127466/%e8%8b%b1%e4%bc%9f%e8%be%be%e9%9c%b8%e4%b8%bb%e5%8d%b1%e4%ba%86%ef%bc%9fai%e4%ba%94%e5%b7%a8%e5%a4%b4%e8%81%94%e6%89%8b%e5%9b%b4%e5%89%bf%ef%bc%8c%e5%8d%9a%e9%80%9a%e7%8b%82%e7%a0%b8%e5%ae%9a%e5%88%b6/",
-        "description": "博通财报超预期，定制芯片受捧，五巨头联手挑战英伟达霸主地位。",
-        "detail": "博通发布超预期财报，股价上涨约 3%，其定制芯片业务受到关注。与此同时，AI 五巨头被指联手围剿英伟达，英伟达面临竞争压力。黄仁勋年薪降至 1 美元的消息同日曝出。",
-        "tag": "行业动态",
-        "sort_score": 80,
-        "source": "新智元"
+        "title": "OpenAI 推出 Dotmail 产品",
+        "link": "https://www.producthunt.com/products/openai",
+        "description": "OpenAI 的 Dotmail 产品信息。",
+        "detail": "Dotmail 是 OpenAI 推出的一个产品，但缺乏具体功能描述。可能为邮件相关工具。信息有限，难以评估其重要性。",
+        "tag": "新功能",
+        "sort_score": 60,
+        "source": "Product Hunt"
       },
       {
-        "title": "AI 带来 5–10 倍研发提速，企业未走减人降本路线",
-        "link": "https://www.infoq.cn/article/FQXLC0c3MgVK2xqKQfvf?utm_source=rss&utm_medium=article",
-        "description": "部分企业借助 AI 实现研发提速 5–10 倍，但选择不裁员降本。",
-        "detail": "有企业通过 AI 将研发效率提升 5–10 倍，但并未因此削减人员或降低成本。相反，它们将节省的资源投入新业务探索。这一案例为 AI 时代的人机协作提供了新思路。",
-        "tag": "行业动态",
-        "sort_score": 65,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "业务团队自建 Agent，技术团队角色再定位",
-        "link": "https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b?utm_source=rss&utm_medium=article",
-        "description": "业务部门纷纷自建 Agent，技术团队通过 Quick 共创实验探索新定位。",
-        "detail": "随着业务团队自行搭建 Agent，技术团队的角色面临重新定义。一次 Quick 共创实验展示了技术团队如何从开发转向赋能和治理。这反映了 Agent 普及对组织分工的影响。",
-        "tag": "Agent 进展",
-        "sort_score": 70,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "货拉拉 HClaw 企业级自研 Agent 平台实践",
-        "link": "https://www.infoq.cn/article/LVSBYo4UEY6mai0XfOOf?utm_source=rss&utm_medium=article",
-        "description": "货拉拉分享 HClaw 平台从 0 到 1、从 1 到 10 的企业级 Agent 实践。",
-        "detail": "在 AICon 北京站，货拉拉介绍了其企业级自研 Agent 平台 HClaw 的建设历程。内容涵盖从 0 到 1 的搭建和从 1 到 10 的规模化扩展。为其他企业落地 Agent 提供了参考。",
-        "tag": "Agent 进展",
-        "sort_score": 72,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "DoorDash 大模型搜索费用降 98%，原生搜索仍胜在时效性",
-        "link": "https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&utm_medium=article",
-        "description": "DoorDash 将大模型搜索成本降低 98%，但信息时效性上原生搜索仍占优。",
-        "detail": "DoorDash 通过优化将大模型搜索费用削减 98%，显著降低运营成本。然而在信息时效性方面，原生搜索仍然表现更好。这一案例说明大模型与传统搜索各有优势。",
+        "title": "Writesonic 推出 AI Search Console",
+        "link": "https://www.producthunt.com/products/writesonic-2",
+        "description": "Writesonic 发布 AI Search Console 工具。",
+        "detail": "Writesonic 推出了名为 AI Search Console 的产品。该工具可能用于 AI 搜索优化或分析。具体功能细节未提供，属于工具与生态类更新。",
         "tag": "工具与生态",
-        "sort_score": 70,
-        "source": "InfoQ 中文"
+        "sort_score": 55,
+        "source": "Product Hunt"
       },
       {
-        "title": "SDDAutopilot：Agent 端到端交付可验收软件的工程范式",
-        "link": "https://www.infoq.cn/article/zDUe7WeAdyrHDvUH3O98?utm_source=rss&utm_medium=article",
-        "description": "AICon 北京分享 SDDAutopilot，让 Agent 端到端交付可验收软件。",
-        "detail": "在 AICon 北京站，SDDAutopilot 作为一种工程范式被介绍，旨在让 Agent 端到端交付可验收的软件。该方法强调规范驱动和自动化验收，提升 Agent 产出的可靠性。",
-        "tag": "Agent 进展",
-        "sort_score": 78,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "Anthropic 换掉 Git，OpenAI 重做 Git 后端",
-        "link": "https://www.infoq.cn/article/2ZMMMXa3cjke0K7SVW5P?utm_source=rss&utm_medium=article",
-        "description": "AI 写代码提速，Anthropic 和 OpenAI 分别调整 Git 使用与后端架构。",
-        "detail": "随着 AI 写代码速度加快，Anthropic 选择换掉 Git，OpenAI 则重做 Git 后端。传统版本控制工具在 AI 高频提交下面临挑战。这反映出 AI 编程对开发基础设施的冲击。",
-        "tag": "工具与生态",
-        "sort_score": 75,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "AI Friendly 架构：大规模微服务可读性实践",
-        "link": "https://www.infoq.cn/article/DDXqFAMWS2BhDqhbMax7?utm_source=rss&utm_medium=article",
-        "description": "AICon 北京分享 AI Friendly 架构，提升大规模微服务可读性。",
-        "detail": "在 AICon 北京站，演讲者介绍了 AI Friendly 架构的设计理念，旨在让大规模微服务更易被 AI 理解和维护。该实践关注代码可读性和结构清晰度，以适应 AI 辅助开发趋势。",
-        "tag": "工具与生态",
-        "sort_score": 65,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "珠海航展 AI 应用：用 AI 搞定团建方案",
-        "link": "https://www.ifanr.com/1700537?utm_source=rss&utm_medium=rss&utm_campaign",
-        "description": "爱范儿分享用 AI 生成团建方案，腾出时间看航展。",
-        "detail": "文章以轻松口吻讲述如何将繁琐的团建方案交给 AI 处理，从而腾出时间参观珠海航展。内容偏向生活应用，展示了 AI 在日常事务中的辅助作用。",
+        "title": "AI Race 2026 活动或报告",
+        "link": "https://www.producthunt.com/products/arena-5",
+        "description": "AI Race 2026 相关条目。",
+        "detail": "AI Race 2026 是一个条目，可能指某项活动、报告或竞赛。缺乏具体描述，无法判断其内容与重要性。与 AI 模型/Agent 的直接关联不明确。",
         "tag": "行业动态",
         "sort_score": 30,
-        "source": "爱范儿"
+        "source": "Product Hunt"
       },
       {
-        "title": "Claude 之父卷入“窃书”丑闻，柯达欲为人类文明留底稿",
-        "link": "https://www.ifanr.com/1700605?utm_source=rss&utm_medium=rss&utm_campaign",
-        "description": "Anthropic CEO 被指参与下载盗版书，柯达则发起文明存档项目。",
-        "detail": "三家音乐出版商重提侵权指控，称 Anthropic CEO 参与下载盗版书籍，Claude 之父因此卷入“窃书”丑闻。与此同时，柯达提出为人类文明保留底稿的计划。两件事形成鲜明对比。",
+        "title": "Gemini Minis 产品介绍",
+        "link": "https://www.producthunt.com/products/g-suite-2",
+        "description": "Gemini Minis 相关产品信息。",
+        "detail": "Gemini Minis 是一个产品条目，可能为谷歌 Gemini 的轻量版或迷你功能。缺乏具体描述，无法评估其具体影响。属于工具与生态类信息。",
+        "tag": "工具与生态",
+        "sort_score": 65,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "谷歌发布新版 AlphaFold 模型",
+        "link": "https://www.qbitai.com/2026/12/516661.html",
+        "description": "谷歌发布新版 AlphaFold 模型，但与 DeepMind 各自独立发展。",
+        "detail": "谷歌发布了新版 AlphaFold 模型，但报道指出其与 DeepMind 仍各自独立发展。同时还有两款语音模型一并发布。这反映了谷歌在 AI 科学应用领域的持续投入。",
+        "tag": "模型发布",
+        "sort_score": 85,
+        "source": "量子位"
+      },
+      {
+        "title": "国产 AI 视频模型实现 24 小时直播，成本极低",
+        "link": "https://www.qbitai.com/2026/12/516571.html",
+        "description": "SenseNova Realita 实现 24 小时 AI 视频直播，1 分钟成本低于离线生成 1 秒。",
+        "detail": "国产 AI 视频模型 SenseNova Realita 实现了 24 小时不间断直播。其成本极低，1 分钟直播比离线生成 1 秒还便宜。这标志着 AI 视频生成在实时性和经济性上的重大突破。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "量子位"
+      },
+      {
+        "title": "MiniMax 内部模型 MIM 向科研机构分级开放",
+        "link": "https://www.qbitai.com/2026/12/516558.html",
+        "description": "MiniMax 内部模型 MIM 今起向科研机构分级开放，部分能力超出预期。",
+        "detail": "MiniMax 宣布其内部模型 MIM 从今日起向科研机构分级开放。据称该模型部分前沿研究能力超出预期。此举旨在推动 AI 前沿研究合作。",
+        "tag": "模型发布",
+        "sort_score": 88,
+        "source": "量子位"
+      },
+      {
+        "title": "网易有道 CEO 周枫发表 2026 年终观察：生产力 AI 的起点",
+        "link": "https://www.qbitai.com/2026/12/516554.html",
+        "description": "网易有道 CEO 周枫发文《2026 年终观察：生产力 AI 的起点》。",
+        "detail": "网易有道 CEO 周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》。文章回顾了 2026 年 AI 在生产力领域的发展，并展望未来趋势。属于行业高管的观点分享。",
+        "tag": "行业动态",
+        "sort_score": 50,
+        "source": "量子位"
+      },
+      {
+        "title": "无问芯穹中标广东联通 AI+PC 项目",
+        "link": "https://www.qbitai.com/2026/12/516549.html",
+        "description": "无问芯穹中标广东联通产互 AI+PC 项目，以端云协同技术加速端侧智能落地。",
+        "detail": "无问芯穹成功中标广东联通产互 AI+PC 项目。该公司将利用端云协同全栈技术，攻坚整机推理、端云协同与内生安全三道关。此举旨在加速端侧智能的落地应用。",
         "tag": "公司动态",
         "sort_score": 60,
-        "source": "爱范儿"
+        "source": "量子位"
       },
       {
-        "title": "早报：全球手机出货或跌破 10 亿，Kimi 将推 Flash 模型",
-        "link": "https://www.ifanr.com/1700325?utm_source=rss&utm_medium=rss&utm_campaign",
-        "description": "早报汇总：手机出货预测、苹果 MacBook Neo 登顶、Kimi 将推 Flash 模型等。",
-        "detail": "今日早报包括：明年全球手机出货或跌破 10 亿部；苹果靠 MacBook Neo 登顶美国 PC 榜；GTA6 获 IGN 年度游戏；音乐出版商重提对 Anthropic 的侵权指控；小米 18 标准版发布；Kimi 被曝将推出首款 Flash 模型。",
-        "tag": "行业动态",
+        "title": "OpenAI 被曝解散数学团队",
+        "link": "https://www.qbitai.com/2026/12/516523.html",
+        "description": "OpenAI 被曝解散数学团队，此前曾冲击世纪猜想。",
+        "detail": "OpenAI 被曝已解散其数学团队。该团队此前还在冲击世纪猜想，但随后传出原地解散的消息。这一变动可能影响 OpenAI 在数学推理领域的研究进展。",
+        "tag": "公司动态",
+        "sort_score": 75,
+        "source": "量子位"
+      },
+      {
+        "title": "Claude Duet 全量上线，基于 Opus 5.5 并支持云电脑",
+        "link": "https://www.qbitai.com/2026/12/516515.html",
+        "description": "Claude Duet 全量上线，原生基于 Opus 5.5，自带云电脑并可指挥 Claude Code，接入 1.5 万插件。",
+        "detail": "Claude Duet 正式全量上线，原生基于 Opus 5.5 模型。该 AI 代理自带云电脑功能，能够指挥 Claude Code，并接入了 1.5 万个插件。这标志着 Anthropic 在 AI 代理领域的重要进展。",
+        "tag": "Agent 进展",
+        "sort_score": 95,
+        "source": "量子位"
+      },
+      {
+        "title": "超聚变亮相 GITEX Global 2026，共建智能体时代",
+        "link": "https://www.qbitai.com/2026/12/516501.html",
+        "description": "超聚变在 GITEX Global 2026 展示智能体时代解决方案，推动智企全球化。",
+        "detail": "超聚变亮相 GITEX Global 2026，主题为共建智能体时代。该公司正携手区域伙伴、政府机构与企业，将本地化生产带到更贴近市场的区域。旨在让智企走进全球企业现场。",
+        "tag": "公司动态",
         "sort_score": 55,
-        "source": "爱范儿"
-      },
-      {
-        "title": "AI 时代儿童阅读能力培养引讨论",
-        "link": "https://sspai.com/post/118462",
-        "description": "文章探讨 AI 时代孩子是否仍需培养阅读能力，警惕 AI 产出黑箱化。",
-        "detail": "文章讨论在 AI 时代儿童阅读能力培养的必要性。作者指出，人倾向于选择最省力路径，可能导致 AI 工作原理和产出变成黑箱。因此，阅读能力仍是理解和监督 AI 的基础。",
-        "tag": "行业动态",
-        "sort_score": 35,
-        "source": "少数派"
+        "source": "量子位"
       }
     ]
   },
