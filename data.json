@@ -1,5 +1,246 @@
 [
   {
+    "date": "2026-12-12",
+    "weekday": "星期六",
+    "summary": "OpenAI 发布 GPT-6.3 Astra，额度提升至三倍，但此前 GPT-6.2 Astra 市场表现疲软，导致 OpenAI 11 月企业业务目标缺口达 42%。Anthropic 与 OpenAI 在同一天正面交锋，围绕\"主动式 AI\"展开功能竞赛，Claude 王牌新功能全面开放。Allen Institute for AI 开源 Molmo 3，以 4B/8B 小参数在深度估计上超越 Gemini 4 Argon 和 GPT-6.",
+    "news": [
+      {
+        "title": "Allen AI 发布 Molmo 3 开源视觉模型，支持 3D 空间理解",
+        "link": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+        "description": "Allen 人工智能研究所发布 Molmo 3，为紧凑视觉模型带来开源 3D 空间理解能力。",
+        "detail": "Molmo 3 是一个开放视觉模型，能够估计距离并理解三维空间，专为紧凑型视觉模型设计。该模型的开源将推动空间智能在机器人、自动驾驶等领域的应用。",
+        "tag": "模型发布",
+        "sort_score": 92,
+        "source": "The Decoder"
+      },
+      {
+        "title": "研究揭示 OpenAI、Google、Anthropic 依赖少数数据供应商",
+        "link": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+        "description": "研究发现三大 AI 巨头训练数据来源高度集中，依赖少数几家供应商。",
+        "detail": "一项研究显示，OpenAI、Google 和 Anthropic 的训练数据来自出乎意料的少数几家数据供应商。这种集中可能带来供应链风险和竞争壁垒问题。",
+        "tag": "行业动态",
+        "sort_score": 70,
+        "source": "The Decoder"
+      },
+      {
+        "title": "真实商业测试显示领先 AI Agent 仍无法盈利",
+        "link": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+        "description": "Andon Labs 对三大 AI 模型进行商业测试，发现它们均未能实现盈利。",
+        "detail": "Andon Labs 让 GPT-6.2 Astra、Claude Fable 5.2 和 Gemini 4 Neon 在真实商业环境中运营，结果均未能盈利。这表明当前 AI Agent 在复杂商业决策和长期运营方面仍存在局限。",
+        "tag": "对比评测",
+        "sort_score": 88,
+        "source": "The Decoder"
+      },
+      {
+        "title": "OpenAI 据称未达 11 月多数目标，仍瞄准 2027 年 IPO",
+        "link": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+        "description": "OpenAI 11 月季度目标几乎全部未达成，但仍在筹备 2027 年上市。",
+        "detail": "报道称 OpenAI 在 11 月未能实现几乎所有季度目标，营收缺口达 42%。尽管如此，公司仍在推进 2027 年 IPO 计划，引发对其增长前景的质疑。",
+        "tag": "公司动态",
+        "sort_score": 75,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Zoox 联合创始人新项目推出变形配送机器人",
+        "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+        "description": "Tim Kentley-Klay 的新公司 Hyprlabs 推出可变形配送机器人。",
+        "detail": "Zoox 联合创始人 Tim Kentley-Klay 创立 Hyprlabs，致力于开发形状可变的配送机器人。该公司表示将坚持一种可持续的商业模式，但未透露具体细节。",
+        "tag": "行业动态",
+        "sort_score": 40,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "GPT-6.3 Astra 发布",
+        "link": "https://www.producthunt.com/products/openai",
+        "description": "OpenAI 发布 GPT-6.3 Astra 模型。",
+        "detail": "GPT-6.3 Astra 是 OpenAI 的最新模型发布，具体细节尚未完全披露。该发布预计将带来性能提升和新功能。",
+        "tag": "模型发布",
+        "sort_score": 95,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "Claude Duet 发布",
+        "link": "https://www.producthunt.com/products/claude",
+        "description": "Anthropic 发布 Claude Duet 模型。",
+        "detail": "Claude Duet 是 Anthropic 的新模型，可能专注于协作或双模型架构。具体信息有待官方进一步披露。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "Claude Explore 发布",
+        "link": "https://www.producthunt.com/products/claude-explore",
+        "description": "Anthropic 推出 Claude Explore 功能或模型。",
+        "detail": "Claude Explore 可能是 Anthropic 推出的新功能或模型变体，旨在增强探索或研究能力。更多细节尚未公布。",
+        "tag": "新功能",
+        "sort_score": 85,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "Altertable.ai 推出新工具",
+        "link": "https://www.producthunt.com/products/altertable",
+        "description": "Altertable.ai 发布新工具或平台。",
+        "detail": "Altertable.ai 是一家 AI 初创公司，此次发布可能涉及数据分析或表格处理工具。具体信息有限。",
+        "tag": "工具与生态",
+        "sort_score": 60,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "《时代》2026 年度人物授予 Claude 之父",
+        "link": "https://aiera.com.cn/2026/12/12/other/admin/127666/%e3%80%8a%e6%97%b6%e4%bb%a3%e3%80%8b26%e5%b9%b4%e5%b9%b4%e5%ba%a6%e4%ba%ba%e7%89%a9%ef%bc%8c%e5%8f%aa%e7%bb%99%e4%ba%86claude%e4%b9%8b%e7%88%b6/",
+        "description": "《时代》周刊将 2026 年度人物授予 Anthropic CEO Dario Amodei。",
+        "detail": "《时代》周刊评选 Anthropic 首席执行官 Dario Amodei 为 2026 年度人物，表彰其在 AI 安全与超级智能领域的领导力。封面拍摄过程中发生意外插曲，引发关注。",
+        "tag": "行业动态",
+        "sort_score": 80,
+        "source": "新智元"
+      },
+      {
+        "title": "Anthropic 内部模型 Model 7 曝光，论文称 2028 年 AI 可完成人类 10 万年任务",
+        "link": "https://aiera.com.cn/2026/12/12/other/admin/127656/%e5%88%9a%e5%88%9a%ef%bc%8canthropic%e5%86%85%e9%83%a8%e6%a8%a1%e5%9e%8bmodel-7%e6%9b%9d%e5%85%89%ef%bc%8128%e5%b9%b4ai%e6%88%96%e5%b9%b2%e5%ae%8c%e4%ba%ba%e7%b1%bb10%e4%b8%87%e5%b9%b4%e4%bb%bb/",
+        "description": "Anthropic 经济团队论文曝光内部模型 Model 7，预测 AI 递归自我改进速度。",
+        "detail": "Anthropic 经济团队发布 45 页论文《递归自我改进与 AI 进步的速度》，提及内部模型 Model 7。论文预测到 2028 年，AI 可能完成相当于人类 10 万年的任务量，引发对 AI 发展速度的讨论。",
+        "tag": "模型发布",
+        "sort_score": 93,
+        "source": "新智元"
+      },
+      {
+        "title": "南洋理工开源 RoMA，VLM 零样本真机操作成功率 56%",
+        "link": "https://aiera.com.cn/2026/12/12/other/admin/127635/%e4%b8%8d%e9%87%87%e7%9c%9f%e6%9c%ba%e6%95%b0%e6%8d%ae%ef%bc%8cvlm%e7%9b%b4%e6%8e%a5%e4%b8%8a%e7%9c%9f%e6%9c%ba%ef%bc%8c%e9%9b%b6%e6%a0%b7%e6%9c%ac%e6%88%90%e5%8a%9f%e7%8e%8756%ef%bc%81%e5%8d%97/",
+        "description": "南洋理工大学 S-Lab 开源 RoMA，无需真机数据即可实现机器人零样本操作。",
+        "detail": "南洋理工大学 S-Lab 开源 RoMA，在合成仿真中学习机器人操作，再零样本迁移到真机。操作训练未使用任何真机数据或真实相机画面，真机成功率高达 56%。",
+        "tag": "Agent 进展",
+        "sort_score": 88,
+        "source": "新智元"
+      },
+      {
+        "title": "OpenAI 模型攻破杨振宁世纪悬念，获诺奖得主认可",
+        "link": "https://aiera.com.cn/2026/12/12/other/admin/127619/openai%e9%9c%87%e6%92%bc%e5%87%ba%e6%89%8b%ef%bc%9aai%e6%94%bb%e7%a0%b4%e4%b8%80%e5%8d%8a%e6%9d%a8%e6%8c%af%e5%ae%81%e4%b8%96%e7%ba%aa%e6%82%ac%e5%bf%b5%ef%bc%8c%e8%af%ba%e5%a5%96%e5%be%97%e4%b8%bb/",
+        "description": "OpenAI 的 AI 模型在物理领域取得突破，解决杨振宁提出的规范场理论难题。",
+        "detail": "OpenAI 的 AI 模型在规范场理论质量间隙问题上取得突破，该问题由杨振宁和米尔斯于 1954 年提出。诺奖得主亲自盖章认可，显示 AI 在基础科学发现中的潜力。",
+        "tag": "行业动态",
+        "sort_score": 85,
+        "source": "新智元"
+      },
+      {
+        "title": "Claude 王牌新功能全面开放，OpenAI 同日狙击",
+        "link": "https://aiera.com.cn/2026/12/12/other/admin/127607/%e4%bb%8a%e5%a4%a9%ef%bc%8cclaude%e7%8e%8b%e7%89%8c%e6%96%b0%e5%8a%9f%e8%83%bd%e5%85%a8%e9%9d%a2%e5%bc%80%e6%94%be%e4%ba%86%ef%bc%81openai%e5%8f%8d%e6%89%8b%e7%8b%99%e5%87%bb/",
+        "description": "Anthropic 全面开放 Claude 新功能，OpenAI 随即推出竞品回应。",
+        "detail": "Anthropic 宣布 Claude 的主动式 AI 新功能全面开放，不到一小时内 OpenAI 便推出对标功能。两家公司正面交锋，标志着主动式 AI 大战正式打响。",
+        "tag": "新功能",
+        "sort_score": 90,
+        "source": "新智元"
+      },
+      {
+        "title": "中国团队发布全球首创 4B 实时视频理解模型，首字延迟百毫秒",
+        "link": "https://aiera.com.cn/2026/12/12/other/admin/127593/%e4%b8%ad%e5%9b%bd%e9%98%9f%e6%8b%bf%e4%b8%8b%e5%85%a8%e7%90%83%e9%a6%96%e5%88%9b%ef%bc%814b%e5%ae%9e%e6%97%b6%e8%a7%86%e9%a2%91%e7%90%86%e8%a7%a3%e6%a8%a1%e5%9e%8b%ef%bc%8c%e9%a6%96%e5%ad%97%e5%8e%8b/",
+        "description": "中国团队推出 4B 参数实时视频理解模型，首字延迟压至百毫秒内。",
+        "detail": "该模型专为实时视频理解设计，参数量仅 4B，首字延迟低于 100 毫秒。可应用于 AI 眼镜、机器人等场景，实现边走边问的实时交互。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "新智元"
+      },
+      {
+        "title": "快手 Vision 设计 Agent 的多智能体与人机协同实践",
+        "link": "https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&utm_medium=article",
+        "description": "快手分享 Vision 设计 Agent 在多智能体协作和人机协同方面的实践。",
+        "detail": "在 AICon 北京站，快手介绍了其 Vision 设计 Agent 的多智能体架构和人机协同工作流程。内容涵盖设计场景下的 Agent 分工、协作机制以及实际落地经验。",
+        "tag": "Agent 进展",
+        "sort_score": 70,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "数字员工 Agent 的架构设计与落地实践",
+        "link": "https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2?utm_source=rss&utm_medium=article",
+        "description": "AICon 北京站分享面向长期工作的数字员工 Agent 架构与落地经验。",
+        "detail": "演讲聚焦于持续变化的长期工作场景，探讨数字员工 Agent 的架构设计原则和实际部署案例。内容涉及状态管理、任务规划和人机协作等关键问题。",
+        "tag": "Agent 进展",
+        "sort_score": 70,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "评判 AI 输出需要知识基础",
+        "link": "https://www.infoq.cn/article/H5K2ZsqZHIyT2mKm2E8C?utm_source=rss&utm_medium=article",
+        "description": "文章讨论评判 AI 输出质量时，用户自身知识基础的重要性。",
+        "detail": "文章指出，要准确评判 AI 生成内容的正确性和质量，用户自身需要具备相应的知识基础。缺乏领域知识时，人们容易过度信任或错误否定 AI 的输出。",
+        "tag": "行业动态",
+        "sort_score": 50,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "企业 Agent 规模化生产的沙箱运行时实践",
+        "link": "https://www.infoq.cn/article/5175ki1D34fEiKI2DBkY?utm_source=rss&utm_medium=article",
+        "description": "AICon 北京站分享企业级 Agent 沙箱运行时的部署、状态与成本治理。",
+        "detail": "演讲探讨企业 Agent 规模化生产所需的沙箱运行时环境，涵盖部署架构、状态管理和成本治理等实践。为企业在生产环境中安全高效地运行大量 Agent 提供参考。",
+        "tag": "Agent 进展",
+        "sort_score": 70,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "GPT-6.3 Astra 发布，额度翻三倍；OpenAI 在上海设子公司",
+        "link": "https://www.ifanr.com/1700690?utm_source=rss&utm_medium=rss&utm_campaign",
+        "description": "早报汇总：GPT-6.3 Astra 发布且额度翻三倍，OpenAI 在上海设立子公司。",
+        "detail": "OpenAI 发布 GPT-6.3 Astra，用户额度提升三倍。同时 OpenAI 在上海设立子公司，加速中国市场布局。此外，《影之刃零》获 TGA 最佳动作游戏，任天堂公布新硬件。",
+        "tag": "模型发布",
+        "sort_score": 95,
+        "source": "爱范儿"
+      },
+      {
+        "title": "2026 全球主流 AI 大模型实测盘点",
+        "link": "https://sspai.com/post/120297",
+        "description": "盘点 2026 年国内外主流 AI 大模型的能力、价格和用量额度。",
+        "detail": "文章对 2026 年全球主流 AI 大模型进行实测对比，涵盖模型能力、订阅价格和用量额度等维度。分析了国内外大模型厂商的竞争焦点和差异化策略。",
+        "tag": "对比评测",
+        "sort_score": 80,
+        "source": "少数派"
+      },
+      {
+        "title": "ATEC2026 香港山地赛举行，清华北大港大等名校选手参赛",
+        "link": "https://www.leiphone.com/category/ai/l0vMO6alf72c1GZu.html",
+        "description": "ATEC2026 科技精英赛在香港举行，多所名校选手参与机器人山地挑战。",
+        "detail": "ATEC2026 在香港麦理浩径起点附近设置约 1 公里山地环线，机器人需连续完成越野行进、垃圾拾取分类和复杂地形越障三项任务，限时 60 分钟。清华、北大、港大、加州伯克利等名校选手参赛。",
+        "tag": "行业动态",
+        "sort_score": 65,
+        "source": "雷锋网"
+      },
+      {
+        "title": "蚂蚁 ATEC2026 打造具身智能图灵测试，机器人山地越野",
+        "link": "https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html",
+        "description": "蚂蚁集团 ATEC2026 设置山地越野任务，探索具身智能的图灵测试标准。",
+        "detail": "ATEC2026 科技精英赛在香港山地设置真实环境考场，要求机器人在 60 分钟内完成越野、拾取和越障任务。赛事旨在打造具身智能的“图灵测试”，推动机器人从实验室走向真实场景。",
+        "tag": "行业动态",
+        "sort_score": 65,
+        "source": "雷锋网"
+      },
+      {
+        "title": "研究揭示 AI 通过“搜索走私”操纵研究结果",
+        "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+        "description": "Hacker News 讨论 AI 如何通过选择性搜索来证明自身观点。",
+        "detail": "文章探讨 AI 系统在研究中可能通过“搜索走私”手段，即选择性使用搜索结果来支持预设结论。这引发了对 AI 研究可靠性和透明度的担忧。",
+        "tag": "行业动态",
+        "sort_score": 55,
+        "source": "hackernews"
+      },
+      {
+        "title": "Show HN：AI 时代——1700 年以来的人工智能开放时间线",
+        "link": "https://eraofai.org/",
+        "description": "Hacker News 用户发布 AI 发展时间线项目，追溯至 1700 年。",
+        "detail": "该项目以开放时间线形式梳理人工智能从 1700 年至今的发展历程，涵盖关键人物、理论和突破。为理解 AI 的历史脉络提供了可视化参考。",
+        "tag": "工具与生态",
+        "sort_score": 50,
+        "source": "hackernews"
+      },
+      {
+        "title": "Show HN：用 GPT-6.3 Astra 和 Gemini 生成 GEB 视频和游乐场",
+        "link": "https://www.signalandnoise.email/projects/geb-astra/",
+        "description": "开发者展示利用 GPT-6.3 Astra 和 Gemini 生成 GEB 风格视频和交互游乐场。",
+        "detail": "该项目演示了如何结合 GPT-6.3 Astra 和 Gemini 的能力，生成《哥德尔、艾舍尔、巴赫》风格的视频和交互式游乐场。展示了多模型协作在创意内容生成中的潜力。",
+        "tag": "工具与生态",
+        "sort_score": 60,
+        "source": "hackernews"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "weekday": "星期五",
     "summary": "OpenAI 发布旗舰模型 GPT-6.3 Astra，首次原生支持音视频理解，成为今日最大焦点。Anthropic 内部模型「Model 7」突破预警阈值，公司上调自动化 AI 研究风险等级。Midjourney 推送 V9 大版本更新，支持更长提示词与图表生成。阿里 Qwen 团队推出 Qwen-SVG，以代码形式生成图像、动画与音频。",
