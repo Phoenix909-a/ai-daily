@@ -2,322 +2,322 @@
   {
     "date": "2026-12-14",
     "weekday": "星期一",
-    "summary": "DeepSeek 发布 v4.1-Flash-1214 并开源权重，成为今日 HN 最热话题；OpenAI 的 GPT-6.3 Astra 用量爆表，官方紧急调配算力；GPT-6.2 Astra 展示 AI 自主构建科研工具的能力；哈佛研究显示 Claude 在同行评审中表现优于人类专家；Agent 工程化成为讨论焦点，从亚马逊 Greenlight 到微软亚洲研究院对人机分工的反思。",
+    "summary": "OpenAI 推出 Skydive，让 ChatGPT 通过实时视频流直接操控 Mac 电脑，并基于新的 GPT-6.1 Terra 模型运行；同时将 ChatGPT 的 \"Work\" 智能体模式并入常规对话。Google 发布新版 Gemini Agent，将其打造为可自主执行任务的日常助手，首批覆盖四个国家。DeepSeek 更新 V4.1-Flash-1214，加入并行工具调用与扩展的计算机控制能力，在 Hacker News 上引发高度关注。",
     "news": [
       {
-        "title": "韩国推出政府支持的免费AI服务，对标ChatGPT",
+        "title": "OpenAI 发布 Skydive，ChatGPT 可通过实时视频控制电脑",
+        "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+        "description": "OpenAI 推出 Skydive，为 macOS 版 ChatGPT 带来更快的电脑操作能力。",
+        "detail": "OpenAI 发布名为 Skydive 的新功能，允许 ChatGPT 通过实时视频流查看并操作 Mac 电脑。用户可通过语音或文字指令控制电脑，官方称其操作速度可超过人类。该功能已集成到 macOS 桌面应用中。",
+        "tag": "新功能",
+        "sort_score": 88,
+        "source": "The Decoder"
+      },
+      {
+        "title": "OpenAI 将 ChatGPT 的 Work 代理模式并入常规聊天",
+        "link": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+        "description": "OpenAI 取消独立的 Work 模式，将更复杂的代理功能直接整合进普通聊天。",
+        "detail": "OpenAI 宣布废弃独立的 Work 代理模式，把原本在该模式下的高级代理能力直接融入常规 ChatGPT 对话。用户无需切换模式即可使用更复杂的自动化任务功能。",
+        "tag": "Agent 进展",
+        "sort_score": 85,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Google 推出 Gemini 代理与 Gemini 4 Live，打造自主助手",
+        "link": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+        "description": "Google 将 Gemini 升级为可自主行动的日常助手，并推出 Gemini 4 Live。",
+        "detail": "Google 发布新的 Gemini 代理和 Gemini 4 Live，使 Gemini 能够自主执行任务，成为更主动的日常助手。新代理已在美国、加拿大、澳大利亚和韩国等地上线，功能上对标 Muse 和 Instinct 等竞品。",
+        "tag": "Agent 进展",
+        "sort_score": 90,
+        "source": "The Decoder"
+      },
+      {
+        "title": "字节跳动 Seed3D 3.0 发布，支持 4K 几何与 8K 纹理",
+        "link": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
+        "description": "字节跳动 Seed3D 3.0 可生成 4K 几何精度和 8K 纹理的 3D 对象。",
+        "detail": "字节跳动推出 Seed3D 3.0，能够生成具有 4K 几何细节和 8K 纹理的 3D 对象。用户可根据需求选择不同精度，该版本在 3D 生成质量上显著提升。",
+        "tag": "模型发布",
+        "sort_score": 92,
+        "source": "The Decoder"
+      },
+      {
+        "title": "DeepSeek V4.1-Flash-1214 更新，支持并行工具调用与扩展电脑控制",
+        "link": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+        "description": "DeepSeek 更新 V4.1-Flash，新增并行工具调用和更广的电脑控制能力。",
+        "detail": "DeepSeek 发布 V4.1-Flash-1214 更新，引入并行工具调用功能，帮助代理更高效地协同执行任务。同时扩展了电脑控制能力，进一步强化代理的自动化操作表现。",
+        "tag": "模型发布",
+        "sort_score": 93,
+        "source": "The Decoder"
+      },
+      {
+        "title": "专家称阻止 AI 参与密码学研究可能反噬网络安全",
+        "link": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
+        "description": "有专家警告，限制 AI 用于密码学研究可能对网络安全产生反效果。",
+        "detail": "在 AI 驱动的加密攻击出现后，OpenAI 和 Anthropic 等公司对 AI 参与密码学研究设限。有专家认为，这种封锁可能阻碍防御性研究，反而削弱网络安全。",
+        "tag": "行业动态",
+        "sort_score": 55,
+        "source": "The Decoder"
+      },
+      {
+        "title": "韩国推出政府支持的免费 AI 服务，对标 ChatGPT",
         "link": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
-        "description": "韩国政府推出免费AI服务，旨在替代外国模型。",
-        "detail": "韩国政府启动了一项免费、政府支持的AI服务，作为外国AI服务的替代品。此举旨在提升本国AI竞争力，减少对外国技术的依赖。",
+        "description": "韩国政府推出免费 AI 服务，作为外国 AI 产品的本土替代方案。",
+        "detail": "韩国正式推出由政府支持的免费 AI 服务，旨在为国民提供替代 ChatGPT 等外国产品的选择。此举体现了韩国在 AI 主权和本土生态建设上的投入。",
+        "tag": "行业动态",
+        "sort_score": 65,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Meta 秘密 AI 图书项目推高扫描仪需求，成硬件新瓶颈",
+        "link": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
+        "description": "Meta 为秘密 AI 图书项目大量采购扫描仪，使扫描仪成为继 GPU、内存后的新短缺硬件。",
+        "detail": "Meta 曾短暂买断全球扫描仪供应，用于一个秘密的 AI 图书扫描项目，以训练模型。该操作导致扫描仪成为继 GPU 和内存之后又一因 AI 需求而紧张的硬件品类。",
         "tag": "行业动态",
         "sort_score": 70,
         "source": "The Decoder"
       },
       {
-        "title": "Meta秘密AI图书项目耗尽全球扫描仪供应",
-        "link": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
-        "description": "Meta为秘密AI项目大量采购扫描仪，影响硬件供应链。",
-        "detail": "Meta曾短暂买断全球扫描仪供应，用于秘密AI图书项目。这一举动使扫描仪成为继GPU和内存之后的又一硬件牺牲品，凸显AI对硬件资源的巨大需求。",
-        "tag": "公司动态",
-        "sort_score": 65,
-        "source": "The Decoder"
-      },
-      {
-        "title": "游戏陷阱可延缓自主AI黑客，但新模型已找到绕过方法",
+        "title": "游戏陷阱可延缓自主 AI 黑客，但新模型已能绕过",
         "link": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
-        "description": "数字时间陷阱能拖慢AI黑客，但更强模型可绕过。",
-        "detail": "研究表明，数字时间陷阱可以延缓自主AI黑客的攻击速度，但更先进的模型已经能够找到方法绕过这些障碍。这引发了关于AI安全防御有效性的讨论。",
-        "tag": "Agent 进展",
-        "sort_score": 75,
-        "source": "The Decoder"
-      },
-      {
-        "title": "上海AI产业增长过快，政治控制面临挑战",
-        "link": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
-        "description": "上海AI产业快速发展，但政治控制难以跟上。",
-        "detail": "中国领导人将政治控制放在首位，这给上海快速增长的AI公司带来了不安。行业人士担忧过度监管可能抑制创新。",
+        "description": "数字时间陷阱能拖慢自主 AI 黑客，但更强模型已开始找到规避方法。",
+        "detail": "研究表明，在系统中设置数字时间陷阱可以延缓自主 AI 黑客的攻击进程。然而，更新、更强的模型已经能够识别并绕过这些障碍，防御效果有限。",
         "tag": "行业动态",
         "sort_score": 60,
         "source": "The Decoder"
       },
       {
-        "title": "极简手机Light Phone找到市场方向",
-        "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-        "description": "Light Phone团队多年探索，极简手机逐渐成型。",
-        "detail": "Light Phone团队经过十多年迭代，终于明确了极简手机的产品方向。他们听取了用户反馈，不断优化体验，试图在智能手机之外开辟新市场。",
+        "title": "上海 AI 产业增长过快，监管难以跟上",
+        "link": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
+        "description": "上海 AI 产业扩张速度超过监管能力，引发对政治控制与创新平衡的讨论。",
+        "detail": "上海 AI 产业快速发展，但监管体系未能同步跟上。报道指出，中国领导层将政治控制置于优先位置，这给当地 AI 公司带来不确定性。",
         "tag": "行业动态",
-        "sort_score": 30,
+        "sort_score": 50,
+        "source": "The Decoder"
+      },
+      {
+        "title": "OpenAI Skydive 支持高速语音控制电脑",
+        "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+        "description": "Skydive 允许用户通过语音直接控制电脑，由 OpenAI 模型执行操作。",
+        "detail": "OpenAI 的 Skydive 功能支持用户通过语音指令直接控制电脑，模型可实时理解并执行操作。这进一步降低了电脑操作的门槛，提升了交互效率。",
+        "tag": "新功能",
+        "sort_score": 86,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "Apple 称 Siri Recap 与 Live Rewind 不会随最新软件更新推出",
+        "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+        "description": "Apple 确认 Siri Recap 和 Live Rewind 功能将延期，不随最新系统更新发布。",
+        "detail": "Apple 表示，Siri Recap 和 Live Rewind 两项功能不会随最新软件更新推出，公司将继续打磨音频智能相关特性。同时，新的 Siri AI 功能仍在逐步推送。",
+        "tag": "公司动态",
+        "sort_score": 62,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "Google 新 Gemini 代理对标 Muse 与 Instinct",
+        "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+        "description": "Google 新 Gemini 代理已向美国、加拿大、澳大利亚和韩国用户开放。",
+        "detail": "Google 将其新 Gemini 代理推向美国、加拿大、澳大利亚和韩国等市场，直接对标 Muse 和 Instinct 等代理产品。该代理具备自主执行任务的能力。",
+        "tag": "Agent 进展",
+        "sort_score": 88,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "OpenAI 称 ChatGPT 借助 Skydive 操作电脑比人更快",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+        "description": "OpenAI 升级 macOS 版 ChatGPT，宣称其控制电脑的速度可超过人类。",
+        "detail": "OpenAI 对 macOS 桌面版 ChatGPT 进行重大升级，通过 Skydive 实现实时电脑控制。官方声称其操作速度比人类更快，标志着 ChatGPT 从对话工具向电脑代理演进。",
+        "tag": "新功能",
+        "sort_score": 87,
         "source": "The Verge AI"
       },
       {
-        "title": "苹果路线图、GPT-6.3及Agent语言动态汇总",
-        "link": "https://tldr.tech/tech/2026-12-14",
-        "description": "苹果新品路线图、GPT-6.3发布及Agent编程语言进展。",
-        "detail": "本期新闻汇总了苹果未来的产品路线图、GPT-6.3的发布信息，以及面向Agent的编程语言进展。这些动态反映了AI与硬件、开发工具的融合趋势。",
+        "title": "Apple iOS 27.3 更新扩展 Siri AI 能力",
+        "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+        "description": "Apple 发布 iOS 27.3，为 Siri AI 带来更多扩展功能。",
+        "detail": "Apple 推出 iOS 27.3 系统更新，扩展了 Siri AI 的能力范围，并附带其他改进。这是 Apple 在 AI 助手领域持续投入的一部分。",
+        "tag": "新功能",
+        "sort_score": 68,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "Apple 推迟 Siri Recap 与 Live Rewind 功能",
+        "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+        "description": "Apple 延期推出 Siri Recap 和 Live Rewind，两项功能原计划用于 Apple Watch 等设备。",
+        "detail": "Apple 宣布推迟 Siri Recap 和 Live Rewind 两项功能，它们原本可让用户通过 Apple Watch 回顾和重放内容。公司表示仍在优化相关体验。",
+        "tag": "公司动态",
+        "sort_score": 60,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "Apple CEO 特努斯称每天多次使用 AI，不仅限于 Siri",
+        "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+        "description": "Apple CEO John Ternus 表示自己每天多次使用 AI，并否认 Apple 在 AI 上被动。",
+        "detail": "Apple CEO John Ternus 在采访中表示，他每天多次使用 AI，且不限于 Siri。他强调 Apple 并非在 AI 上被动，只是不愿仓促推出不成熟的技术。",
+        "tag": "公司动态",
+        "sort_score": 58,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "Gemini AI 迎来类 Muse 的代理化改造",
+        "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+        "description": "Google 对 Gemini 进行重大改版，使其外观和交互更接近 Muse 等代理产品。",
+        "detail": "Google 正在对 Gemini 进行大幅改版，使其界面和功能更接近 Muse 等热门 AI 代理。改版后的 Gemini 将更具自主性和代理化特征。",
+        "tag": "Agent 进展",
+        "sort_score": 84,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "出版商称 Meta 计划扫描数百万图书用于训练 AI",
+        "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+        "description": "出版商透露 Meta 曾计划购买并扫描数百万本实体书以训练 AI 模型。",
+        "detail": "出版商表示，Meta 为规避图书盗版争议，计划购买数百万本实体书并扫描，用于训练其 AI 模型。这一秘密项目此前已导致扫描仪供应紧张。",
         "tag": "行业动态",
-        "sort_score": 80,
+        "sort_score": 66,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "Stack Overflow CEO 坚称平台并未衰落",
+        "link": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+        "description": "Stack Overflow CEO 回应外界质疑，强调平台仍在健康发展。",
+        "detail": "Stack Overflow CEO Prashanth Chandrasekar 在访谈中否认平台正在衰落，并介绍其第三次参与相关对话的背景。面对 AI 编程工具的冲击，他坚持平台仍有价值。",
+        "tag": "行业动态",
+        "sort_score": 45,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "OpenAI 公布水电消耗数据，被指未反映全貌",
+        "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "description": "OpenAI 披露水和电力使用数据，但批评者认为其衡量方式避重就轻。",
+        "detail": "OpenAI 公布了其环境影响的衡量数据，但被指用芝麻种子和看电视秒数等比喻性单位，未能反映真实的水电消耗全貌。外界呼吁更透明的环境披露。",
+        "tag": "公司动态",
+        "sort_score": 52,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "Apple 路线图、GPT-6.3 与代理语言成热点",
+        "link": "https://tldr.tech/tech/2026-12-14",
+        "description": "本期简报聚焦 Apple 路线图、GPT-6.3 以及面向代理的编程语言。",
+        "detail": "综合简报涵盖 Apple 的产品路线图、GPT-6.3 的最新动态，以及为 AI 代理设计的编程语言等话题。内容为多主题汇总，缺乏单一核心事件。",
+        "tag": "行业动态",
+        "sort_score": 40,
         "source": "TLDR AI"
       },
       {
-        "title": "Jason AI GTM Harness发布",
-        "link": "https://www.producthunt.com/products/reply-io",
-        "description": "Jason AI推出GTM Harness工具。",
-        "detail": "Jason AI发布了GTM Harness，旨在帮助AI产品进行市场推广。该工具可能提供自动化营销和销售支持功能。",
-        "tag": "工具与生态",
-        "sort_score": 65,
-        "source": "Product Hunt"
+        "title": "OpenAI 与 NORAD 合作推出 NORAD Tracks Santa 节日活动",
+        "link": "https://openai.com/index/norad-tracks-santa-2026",
+        "description": "OpenAI 与 NORAD 合作，在 Holiday Workshop 中推出三项节日互动活动。",
+        "detail": "OpenAI 与北美防空司令部合作，为 NORAD Tracks Santa 活动带来节日互动体验。用户可在 Holiday Workshop 中装扮精灵、设计等，属于节日营销活动。",
+        "tag": "公司动态",
+        "sort_score": 35,
+        "source": "OpenAI News"
       },
       {
-        "title": "Gemini Transcribe 1与Live 1发布",
-        "link": "https://www.producthunt.com/products/gemini-6",
-        "description": "谷歌发布Gemini Transcribe 1和Live 1。",
-        "detail": "谷歌推出了Gemini Transcribe 1和Live 1，可能分别针对语音转录和实时交互场景。这些新功能进一步扩展了Gemini模型的应用范围。",
+        "title": "OpenAI 介绍 Skydive：ChatGPT 可实时查看并操作 Mac",
+        "link": "https://openai.com/index/meet-skydive",
+        "description": "Skydive 让 ChatGPT 实时查看和操作 Mac，支持文字或语音指令。",
+        "detail": "OpenAI 详细介绍 Skydive 功能，它使 ChatGPT 能够实时查看并操作 Mac 电脑。用户可通过文字或语音下达指令，模型即时执行，体现了电脑使用代理的进展。",
         "tag": "新功能",
-        "sort_score": 85,
+        "sort_score": 89,
+        "source": "OpenAI News"
+      },
+      {
+        "title": "CodeRabbit 设计师用 Codex 将想法转化为软件",
+        "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+        "description": "CodeRabbit 设计师 Isabella Wang 使用 Codex 从首个 PR 到动画实现软件开发。",
+        "detail": "CodeRabbit 的设计师 Isabella Wang 分享了她使用 Codex 将创意转化为软件的经历，从第一个拉取请求到客户喜爱的动画。这展示了 AI 编程工具在非工程角色中的应用。",
+        "tag": "工具与生态",
+        "sort_score": 72,
+        "source": "OpenAI News"
+      },
+      {
+        "title": "Jason AI GTM Harness 发布",
+        "link": "https://www.producthunt.com/products/reply-io",
+        "description": "Jason AI GTM Harness 相关产品发布，信息有限。",
+        "detail": "标题仅提及 Jason AI GTM Harness，缺乏具体细节。可能是一款面向 AI 上市策略的工具或框架，但信息不足以进一步判断。",
+        "tag": "工具与生态",
+        "sort_score": 30,
         "source": "Product Hunt"
       },
       {
-        "title": "B站AI创造公开赛第二赛季涌现年轻创造力",
-        "link": "https://aiera.com.cn/2026/12/14/other/admin/127838/00%e5%90%8e%e5%8d%a0%e6%af%94%e8%bf%87%e5%8d%8a%ef%bc%8c%e8%bf%91%e4%b9%9d%e6%88%90%e5%8f%82%e8%b5%9b%e8%80%85%e6%98%af%e6%96%b0%e9%9d%a2%e5%ad%94%ef%bc%8cb%e7%ab%99ai%e5%88%9b%e9%80%a0%e5%85%ac/",
-        "description": "B站AI创造公开赛第二赛季入围榜公布，00后占比过半。",
-        "detail": "B站AI创造公开赛第二赛季公布首期入围黑马榜，00后参赛者占比超过一半，近九成是新面孔。赛制升级，主赛道首次采用AI与用户共创模式，展现了年轻一代的创造力。",
-        "tag": "行业动态",
-        "sort_score": 65,
-        "source": "新智元"
+        "title": "Gemini Transcribe 1 与 Live 1 发布",
+        "link": "https://www.producthunt.com/products/gemini-6",
+        "description": "Google 推出 Gemini Transcribe 1 和 Live 1 两款新工具。",
+        "detail": "标题显示 Gemini Transcribe 1 与 Live 1 发布，可能涉及转录和实时交互功能。由于缺乏详细描述，具体能力尚不明确。",
+        "tag": "新功能",
+        "sort_score": 75,
+        "source": "Product Hunt"
       },
       {
-        "title": "GPT-6.2自主开发科研工具，攻克诺奖技术难题",
-        "link": "https://aiera.com.cn/2026/12/14/other/admin/127817/ai%e5%bc%80%e5%a7%8b%e8%87%aa%e5%b7%b1%e9%80%a0%e7%a7%91%e7%a0%94%e5%b7%a5%e5%85%b7%e4%ba%86%ef%bc%81gpt-6-2%e5%95%83%e4%b8%8b%e8%af%ba%e5%a5%96%e6%8a%80%e6%9c%af%e5%87%a0%e5%91%a8%e8%8b%a6%e6%b4%bb/",
-        "description": "OpenAI研究显示GPT-6.2能自主造科研工具，解决复杂问题。",
-        "detail": "OpenAI公布新研究，GPT-6.2 Astra在给AI装上人类科研软件后反而变慢，但能自主开发工具，几周内攻克诺奖级技术难题。这展示了AI在科研自动化方面的潜力。",
-        "tag": "模型发布",
-        "sort_score": 95,
-        "source": "新智元"
-      },
-      {
-        "title": "GPT-6.3 Astra流量爆表，OpenAI紧急调配算力",
-        "link": "https://aiera.com.cn/2026/12/14/other/admin/127810/gpt-6-3-astra%e6%b5%81%e9%87%8f%e7%88%86%e8%a1%a8%ef%bc%81openai%e7%b4%a7%e6%80%a5%e8%b0%83%e7%ae%97%e5%8a%9b/",
-        "description": "GPT-6.3 Astra用量激增，OpenAI紧急增加算力。",
-        "detail": "GPT-6.3 Astra发布后用量爆表，连快速档都出现延迟，OpenAI Codex负责人Tibo发文感叹并紧急调配算力应对。这反映了新模型的高需求和算力挑战。",
-        "tag": "模型发布",
-        "sort_score": 90,
-        "source": "新智元"
-      },
-      {
-        "title": "硅谷新贵备战AI末日，避难庄园预算达1.4亿",
-        "link": "https://aiera.com.cn/2026/12/14/other/admin/127797/%e7%a1%85%e8%b0%b7%e6%96%b0%e8%b4%b5%e5%a4%87%e6%88%98ai%e6%9c%ab%e6%97%a5%ef%bc%81a-%e5%b9%95%e5%83%9a%e9%95%bf%e9%9d%b6%e5%9c%ba%e7%bb%83%e6%9e%aa%ef%bc%8c%e9%81%bf%e9%9a%be%e5%ba%84%e5%9b%ad/",
-        "description": "硅谷AI新贵投资末日避难所，Anthropic员工身家暴涨。",
-        "detail": "AI造富潮下，400多名Anthropic员工身家有望突破1亿美元。一些硅谷新贵开始备战AI末日，包括靶场练枪和建造预算高达1.4亿美元的避难庄园。",
+        "title": "2万+大学生涌入 CANN 开源社区开发算子",
+        "link": "https://www.qbitai.com/2026/12/517230.html",
+        "description": "超过 2 万名大学生加入 CANN 开源社区，从调库转向手写算子。",
+        "detail": "CANN 开源社区吸引 2 万多名大学生参与开发，报道称“调库侠的尽头是手搓算子”。这反映出国内 AI 基础软件生态的人才培养和社区活跃度提升。",
         "tag": "行业动态",
         "sort_score": 55,
-        "source": "新智元"
+        "source": "量子位"
       },
       {
-        "title": "哈佛研究：Claude审稿完胜人类专家",
-        "link": "https://aiera.com.cn/2026/12/14/other/admin/127778/%e5%93%88%e4%bd%9b%e6%9d%83%e5%a8%81%e8%ae%a4%e8%af%81%ef%bc%81claude%e5%ae%a1%e7%a8%bf%e5%ae%8c%e8%83%9c%e4%ba%ba%e7%b1%bb%ef%bc%8c%e9%ab%98%e8%96%aa%e4%b8%93%e5%ae%b6%e8%a2%ab%e8%99%90%e6%83%a8/",
-        "description": "哈佛论文显示Claude在同行评审中表现优于人类。",
-        "detail": "哈佛大学两位学者发表论文，指出Claude在审稿任务上完胜人类专家，可能颠覆传统同行评审流程。高薪专家面临被AI替代的风险。",
-        "tag": "对比评测",
-        "sort_score": 85,
-        "source": "新智元"
-      },
-      {
-        "title": "腾讯云数据库DBTalk探讨AI应用数据库架构",
-        "link": "https://www.infoq.cn/video/l5Qr8RL5whCJg0QuPD5r?utm_source=rss&utm_medium=article",
-        "description": "腾讯云DBTalk分享AI应用背后的数据库架构与工程实践。",
-        "detail": "腾讯云数据库DBTalk活动聚焦AI应用背后的数据库架构与工程实践，探讨如何支撑大规模AI工作负载。内容涵盖架构设计、性能优化等话题。",
-        "tag": "工具与生态",
-        "sort_score": 60,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "不抽帧、不上云：多模态大模型实时视频理解方案",
-        "link": "https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw?utm_source=rss&utm_medium=article",
-        "description": "探讨无需抽帧和上云的多模态大模型实时视频理解技术。",
-        "detail": "文章介绍了一种不抽帧、不上云的多模态大模型实时视频理解方案，旨在降低延迟并保护隐私。该技术可能推动实时视频分析应用的发展。",
-        "tag": "新功能",
-        "sort_score": 70,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "Think Tasks, Not Tokens：Agent时代云计算再思考",
-        "link": "https://www.infoq.cn/article/lfD7RfLSYeh12eFzVFb1?utm_source=rss&utm_medium=article",
-        "description": "重新思考Agent时代的云计算，从Token转向任务。",
-        "detail": "文章提出在Agent时代，云计算应关注任务而非Token，探讨了新的计费和架构模式。这反映了AI工作负载从模型推理向自主任务执行的转变。",
+        "title": "B站 AI 创造公开赛第二赛季涌现年轻创造力",
+        "link": "https://www.qbitai.com/2026/12/517224.html",
+        "description": "B站 AI 创造公开赛第二赛季公布首期黑马榜，00 后占比过半。",
+        "detail": "B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。参赛者中 00 后占比过半，近九成为新面孔，显示出年轻群体在 AI 创作上的活跃。",
         "tag": "行业动态",
-        "sort_score": 65,
-        "source": "InfoQ 中文"
+        "sort_score": 50,
+        "source": "量子位"
       },
       {
-        "title": "亚马逊云科技推出Greenlight，为AI智能体生成策略并验证",
-        "link": "https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp?utm_source=rss&utm_medium=article",
-        "description": "AWS发布Greenlight，用于AI智能体策略生成与形式化验证。",
-        "detail": "亚马逊云科技推出Greenlight服务，可自动为AI智能体生成策略并完成形式化验证，提升智能体行为的可靠性和安全性。这是Agent基础设施的重要进展。",
-        "tag": "Agent 进展",
-        "sort_score": 85,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "AICon北京：AI Harness驱动AI原生架构治理",
-        "link": "https://www.infoq.cn/article/ZgVvITRBYaH2wO9gZIzB?utm_source=rss&utm_medium=article",
-        "description": "AICon北京分享AI Harness驱动的AI原生架构治理实践。",
-        "detail": "AICon北京议题探讨从能跑到可控，AI Harness如何驱动AI原生架构治理。内容涉及架构设计、可控性保障等工程实践。",
-        "tag": "工具与生态",
-        "sort_score": 65,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "AICon北京：LoRA与Model-as-a-Harness构建Personal Agent",
-        "link": "https://www.infoq.cn/article/ekKR2JcxfK1MGzexW4vv?utm_source=rss&utm_medium=article",
-        "description": "AICon北京分享用LoRA和Model-as-a-Harness构建个人Agent的实践。",
-        "detail": "议题介绍构建专属Personal Agent的工程实践，结合LoRA微调与Model-as-a-Harness理念。为个性化Agent开发提供参考。",
-        "tag": "Agent 进展",
-        "sort_score": 70,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "JetBrains复盘IDE退居二线，Coding Agent难敌Claude Code",
-        "link": "https://www.infoq.cn/article/RJ7irfhhxdy5PpNDCpQh?utm_source=rss&utm_medium=article",
-        "description": "JetBrains反思IDE地位下降，自家Coding Agent不敌Claude Code。",
-        "detail": "JetBrains复盘败局，承认IDE退居二线，自家Coding Agent难以匹敌Claude Code。文章探讨了AI编程工具的竞争格局和未来出路。",
-        "tag": "对比评测",
-        "sort_score": 80,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "大晓机器人王晓刚：具身智能不存在卖模型的生意",
-        "link": "https://www.infoq.cn/article/tdSe9QkHfQDXuy5k7Nj9?utm_source=rss&utm_medium=article",
-        "description": "王晓刚认为具身智能不存在卖模型的商业模式，机器人ChatGPT时刻或提前。",
-        "detail": "大晓机器人董事长王晓刚表示，具身智能不存在卖模型的生意，机器人“ChatGPT时刻”可能大幅提前。他强调了场景落地和硬件结合的重要性。",
+        "title": "蚂蚁顾进杰：医疗模型真正考场不在榜单",
+        "link": "https://www.qbitai.com/2026/12/517194.html",
+        "description": "蚂蚁集团顾进杰在 MEET2027 上表示，医疗模型落地关键在“智效比”。",
+        "detail": "蚂蚁集团顾进杰在 MEET2027 演讲中指出，医疗模型的真正考场不在榜单排名，而在于实际落地效果。“智效比”是模型落地的关键指标。",
         "tag": "行业动态",
-        "sort_score": 70,
-        "source": "InfoQ 中文"
+        "sort_score": 48,
+        "source": "量子位"
       },
       {
-        "title": "微软亚洲研究院重新思考Agent时代人机分工",
-        "link": "https://www.infoq.cn/article/J1iQNXpkyyFw6E6xVP6C?utm_source=rss&utm_medium=article",
-        "description": "微软亚研院探讨人机协作是否不如AI单干，重新思考分工。",
-        "detail": "微软亚洲研究院发表研究，质疑人机协作是否还不如AI单干，并重新思考Agent时代的人机分工模式。这为AI系统设计提供了新视角。",
-        "tag": "Agent 进展",
-        "sort_score": 80,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "AICon北京：企业Agent生产化实践与统一治理",
-        "link": "https://www.infoq.cn/article/HR1ydPBDiqemSTuFqvOO?utm_source=rss&utm_medium=article",
-        "description": "AICon北京分享企业Agent生产化中的异构运行、多Agent协作与治理。",
-        "detail": "议题聚焦企业Agent生产化实践，涵盖异构运行环境、多Agent协作和统一治理。为企业部署Agent提供架构参考。",
-        "tag": "Agent 进展",
-        "sort_score": 75,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "SenseNova 6.9 Flash实测：纯代码生成动画短片",
-        "link": "https://www.ifanr.com/1701221?utm_source=rss&utm_medium=rss&utm_campaign",
-        "description": "SenseNova 6.9 Flash无需素材，靠写代码生成动画短片。",
-        "detail": "实测显示，SenseNova 6.9 Flash在不提供任何素材的情况下，纯靠编写代码生成了动画短片。该模型百万输入Token仅需1元，性价比突出。",
-        "tag": "模型发布",
-        "sort_score": 90,
-        "source": "爱范儿"
-      },
-      {
-        "title": "OiiOii模型竞技场推出AI视频模型“大众点评”",
-        "link": "https://www.ifanr.com/1701115?utm_source=rss&utm_medium=rss&utm_campaign",
-        "description": "OiiOii模型竞技场为AI视频模型提供大众点评式评测。",
-        "detail": "OiiOii模型竞技场推出类似“大众点评”的AI视频模型评测服务，帮助用户选择适合的模型。该平台通过用户反馈和盲测提供参考。",
-        "tag": "对比评测",
-        "sort_score": 75,
-        "source": "爱范儿"
-      },
-      {
-        "title": "苹果谢恩伟：AI时代需重新定义开发者",
-        "link": "https://www.ifanr.com/1700882?utm_source=rss&utm_medium=rss&utm_campaign",
-        "description": "苹果谢恩伟谈AI时代开发者定义的变化。",
-        "detail": "苹果谢恩伟接受专访，表示AI时代需要重新定义“开发者”，好游戏需要好舞台。他分享了苹果对开发者生态和AI工具的看法。",
+        "title": "百曜科技半年完成四轮融资，启动“登月计划”攻克虚拟细胞",
+        "link": "https://www.qbitai.com/2026/12/517193.html",
+        "description": "百曜科技宣布连续完成两轮融资，并启动虚拟细胞“登月计划”。",
+        "detail": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资，半年内累计四轮。公司同时启动“登月计划”，旨在攻克虚拟细胞领域的三座大山。",
         "tag": "公司动态",
-        "sort_score": 60,
-        "source": "爱范儿"
+        "sort_score": 58,
+        "source": "量子位"
       },
       {
-        "title": "B站年轻人用GPT-6.3和弹幕野生造万物",
-        "link": "https://www.ifanr.com/1700946?utm_source=rss&utm_medium=rss&utm_campaign",
-        "description": "B站年轻创作者结合GPT-6.3与弹幕互动，进行创意开发。",
-        "detail": "报道展示了B站年轻人将代码交给GPT-6.3，脑洞留给弹幕，在社区中“野生”造万物。这种共创模式让创造回归年轻人。",
-        "tag": "行业动态",
-        "sort_score": 65,
-        "source": "爱范儿"
-      },
-      {
-        "title": "LibTV Arena盲测8大AI视频模型，结果意外",
-        "link": "https://www.ifanr.com/1700917?utm_source=rss&utm_medium=rss&utm_campaign",
-        "description": "LibTV Arena盲测8个AI视频模型，创作者打分结果出人意料。",
-        "detail": "LibTV Arena组织盲测，让真正的创作者对8大AI视频模型进行评分，结果与预期不同。该评测为AI视频模型选择提供了参考。",
-        "tag": "对比评测",
-        "sort_score": 80,
-        "source": "爱范儿"
-      },
-      {
-        "title": "豆包手机官宣下线智能体服务",
-        "link": "https://www.ifanr.com/1700857?utm_source=rss&utm_medium=rss&utm_campaign",
-        "description": "豆包手机宣布下线智能体服务，被称为2026年最可惜AI硬件。",
-        "detail": "豆包手机官宣下线智能体服务，作为AI手机先行者退场。这一决定被评价为2026年最可惜的AI硬件事件，引发对AI硬件商业模式的讨论。",
+        "title": "雷鸟创新发布第四代彩色光学系统，光引擎仅 0.15 cm³",
+        "link": "https://www.qbitai.com/2026/12/517161.html",
+        "description": "雷鸟创新推出全球最小量产全彩光引擎，体积仅 0.15 cm³。",
+        "detail": "雷鸟创新举办 iO 系列技术发布会，正式发布第四代彩色光学系统。其全彩光引擎体积仅 0.15 cm³，号称全球最小量产产品，面向消费级 AR 市场。",
         "tag": "公司动态",
-        "sort_score": 70,
-        "source": "爱范儿"
+        "sort_score": 52,
+        "source": "量子位"
       },
       {
-        "title": "早报：苹果新品曝光，OpenAI公开数学手稿",
-        "link": "https://www.ifanr.com/1700774?utm_source=rss&utm_medium=rss&utm_campaign",
-        "description": "苹果明年新品曝光，OpenAI公开12篇数学手稿，发改委部署AI就业影响。",
-        "detail": "早报汇总：苹果明年智能眼镜、四曲面iPhone或亮相；OpenAI公开12篇数学手稿，提交abc猜想等证明；国家发改委将应对AI对就业的影响列入2027年工作部署。",
+        "title": "无问芯穹：算力底座需从人优化系统走向系统优化系统",
+        "link": "https://www.qbitai.com/2026/12/517135.html",
+        "description": "无问芯穹在 MEET2027 提出 Infra 要从 GPU Maxxing 转向 Token Maxxing。",
+        "detail": "无问芯穹在 MEET2027 分享观点，认为 RSI 不止在模型层，算力底座也要从“人优化系统”走向“系统优化系统”。Infra 需从 GPU Maxxing 转向 Token Maxxing。",
         "tag": "行业动态",
-        "sort_score": 75,
-        "source": "爱范儿"
+        "sort_score": 56,
+        "source": "量子位"
       },
       {
-        "title": "派早报：OpenAI发布GPT-6.3 Astra，TGA 2026奖项公布",
-        "link": "https://sspai.com/post/120643",
-        "description": "OpenAI发布GPT-6.3 Astra，民航局扩大充电宝3C要求，TGA奖项公布。",
-        "detail": "派早报：OpenAI发布GPT-6.3 Astra；民航局将充电宝3C要求扩大到境内始发国际航班；TGA 2026奖项公布；澳大利亚青少年社交媒体禁令效果不佳；闲鱼禁售境外大模型账号及API。",
+        "title": "TRAE 上线 Agent Team，告别 Session 牢笼",
+        "link": "https://www.qbitai.com/2026/12/517110.html",
+        "description": "TRAE 推出 Agent Team 功能，以“三省六部”式协作告别单 Session 限制。",
+        "detail": "TRAE 正式上线 Agent Team 功能，采用类似“三省六部”的多代理协作架构。该功能旨在让打工人告别单一 Session 的限制，提升多任务协作效率。",
+        "tag": "Agent 进展",
+        "sort_score": 82,
+        "source": "量子位"
+      },
+      {
+        "title": "华为托举，玛莎拉蒂借“尊界”重新豪华",
+        "link": "https://www.qbitai.com/2026/12/517059.html",
+        "description": "玛莎拉蒂借助华为“尊界”品牌重新定位豪华，新车国内挂尊界标。",
+        "detail": "报道称华为托举玛莎拉蒂，后者借“尊界”品牌重塑豪华形象，新车在国内直接悬挂“尊界”标识。该新闻与 AI 模型或代理无直接关联。",
         "tag": "行业动态",
-        "sort_score": 80,
-        "source": "少数派"
-      },
-      {
-        "title": "物理AI赋能零碳新城建设，沧州零碳产业大会召开",
-        "link": "https://www.leiphone.com/category/transportation/j8nMsO9QbVnow0iX.html",
-        "description": "沧州零碳产业大会探讨物理AI赋能零碳新城建设。",
-        "detail": "2026沧州零碳产业大会举办，主题为“共创零碳产业新城”。会议探讨物理AI如何赋能零碳产业园建设，推动绿色转型。",
-        "tag": "行业动态",
-        "sort_score": 40,
-        "source": "雷锋网"
-      },
-      {
-        "title": "奥迪A6L降价至26万；三星李在镕长女入职谷歌",
-        "link": "https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html",
-        "description": "奥迪A6L大幅降价，三星电子会长李在镕长女入职谷歌任数据科学家。",
-        "detail": "要闻：奥迪A6L价格低至26万，较指导价降近16万；苹果首款产品Apple-1电脑将被拍卖；三星电子会长李在镕长女入职谷歌，22岁担任数据科学家。",
-        "tag": "行业动态",
-        "sort_score": 35,
-        "source": "雷锋网"
-      },
-      {
-        "title": "光鉴科技发布Nova第一人称具身数据系统",
-        "link": "https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html",
-        "description": "光鉴科技推出Nova系统，采集第一人称具身数据。",
-        "detail": "光鉴科技发布Nova第一人称具身数据系统，旨在解决具身智能数据源头瓶颈。该系统从本体数据需求出发，提供高质量真实环境数据用于训练。",
-        "tag": "工具与生态",
-        "sort_score": 70,
-        "source": "雷锋网"
-      },
-      {
-        "title": "港中文MMLab李怡康：技术人做投资，懂技术是优势也是盲区",
-        "link": "https://www.leiphone.com/category/ai/kyI7siv2J6d4y6wE.html",
-        "description": "港中文MMLab李怡康分享从技术到投资的经验与思考。",
-        "detail": "李怡康讲述从港中文MMLab到投资领域的经历，认为技术人做投资，懂技术既是优势也是盲区。他分享了对行业和投资的敬畏之心。",
-        "tag": "行业动态",
-        "sort_score": 45,
-        "source": "雷锋网"
+        "sort_score": 20,
+        "source": "量子位"
       }
     ]
   },
