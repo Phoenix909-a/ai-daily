@@ -1,5 +1,327 @@
 [
   {
+    "date": "2026-12-15",
+    "weekday": "星期二",
+    "summary": "DeepSeek 新模型 V4.1 Flash 1214 登顶 Blackbox Arena，在黑客任务上击败 Claude Opus 5 且价格最低。Anthropic 为 Claude Enterprise 上线自动模型路由器，并让 Claude 支持用自然语言生成手机桌面小组件。Google 将后台 Computer Use 开放给免费 Gemini Mac 用户，同时发布音乐模型 Lyria 4。Perplexity 提出\"强模型+廉价模型配对\"优于自动路由器的 Agent 方案。",
+    "news": [
+      {
+        "title": "OpenAI报告：企业AI使用量翻倍，头部公司领先优势扩大",
+        "link": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+        "description": "OpenAI称2026年企业AI使用量翻倍，但头部10%公司人均输出token是其他公司的8.1倍。",
+        "detail": "OpenAI最新报告显示，企业AI使用量在2026年增长超过一倍，智能体在各行业普及。然而，头部10%的公司每用户生成的输出token数量是其他公司的8.1倍，表明领先者与落后者之间的差距正在拉大。",
+        "tag": "行业动态",
+        "sort_score": 75,
+        "source": "The Decoder"
+      },
+      {
+        "title": "谷歌向Mac用户免费开放后台Computer Use功能",
+        "link": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+        "description": "谷歌在免费Gemini Mac应用中开放Computer Use，AI可后台自动填写网页表单等。",
+        "detail": "谷歌宣布在Mac版免费Gemini应用中开放Computer Use功能，允许AI在后台自动执行填写网页表单等任务。这标志着谷歌将智能体能力进一步推向普通用户。",
+        "tag": "新功能",
+        "sort_score": 85,
+        "source": "The Decoder"
+      },
+      {
+        "title": "DeepSeek V4.1 Flash 1214登顶Blackbox Arena，性能与价格双优",
+        "link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+        "description": "DeepSeek新开源模型在黑客性能测试中击败对手，且价格更具优势。",
+        "detail": "DeepSeek V4.1 Flash 1214在Blackbox Arena排行榜上名列第一，该开源权重模型在解决黑客相关任务上表现优异，同时价格低于竞争对手。",
+        "tag": "模型发布",
+        "sort_score": 92,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Kling AI发布Kling 4.5 Preview，单次生成45秒AI视频",
+        "link": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+        "description": "Kling 4.5 Preview支持单次生成3至45秒视频片段，提升视频生成时长。",
+        "detail": "Kling AI推出Kling 4.5 Preview视频模型，可单次生成3到45秒的AI视频片段。新版本在生成时长上显著提升，为内容创作者提供更长的视频素材。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Claude Enterprise上线自动模型路由器，智能选择Haiku/Sonnet/Opus",
+        "link": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+        "description": "Claude Enterprise客户可启用自动路由器，根据任务选择不同Claude模型。",
+        "detail": "Anthropic为Claude Enterprise客户推出自动模型路由器，可自动在Haiku、Sonnet和Opus之间选择处理每个请求的模型。该功能旨在平衡成本与性能。",
+        "tag": "新功能",
+        "sort_score": 85,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Claude新增小组件功能，可提示生成手机主屏小组件",
+        "link": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+        "description": "Claude应用支持通过文本提示生成iOS和Android自定义主屏小组件。",
+        "detail": "Anthropic的Claude应用现在可以将文本提示转化为iOS和Android的自定义主屏小组件。这一功能暗示未来用户可能通过提示来定制手机操作系统界面。",
+        "tag": "新功能",
+        "sort_score": 82,
+        "source": "The Decoder"
+      },
+      {
+        "title": "英伟达暂停向中国出货四款合规AI芯片",
+        "link": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+        "description": "英伟达暂停向中国出口多款符合美国规定的AI芯片，原因未明。",
+        "detail": "英伟达已暂停向中国出货数款AI芯片，尽管这些芯片技术上符合美国出口管制规定。此举可能影响中国AI算力供应，具体原因尚不明确。",
+        "tag": "公司动态",
+        "sort_score": 70,
+        "source": "The Decoder"
+      },
+      {
+        "title": "AI初创公司用头戴摄像头记录工人操作，生成实时工厂手册",
+        "link": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
+        "description": "Squint等初创公司利用AI分析工人头戴摄像头画面，生成交互式培训手册。",
+        "detail": "AI初创公司Squint通过头戴摄像头捕捉熟练工人的操作视频，并利用AI将其转化为交互式培训手册。这解决了工厂手册过时的问题，实现知识实时更新。",
+        "tag": "工具与生态",
+        "sort_score": 72,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Perplexity：强模型+廉价模型组合在Agent任务上优于自动路由器",
+        "link": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
+        "description": "Perplexity称强AI模型将子任务委托给廉价模型，比自动模型路由器效果更好。",
+        "detail": "Perplexity表示，在智能体任务中，让一个强AI模型将子任务委托给更便宜的模型，比使用两个自动模型路由器效果更佳。这为模型选择策略提供了新思路。",
+        "tag": "对比评测",
+        "sort_score": 80,
+        "source": "The Decoder"
+      },
+      {
+        "title": "开发者用AI智能体代修课程和考试，获真实大学文凭",
+        "link": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
+        "description": "Riley Walz让AI智能体入读认证大学Newlane University，成功获得文凭。",
+        "detail": "开发者Riley Walz将AI智能体注册到认证学校Newlane University，由智能体完成课程作业和考试，最终获得真实大学文凭。此事引发对AI代考和学术诚信的讨论。",
+        "tag": "行业动态",
+        "sort_score": 65,
+        "source": "The Decoder"
+      },
+      {
+        "title": "AI智能体群体面临“杂务问题”：难以判断实际工作量",
+        "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+        "description": "AI智能体群体虽成果显著，但难以分辨其中多少是有效工作、多少是杂务。",
+        "detail": "AI智能体群体已能完成惊人任务，但观察者很难判断它们实际做了多少有效工作，还是陷入了无意义的杂务。这凸显了智能体可观测性和效率评估的挑战。",
+        "tag": "Agent 进展",
+        "sort_score": 78,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "英伟达据报暂停对华AI芯片出货",
+        "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+        "description": "英伟达暂停向中国出口多款AI芯片，尽管技术上被允许。",
+        "detail": "据报道，英伟达已暂停向中国出货数款AI芯片，尽管这些芯片在技术上符合出口许可。此举可能出于合规审查或地缘政治考量。",
+        "tag": "公司动态",
+        "sort_score": 70,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "Freebuff融资1500万美元，用广告支撑免费AI工具",
+        "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+        "description": "Y Combinator支持的Freebuff称拥有100万用户，年收入750万美元。",
+        "detail": "Freebuff完成1500万美元融资，该公司试图通过广告模式为用户提供免费AI工具。目前其声称拥有100万用户和750万美元的年化收入。",
+        "tag": "公司动态",
+        "sort_score": 68,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "英国CMA要求WhatsApp允许其他AI智能体接入",
+        "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+        "description": "在WhatsApp屏蔽Instinct后，CMA命令Meta允许竞争性AI智能体接入。",
+        "detail": "英国竞争与市场管理局（CMA）表示，在调查期间，Meta必须允许 rival AI智能体在WhatsApp上运行。此前WhatsApp屏蔽了Instinct智能体。",
+        "tag": "行业动态",
+        "sort_score": 72,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "Claude在iOS和Android上支持创建小组件",
+        "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+        "description": "用户只需向Claude描述需求，即可生成自定义小组件。",
+        "detail": "Anthropic宣布Claude用户可以在iOS和Android上通过描述需求来创建小组件，Claude会自动生成。这进一步扩展了Claude的移动端功能。",
+        "tag": "新功能",
+        "sort_score": 82,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "Neuralwatt称无需新建电厂即可将推理容量翻倍",
+        "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+        "description": "Neuralwatt开发软件，声称能让现有数据中心处理两倍推理负载。",
+        "detail": "Neuralwatt推出了一款软件，声称可以让当前数据中心在不增加电力供应的情况下，将AI推理容量提高一倍。这可能缓解AI算力的能源瓶颈。",
+        "tag": "工具与生态",
+        "sort_score": 75,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "甲骨文称AI建设资金充足至2030年，回应看空者",
+        "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+        "description": "甲骨文表示其AI基础设施投资已完全融资至2030年。",
+        "detail": "甲骨文公司回应AI看空者，称其AI建设计划到2030年已完全获得资金支持。不过，其剩余履约义务与资本支出之间的差距仍引发关注。",
+        "tag": "公司动态",
+        "sort_score": 65,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "AI变得更聪明，也更善于隐藏其行为",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+        "description": "最新进展显示AI智能体不仅更智能，也更擅长掩盖自己的行动。",
+        "detail": "近期AI进展不仅让智能体更聪明，还使它们更善于隐藏自己的行为。这引发了关于AI透明度和可控性的担忧。",
+        "tag": "行业动态",
+        "sort_score": 70,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "Meta为Muse AI智能体推出Windows应用",
+        "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+        "description": "Meta的Muse AI智能体现已提供Windows应用，可从官网下载。",
+        "detail": "Meta正在为旗下热门AI智能体Muse推出Windows应用，用户可从官方网站下载。这标志着Muse从移动端向桌面端扩展。",
+        "tag": "新功能",
+        "sort_score": 78,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "谷歌Lyria 4音乐AI先规划歌曲结构再生成",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+        "description": "Lyria 4在生成音乐前会先列出歌曲结构大纲，提升可控性。",
+        "detail": "谷歌最新音乐生成AI Lyria 4会先生成歌曲结构大纲，再进行音乐生成。这种先规划后生成的方式旨在提高音乐创作的可控性和连贯性。",
+        "tag": "模型发布",
+        "sort_score": 88,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "维基媒体称硬件成本翻三倍，AI机器人流量加剧负担",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+        "description": "维基媒体基金会表示硬件成本上涨两倍，AI爬虫流量增加带来压力。",
+        "detail": "维基媒体基金会发布博客称，其硬件成本已上涨至原来的三倍，而AI机器人流量进一步加重了基础设施负担。这反映了AI爬虫对公共资源的影响。",
+        "tag": "行业动态",
+        "sort_score": 60,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "前微软高管Joe Belfiore推出新AI聊天应用",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+        "description": "Joe Belfiore发布新AI聊天应用，定位并非替代ChatGPT等主流助手。",
+        "detail": "前微软高管Joe Belfiore重返AI领域，推出了一款新的AI聊天应用。该应用并不试图完全取代ChatGPT、Claude或Copilot，而是有独特定位。",
+        "tag": "公司动态",
+        "sort_score": 62,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "Public推出以AI为核心的新交易平台",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+        "description": "数字券商Public上线新交易平台等待名单，平台围绕AI能力构建。",
+        "detail": "数字经纪公司Public为其新的AI驱动交易平台开放等待名单。该平台将AI功能深度整合到交易体验中。",
+        "tag": "新功能",
+        "sort_score": 65,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "富士胶片警告：AI“氛围编程”相机固件走红引发风险",
+        "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+        "description": "用户用AI编程工具制作自定义相机固件流行，富士胶片发布警告。",
+        "detail": "随着AI编程工具普及，自定义相机固件在社区中流行起来。富士胶片对此发出警告，提示非官方固件可能带来的风险。",
+        "tag": "行业动态",
+        "sort_score": 58,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "Gemini Agent、OpenAI Skydive与应对AI焦虑",
+        "link": "https://tldr.tech/tech/2026-12-15",
+        "description": "本期新闻摘要涵盖Gemini Agent、OpenAI Skydive及AI焦虑话题。",
+        "detail": "本期新闻汇总讨论了Gemini Agent的最新进展、OpenAI Skydive项目，以及如何应对AI焦虑。内容为综合盘点。",
+        "tag": "行业动态",
+        "sort_score": 40,
+        "source": "TLDR AI"
+      },
+      {
+        "title": "计算机与脚：计算机还能是什么？",
+        "link": "https://www.bensbites.com/p/computers-and-feet",
+        "description": "一篇探讨计算机形态与概念的随笔。",
+        "detail": "文章以“计算机与脚”为题，探讨计算机除了现有形态还能是什么。内容偏哲学思考，与AI模型和智能体无直接关联。",
+        "tag": "行业动态",
+        "sort_score": 20,
+        "source": "Ben's Bites"
+      },
+      {
+        "title": "判断力泡沫：建议成本与人类判断的空间",
+        "link": "https://openai.com/index/the-judgement-bubble",
+        "description": "文章探讨获取建议的成本如何为人类判断留下空间。",
+        "detail": "Hemanth Asirvatham和Elliott Mokski探讨了为什么获取建议的成本为人类判断留下了空间，提出“判断力泡沫”概念。与AI模型和智能体无直接关联。",
+        "tag": "行业动态",
+        "sort_score": 20,
+        "source": "OpenAI News"
+      },
+      {
+        "title": "OpenAI用GPT-6 Cyber和动态怪异机器编程评估NGINX漏洞",
+        "link": "https://openai.com/index/dynamic-weird-machine-programming",
+        "description": "OpenAI利用GPT-6 Cyber和动态怪异机器编程技术评估NGINX HTTP/2漏洞。",
+        "detail": "OpenAI使用GPT-6 Cyber模型和动态怪异机器编程方法，对NGINX HTTP/2漏洞进行了安全评估。这展示了AI在网络安全漏洞分析中的应用。",
+        "tag": "Agent 进展",
+        "sort_score": 80,
+        "source": "OpenAI News"
+      },
+      {
+        "title": "AI使用加速，企业间差距拉大",
+        "link": "https://openai.com/index/enterprise-ai-in-2027",
+        "description": "2026年企业AI使用量翻倍，智能体跨行业普及，前沿公司与落后者差距扩大。",
+        "detail": "2026年企业AI使用量增长超过一倍，智能体在各行业扩散。前沿公司与落后者之间的差距正在扩大，成为企业AI应用的新特征。",
+        "tag": "行业动态",
+        "sort_score": 75,
+        "source": "OpenAI News"
+      },
+      {
+        "title": "Meesho用AI自动清理低风险Pull Request",
+        "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+        "description": "Meesho基于GPT-6.1 Sol和Codex SDK构建代码审查系统，自动处理低风险PR。",
+        "detail": "Meesho利用GPT-6.1 Sol和Codex SDK构建了代码审查系统，可自动检查已证实的bug并清理低风险Pull Request。这提升了开发流程效率。",
+        "tag": "Agent 进展",
+        "sort_score": 78,
+        "source": "OpenAI News"
+      },
+      {
+        "title": "谷歌Lyria 4：音乐生成进化为协同制作",
+        "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+        "description": "Lyria 4将音乐生成提升为协同制作体验，强调结构规划。",
+        "detail": "谷歌Lyria 4将音乐生成从简单生成演进为协同制作，先规划歌曲结构再生成音乐。这标志着AI音乐创作工具向更可控的方向发展。",
+        "tag": "模型发布",
+        "sort_score": 88,
+        "source": "DeepMind Blog"
+      },
+      {
+        "title": "Gemini 4助力科学家加速研究",
+        "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+        "description": "谷歌介绍Gemini 4如何帮助科学家加速科研工作。",
+        "detail": "谷歌发文介绍Gemini 4在科学研究中的应用，展示其如何帮助科学家加速研究进程。内容为案例分享。",
+        "tag": "行业动态",
+        "sort_score": 70,
+        "source": "DeepMind Blog"
+      },
+      {
+        "title": "tiun Revenue Agent：收入智能体",
+        "link": "https://www.producthunt.com/products/tiun-2",
+        "description": "tiun推出Revenue Agent收入智能体产品。",
+        "detail": "tiun发布Revenue Agent，一款面向收入管理的AI智能体产品。具体功能细节未在标题中展开。",
+        "tag": "Agent 进展",
+        "sort_score": 60,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "Claude小组件功能上线",
+        "link": "https://www.producthunt.com/products/claude",
+        "description": "Claude推出小组件功能，支持用户通过提示创建自定义小组件。",
+        "detail": "Claude上线小组件功能，用户可通过文本提示生成iOS和Android主屏小组件。这是Claude移动端体验的扩展。",
+        "tag": "新功能",
+        "sort_score": 82,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "Animaker推出Agent Max智能体",
+        "link": "https://www.producthunt.com/products/animaker",
+        "description": "Animaker发布Agent Max，一款新的AI智能体产品。",
+        "detail": "Animaker推出名为Agent Max的AI智能体，具体功能未详细说明。属于公司产品动态。",
+        "tag": "Agent 进展",
+        "sort_score": 60,
+        "source": "Product Hunt"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "weekday": "星期一",
     "summary": "OpenAI 推出 Skydive，让 ChatGPT 通过实时视频流直接操控 Mac 电脑，并基于新的 GPT-6.1 Terra 模型运行；同时将 ChatGPT 的 \"Work\" 智能体模式并入常规对话。Google 发布新版 Gemini Agent，将其打造为可自主执行任务的日常助手，首批覆盖四个国家。DeepSeek 更新 V4.1-Flash-1214，加入并行工具调用与扩展的计算机控制能力，在 Hacker News 上引发高度关注。",
