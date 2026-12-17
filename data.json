@@ -1,5 +1,291 @@
 [
   {
+    "date": "2026-12-17",
+    "weekday": "星期四",
+    "summary": "今日最重磅的是 OpenAI 自研首颗芯片 Jalapeño 首次亮相，每瓦性能最高达英伟达 Vera Rubin NVL72 的 17 倍；GPT-6.3 Astra 展示出对碎纸、打码、屏幕密码的还原能力，引发广泛关注。MiniMax M4 拿下开源模型 SOTA，腾讯混元 Hy Image3.5 以 2K/0.2 元定价切入 Agentic 成套创作。",
+    "news": [
+      {
+        "title": "Higgsfield 围绕 AI 视频打造快速增长业务",
+        "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+        "description": "Higgsfield 联合创始人分享 AI 视频初创公司快速增长的动力与未来规划。",
+        "detail": "Higgsfield 联合创始人解释了推动这家 AI 视频初创公司快速增长的因素，并阐述了公司未来的发展目标。该公司正围绕 AI 视频生成技术构建业务，并寻求在竞争激烈的市场中扩大影响力。",
+        "tag": "公司动态",
+        "sort_score": 65,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "Meta Muse 支持图像和视频生成，引发假日 AI 内容泛滥担忧",
+        "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+        "description": "Meta 的 Muse 代理现在可以生成图像和视频，并在社交媒体上分享。",
+        "detail": "Meta 的 Muse 代理新增了图像和视频生成功能，用户可以在社交媒体平台上分享生成的内容。这一更新可能加剧假日期间 AI 生成内容的泛滥，引发对低质量 AI 内容的担忧。",
+        "tag": "新功能",
+        "sort_score": 75,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "前 AI 研究员指控 OpenAI 和 Anthropic 为竞争降低安全标准",
+        "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+        "description": "前 OpenAI 和 Anthropic 研究员的宣誓证词引发对商业竞争影响安全标准的质疑。",
+        "detail": "来自前 OpenAI 和 Anthropic 研究员的宣誓证词提出了关于商业竞争是否导致安全标准被降低的问题。这些指控引发了对 AI 公司安全实践和竞争压力的广泛讨论。",
+        "tag": "行业动态",
+        "sort_score": 70,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "OpenAI 自研芯片 Jalapeño 性能最高达英伟达 17 倍",
+        "link": "https://aiera.com.cn/2026/12/17/other/admin/128194/openai%e7%94%a8%e8%87%aa%e5%ae%b6ai%e9%80%a0%e8%be%a3%e6%a4%92%e8%8a%af%e7%89%87%ef%bc%8c%e6%9c%80%e9%ab%98%e7%a2%be%e5%8e%8b%e8%8b%b1%e4%bc%9f%e8%be%be17%e5%80%8d%ef%bc%81/",
+        "description": "OpenAI 首颗自研芯片 Jalapeño 首次测试，每瓦性能最高达英伟达 Vera Rubin NVL72 的 17 倍。",
+        "detail": "OpenAI 首颗自研芯片 Jalapeño 首次亮相测试，每瓦性能最高达到英伟达最新旗舰 Vera Rubin NVL72 的 17 倍。这一突破展示了 OpenAI 在硬件领域的野心，可能对 AI 芯片市场格局产生重大影响。",
+        "tag": "公司动态",
+        "sort_score": 85,
+        "source": "新智元"
+      },
+      {
+        "title": "缅怀中国 AI 先驱汤晓鸥逝世三周年及徐一华病逝",
+        "link": "https://aiera.com.cn/2026/12/17/other/admin/128184/%e7%bc%85%e6%80%80%e4%b8%ad%e5%9b%bdai%e5%85%88%e9%a9%b1%ef%bc%81%e6%b1%a4%e6%99%93%e9%b8%a5%e9%80%9d%e4%b8%963%e5%91%a8%e5%b9%b4%ef%bc%8c48%e5%b2%81%e7%9a%84%e5%be%90%e4%b8%80%e5%8d%8e%e4%b9%9f/",
+        "description": "天准科技创始人徐一华于 2026 年 12 月 15 日在上海病逝，享年 48 岁。",
+        "detail": "天准科技创始人、原董事长徐一华于 2026 年 12 月 15 日在上海病逝，享年 48 岁。同时，文章也缅怀了中国 AI 先驱汤晓鸥逝世三周年，回顾了他们对中国 AI 发展的贡献。",
+        "tag": "行业动态",
+        "sort_score": 40,
+        "source": "新智元"
+      },
+      {
+        "title": "ChatGPT Skydive 月费 500 美元仅用 2.7 小时，国产开源 2B 模型实现全模态交互",
+        "link": "https://aiera.com.cn/2026/12/17/other/admin/128166/chatgpt-skydive%e6%9c%88%e8%b4%b9500%e5%88%80%e5%8f%aa%e5%a4%9f%e7%94%a82-7%e5%b0%8f%e6%97%b6%ef%bc%9f%e5%9b%bd%e4%ba%a7%e5%bc%80%e6%ba%902b%e6%8a%8a%e5%85%a8%e6%a8%a1%e6%80%81%e4%ba%a4%e4%ba%92/",
+        "description": "边缘瞬智推出国产开源 2B 模型，将全模态交互塞进百元开发板。",
+        "detail": "当大模型行业探索智能能力上限时，边缘瞬智试图突破实时智能的算力下限。其国产开源 2B 模型实现了全模态交互，并可运行在百元开发板上，与 ChatGPT Skydive 月费 500 美元仅够用 2.7 小时形成对比。",
+        "tag": "模型发布",
+        "sort_score": 80,
+        "source": "新智元"
+      },
+      {
+        "title": "MiniMax M4 成为国产 AI 新顶流，论文披露全架构突破算力显存限制",
+        "link": "https://aiera.com.cn/2026/12/17/other/admin/128149/minimax-m4%e6%88%90%e5%9b%bd%e4%ba%a7ai%e6%96%b0%e9%a1%b6%e6%b5%81%ef%bc%81%e8%ae%ba%e6%96%87%e8%87%aa%e6%9b%9d%e6%a0%b8%e5%bf%83%e6%9c%ba%e5%af%86%ef%bc%9a%e5%85%a8%e6%9e%b6%e6%9e%84%e7%aa%81/",
+        "description": "MiniMax M4 跑分直逼闭源顶流，拿下开源模型 SOTA。",
+        "detail": "MiniMax 最新发布的 M4 模型在各项跑分上直逼各大闭源顶流，一举拿下开源模型的 SOTA。论文自曝核心机密，展示了全架构突破算力显存限制的技术细节。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "新智元"
+      },
+      {
+        "title": "Anthropic 联创预测明年 AI 能力十倍于今年，RSI 或提前至 2027",
+        "link": "https://aiera.com.cn/2026/12/17/other/admin/128132/anthropic%e8%81%94%e5%88%9b%ef%bc%9a%e6%98%8e%e5%b9%b4ai%e5%8d%81%e5%80%8d%e4%ba%8e%e4%bb%8a%ef%bc%81rsi%e6%88%96%e6%8f%90%e5%89%8d%e8%87%b32027/",
+        "description": "Claude 联创克拉克表示明年 AI 能力将达今年十倍，AI 或能自己造 AI。",
+        "detail": "Anthropic 联合创始人克拉克预测明年 AI 能力将像今年的十倍，AI 可能实现递归自我改进（RSI），时间或提前至 2027 年。他还提到初级技术岗招聘占比已跌至 9%，引发对就业影响的讨论。",
+        "tag": "行业动态",
+        "sort_score": 75,
+        "source": "新智元"
+      },
+      {
+        "title": "ICML'26 研究：加固推理与终答可降低有害分 89.6%",
+        "link": "https://aiera.com.cn/2026/12/17/other/admin/128119/icml26-%e6%8b%92%e7%ad%94%e4%b8%8d%e7%ad%89%e4%ba%8e%e5%ae%89%e5%85%a8%ef%bc%81%e5%8a%a0%e5%9b%ba%e6%8e%a8%e7%90%86%e4%b8%8e%e7%bb%88%e7%ad%94%ef%bc%8c%e6%9c%89%e5%ae%b3%e5%88%86%e9%99%8d%e4%bd%8e/",
+        "description": "研究显示拒答不等于安全，加固推理与终答能显著降低有害输出。",
+        "detail": "ICML'26 论文指出，让模型先思考再回答可以提升复杂问题处理能力，但拒答不等于安全。通过加固推理轨迹和最终回答，有害分降低了 89.6%，为大型推理模型的安全对齐提供了新思路。",
+        "tag": "行业动态",
+        "sort_score": 70,
+        "source": "新智元"
+      },
+      {
+        "title": "GPT-6.3 Astra 引发震动：可还原碎纸、微信打码和屏幕密码",
+        "link": "https://aiera.com.cn/2026/12/17/other/admin/128104/%e4%bb%8a%e5%a4%a9%ef%bc%8c%e5%85%a8%e7%bd%91%e9%83%bd%e8%a2%abgpt-6-3%e9%9c%87%e4%ba%86%ef%bc%9a%e7%a2%8e%e7%ba%b8%e3%80%81%e5%be%ae%e4%bf%a1%e6%89%93%e7%a0%81%e3%80%81%e5%b1%8f%e5%b9%95%e5%af%86/",
+        "description": "GPT-6.3 Astra 在 24 小时内攻破普通人多项保密防线。",
+        "detail": "GPT-6.3 Astra 展示了惊人的能力，能够还原碎纸、微信打码和屏幕密码等，几乎攻破了普通人的所有保密防线。这一能力引发了对 AI 安全和隐私保护的广泛担忧。",
+        "tag": "模型发布",
+        "sort_score": 95,
+        "source": "新智元"
+      },
+      {
+        "title": "豆包工作 Agent 日活破千万，ARR 超 65 亿元",
+        "link": "https://aiera.com.cn/2026/12/17/other/admin/128080/agent%e5%a4%a7%e6%88%98%ef%bc%8c%e8%b1%86%e5%8c%85%e5%b7%a5%e4%bd%9c%e8%b7%91%e5%88%b0%e4%ba%86%e5%89%8d%e9%9d%a2%ef%bc%81%e6%97%a5%e6%b4%bb%e7%a0%b4%e5%8d%83%e4%b8%87%ef%bc%8carr%e8%b6%8565%e4%ba%bf/",
+        "description": "豆包工作 Agent 日活突破千万，年度经常性收入超过 65 亿元。",
+        "detail": "豆包工作 Agent 在 Agent 大战中跑到了前面，日活跃用户突破千万，ARR 超过 65 亿元。用户可以通过语音指令让 AI 在后台自动执行任务，标志着 AI 正从聊天框走向实际工作场景。",
+        "tag": "Agent 进展",
+        "sort_score": 85,
+        "source": "新智元"
+      },
+      {
+        "title": "谷歌扩展 AI Studio 支持基于 Firebase 的全栈 Android 应用",
+        "link": "https://www.infoq.cn/article/TTdu9ZJfBROHaem233aN?utm_source=rss&utm_medium=article",
+        "description": "谷歌 AI Studio 新增对 Firebase 全栈 Android 应用的支持。",
+        "detail": "谷歌扩展了 AI Studio 的功能，使其能够支持基于 Firebase 的全栈 Android 应用开发。这一更新旨在简化开发流程，让开发者更便捷地构建集成 AI 能力的移动应用。",
+        "tag": "新功能",
+        "sort_score": 75,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "谷歌继 OpenAI 后押注决策型 AI 模型",
+        "link": "https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&utm_medium=article",
+        "description": "谷歌发布决策模型 Gemini Decision 2，加入决策型 AI 竞争。",
+        "detail": "继 OpenAI 之后，谷歌也押注决策型 AI 模型，发布了 Gemini Decision 2。这表明决策型 AI 正成为大模型竞争的新方向，谷歌希望通过该模型在复杂决策任务中占据优势。",
+        "tag": "模型发布",
+        "sort_score": 85,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "re:Invent 2026 赛场内外：两位中国 Builder 的探索之旅",
+        "link": "https://www.infoq.cn/video/aAfj7EudEXOOPKdR3RTp?utm_source=rss&utm_medium=article",
+        "description": "两位中国 Builder 分享在 re:Invent 2026 从产品验证到 AI 赛场的探索经历。",
+        "detail": "文章讲述了两位中国 Builder 在 re:Invent 2026 的探索之旅，涵盖从产品验证到 AI 赛场的经历。他们分享了在大会上的见闻和思考，展示了中国开发者在全球 AI 社区中的参与。",
+        "tag": "行业动态",
+        "sort_score": 50,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "Google DeepMind 开源生物学大模型，训练覆盖 5.64 亿个细胞状态",
+        "link": "https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ?utm_source=rss&utm_medium=article",
+        "description": "Google DeepMind 开源生物学大模型，但专家质疑其幻觉问题无法解决。",
+        "detail": "Google DeepMind 开源了一个生物学大模型，训练数据覆盖 5.64 亿个细胞状态。然而，专家质疑该模型的幻觉问题无法解决，引发了对生物领域 AI 应用可靠性的讨论。",
+        "tag": "模型发布",
+        "sort_score": 85,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "腾讯混元 Hy Image3.5 发布：2K 图像 0.2 元一张，走向 Agentic 成套创作",
+        "link": "https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840?utm_source=rss&utm_medium=article",
+        "description": "腾讯混元 Hy Image3.5 正式发布，支持 2K 图像生成，每张仅 0.2 元。",
+        "detail": "腾讯混元 Hy Image3.5 正式发布，2K 图像生成价格低至 0.2 元一张。该模型从单张出图走向 Agentic 成套创作，旨在提升创作效率并降低使用成本。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "24 岁伯克利退学创业者三年打造 50 亿美元独角兽，预言大模型每发一次软件就得重写",
+        "link": "https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5?utm_source=rss&utm_medium=article",
+        "description": "一位 24 岁伯克利退学创业者三年内打造 50 亿美元独角兽，并预言大模型迭代将迫使软件重写。",
+        "detail": "这位 24 岁的伯克利退学创业者在三年内打造了估值 50 亿美元的独角兽公司。他预言大模型每发布一次，软件就得重写一次，强调了 AI 快速迭代对软件行业的颠覆性影响。",
+        "tag": "公司动态",
+        "sort_score": 65,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "OpenAI 自曝内部受 AI Slop 困扰，称若人类跟不上 AI 应放慢研发",
+        "link": "https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc?utm_source=rss&utm_medium=article",
+        "description": "OpenAI 承认内部也受到 AI 生成低质量内容困扰，并提出放慢研发速度的观点。",
+        "detail": "OpenAI 自曝内部同样被 AI Slop（低质量 AI 生成内容）困扰，并表示如果人类跟不上 AI 的发展速度，就应该放慢研发速度。这一表态引发了对 AI 发展节奏和治理的讨论。",
+        "tag": "公司动态",
+        "sort_score": 70,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "Anthropic 用八个月内部数据给出智能体规模化定量答案：4.3 万个 Agent 同时开工",
+        "link": "https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&utm_medium=article",
+        "description": "Anthropic 基于八个月内部数据，首次给出智能体规模化的定量分析。",
+        "detail": "Anthropic 利用八个月的内部数据，给出了关于智能体规模化的第一份定量答案，展示了 4.3 万个 Agent 同时开工的场景。该研究为智能体的大规模部署提供了数据支持和实践参考。",
+        "tag": "Agent 进展",
+        "sort_score": 90,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "生产级 Agent 的六大架构原则：AI 答案可变但业务结果不能失控",
+        "link": "https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S?utm_source=rss&utm_medium=article",
+        "description": "文章总结生产级 Agent 的六大架构原则，强调业务结果可控。",
+        "detail": "文章提出生产级 Agent 的六大架构原则，指出 AI 的答案可以变化，但业务结果不能失控。这些原则旨在帮助企业在生产环境中安全、可靠地部署智能体。",
+        "tag": "Agent 进展",
+        "sort_score": 80,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "早报：国行 iPhone 可接收地震预警，民航局回应充电宝新规，汽车新国标要求保留实体按键",
+        "link": "https://www.ifanr.com/1702057?utm_source=rss&utm_medium=rss&utm_campaign",
+        "description": "早报涵盖国行 iPhone 地震预警、充电宝新规、汽车新国标等消息。",
+        "detail": "本期早报包括国行 iPhone 可接收地震预警、民航局回应充电宝新规并预留过渡期、汽车新国标要求保留实体按键等。此外，蔡浩宇创业后的首款 AI 游戏《群星低语》将停服，百度回应文心智能体平台停运。",
+        "tag": "行业动态",
+        "sort_score": 30,
+        "source": "爱范儿"
+      },
+      {
+        "title": "派早报：Google 发布决策模型 Gemini Decision 2，字节跳动发布新款模型",
+        "link": "https://sspai.com/post/120876",
+        "description": "派早报汇总 Google 决策模型、字节跳动新模型、微软小型 AI 模型等动态。",
+        "detail": "派早报报道了 Google 发布决策模型 Gemini Decision 2，字节跳动发布新款模型，微软推出多款小型 AI 模型等。这些发布显示各大公司正在加速 AI 模型布局。",
+        "tag": "模型发布",
+        "sort_score": 80,
+        "source": "少数派"
+      },
+      {
+        "title": "阿里速卖通 Brand+ 入选联合国报告",
+        "link": "https://www.leiphone.com/category/industrynews/fUodxHaFAR2xzieS.html",
+        "description": "速卖通 Brand+ 品牌出海计划入选联合国《2026 中国上市公司全球化发展报告》。",
+        "detail": "阿里巴巴旗下跨境电商平台速卖通的 Brand+ 品牌出海计划入选联合国《2026 中国上市公司全球化发展报告》。报告指出该计划为中国企业高质量出海提供了重要启示。",
+        "tag": "公司动态",
+        "sort_score": 40,
+        "source": "雷锋网"
+      },
+      {
+        "title": "碳硅道统全维推演（21）：反身性审查允许尺子量出握尺人的瑕疵",
+        "link": "https://www.leiphone.com/category/industrynews/vM1473XbrzZ2MA9a.html",
+        "description": "《全民 AI 深挖计划》第 21 篇探讨反身性审查与体系自勘。",
+        "detail": "该文承接第 20 篇《证据分级框架》，进行全域跨篇联动，探讨反身性审查——允许尺子量出握尺人的瑕疵。内容涉及铜-硅共晶体系、盐水阿秒干涉、心智涌现勘伪等跨尺度议题。",
+        "tag": "行业动态",
+        "sort_score": 20,
+        "source": "雷锋网"
+      },
+      {
+        "title": "碳硅道统全维推演（20）：证据分级框架与文明级认知审计元方法论",
+        "link": "https://www.leiphone.com/category/industrynews/mngD82KVxiRsDUix.html",
+        "description": "文章提出证据分级框架，探讨认知失真源于证据流转缝隙。",
+        "detail": "该文是《全民 AI 深挖计划》第 20 篇，提出证据分级框架作为文明级认知审计元方法论。文章指出认知失真大多源于证据流转的缝隙，如观测被二次解读、限定边界被剥离等。",
+        "tag": "行业动态",
+        "sort_score": 20,
+        "source": "雷锋网"
+      },
+      {
+        "title": "NeurIPS 2026 时间检验奖论文：AI 对齐为何绕不开算法公平",
+        "link": "https://www.leiphone.com/category/academic/O8l0WqwBktS0PERE.html",
+        "description": "一篇投稿前夜险些撤稿的论文十年后获时间检验奖，探讨算法公平与 AI 对齐。",
+        "detail": "该论文在投稿前夜险些撤稿，十年后获得 NeurIPS 2026 时间检验奖。文章探讨了算法公平可以被转化为数学条件，却无法被压缩成一个通用指标，强调模型评估需回到具体任务和现实环境。",
+        "tag": "行业动态",
+        "sort_score": 70,
+        "source": "雷锋网"
+      },
+      {
+        "title": "SuperMimic 作者廖洽源开源 roto，让动作重定向不再穿模",
+        "link": "https://www.leiphone.com/category/academic/GPPDfFdbKl17f5g3.html",
+        "description": "廖洽源开源 roto 工具，解决动作重定向中的穿模问题。",
+        "detail": "SuperMimic 作者廖洽源开源了 roto 工具，旨在让动作重定向不再穿模。该工具可帮助机器人更准确地模仿人类动作，提升动作重定向的可靠性。",
+        "tag": "工具与生态",
+        "sort_score": 75,
+        "source": "雷锋网"
+      },
+      {
+        "title": "OpenAI Skydive 引爆具身圈，VLA 和 WAM 面临挑战",
+        "link": "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html",
+        "description": "OpenAI Skydive 引发具身智能领域讨论，VLA 和 WAM 路线受到冲击。",
+        "detail": "OpenAI Skydive 的发布引爆了具身智能圈，引发对 VLA（视觉语言动作模型）和 WAM（世界动作模型）路线的讨论。实时多模态交互、零样本机器人操作和通用模型驱动正在为具身智能带来新的技术思路。",
+        "tag": "Agent 进展",
+        "sort_score": 85,
+        "source": "雷锋网"
+      },
+      {
+        "title": "比亚迪就钛 7 外观争议在英国起诉捷豹路虎",
+        "link": "https://www.leiphone.com/category/industrynews/bFWzVPf9lmTztVFQ.html",
+        "description": "比亚迪在英国起诉捷豹路虎，否认钛 7 侵犯知识产权。",
+        "detail": "比亚迪在英国对捷豹路虎提起诉讼，以法律行动捍卫自身权益。比亚迪表示方程豹钛 7 是自主独立设计的成果，坚决否认侵犯捷豹路虎知识产权，并强调将坚定支持自己的设计。",
+        "tag": "公司动态",
+        "sort_score": 30,
+        "source": "雷锋网"
+      },
+      {
+        "title": "Hacker News 热议：谴责 Alpöge 与 Anthropic 的反科学行为",
+        "link": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+        "description": "Hacker News 上关于谴责 Alpöge 和 Anthropic 反科学行为的讨论获得 167 分。",
+        "detail": "Hacker News 上一条题为“Condemn Alpöge and Anthropic's anti-scientific behavior”的帖子获得 167 分和 122 条评论。讨论聚焦于对 Anthropic 及相关人员行为的批评，引发社区关注。",
+        "tag": "行业动态",
+        "sort_score": 50,
+        "source": "hackernews"
+      },
+      {
+        "title": "Hacker News 讨论：安全 AI 法案将使前沿开放权重模型不可行",
+        "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+        "description": "Hacker News 上关于安全 AI 法案可能使前沿开放权重模型不可行的讨论。",
+        "detail": "Hacker News 上一条关于安全 AI 法案的 PDF 链接获得 26 分和 13 条评论。讨论指出该法案可能使前沿开放权重模型的开发变得不可行，引发对开源 AI 监管的担忧。",
+        "tag": "行业动态",
+        "sort_score": 55,
+        "source": "hackernews"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "weekday": "星期三",
     "summary": "OpenAI 今日动作密集：发布电脑交互系统 Skydive（语音操控电脑），ChatGPT 上线 Chat 与 Work 合并的重大改版，并传出 GPT-6.3 Astra 救场消息。亚马逊推出 1.1 万亿参数开放权重智能体模型 Ergo，DeepSeek Flash 在编码 Agent 评测中提升 12 分。Google DeepMind 发布音乐模型 Lyria 4，支持分段编辑与自录素材。",
