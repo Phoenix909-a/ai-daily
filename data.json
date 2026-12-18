@@ -2,13 +2,31 @@
   {
     "date": "2026-12-18",
     "weekday": "星期五",
-    "summary": "今日最重磅的消息来自模型能力突破：GPT-6.3 满分通关 ARC-AGI-3，并同日攻克丘成桐四极小球面猜想，还联手清华博士后挑战 41 年椭圆曲线难题。谷歌低调上线全新模型 Gemini Titanium，未在 Gemini 应用和普通 API 中开放，引发关注。Thinking Machines 在首次展示约七个月后，终于推出实时 AI 模型限量预览。具身智能领域经历疯狂 72 小时，Skydive 泄密风波与 π₁ 发布交织。",
+    "summary": "今日最重磅的是 GPT-6.3 满分通关 ARC-AGI-3，并同日攻克丘成桐四极小球面猜想，通用推理能力再获验证。谷歌上线全新模型 Gemini Titanium，但发布方式异常低调，未进入 Gemini 应用与常规 API 列表。Nous Research 为开源 Hermes Agent 推出官方移动端 App，支持多智能体群聊。平台侧，Google 宣布 2027 年起禁止 AI Agent 未经授权访问其广告平台，Cloudflare 则反向开放搜索端点，Agent 生态规则正在分化。",
     "news": [
       {
-        "title": "Thinking Machines 推出实时 AI 模型有限预览",
+        "title": "Nous Research 推出 Hermes 移动端应用，订阅价格高出约 50%",
+        "link": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+        "description": "Nous Research 为开源 Hermes 智能体发布官方移动应用，但应用商店订阅价格更高。",
+        "detail": "Nous Research 正式推出 Hermes 智能体的 iPhone、iPad 和 Android 官方应用，方便用户在移动端使用开源智能体。不过，通过应用商店订阅的价格比直接订阅高出约 50%，引发用户对渠道定价差异的关注。",
+        "tag": "Agent 进展",
+        "sort_score": 78,
+        "source": "The Decoder"
+      },
+      {
+        "title": "谷歌宣布 2027 年起禁止 AI 智能体访问其广告平台",
+        "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+        "description": "谷歌将从 2027 年 1 月起禁止 AI 智能体和自主浏览器访问其广告平台。",
+        "detail": "谷歌宣布自 2027 年 1 月起，禁止 AI 智能体和自主浏览器访问其广告平台。此举旨在防止自动化工具滥用广告系统，但也可能对依赖智能体进行广告投放和数据分析的开发者产生影响。",
+        "tag": "行业动态",
+        "sort_score": 82,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Thinking Machines 实时 AI 模型进入有限预览",
         "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
         "description": "Murati 的 Thinking Machines 在首次展示约七个月后，推出实时 AI 模型有限预览。",
-        "detail": "Thinking Machines 经过坎坷的一年，终于取得一项小而实在的胜利：其实时 AI 模型进入有限预览阶段。该模型首次亮相于约七个月前，此次预览标志着公司向产品化迈出关键一步。",
+        "detail": "Thinking Machines 在经历波折的一年后，终于将其实时 AI 模型推进至有限预览阶段。这是该公司取得的一项虽小但实质性的进展，标志着其产品化迈出关键一步。",
         "tag": "模型发布",
         "sort_score": 88,
         "source": "TechCrunch AI"
@@ -16,154 +34,253 @@
       {
         "title": "印度深科技雄心与风投风险偏好冲突",
         "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-        "description": "Copperhead 融资困境凸显印度深科技初创企业与风投风险偏好之间的矛盾。",
-        "detail": "印度深科技领域雄心勃勃，但风险投资机构对高风险项目的接受度有限。Copperhead 的融资挣扎反映了这一矛盾，同时获得首轮融资的印度深科技初创公司数量也在变化。",
+        "description": "印度深科技初创企业融资困难，反映风投对高风险领域的谨慎态度。",
+        "detail": "Copperhead 等印度深科技初创企业的融资困境，凸显了印度深科技雄心与风投风险偏好之间的矛盾。获得首轮融资的印度深科技公司数量有限，反映出资本对长周期、高技术风险项目的谨慎。",
         "tag": "行业动态",
-        "sort_score": 45,
+        "sort_score": 55,
         "source": "TechCrunch AI"
       },
       {
-        "title": "清华博士后联手 GPT-6.3 挑战椭圆曲线难题",
-        "link": "https://aiera.com.cn/2026/12/18/other/admin/128312/%e6%b8%85%e5%8d%8e%e5%8d%9a%e5%a3%ab%e5%90%8e%e8%81%94%e6%89%8bgpt-6-3%ef%bc%8c%e6%8c%91%e6%88%9841%e5%b9%b4%e6%a4%ad%e5%9c%86%e6%9b%b2%e7%ba%bf%e9%9a%be%e9%a2%98%ef%bc%8110%e5%b0%8f%e6%97%b6%e6%89%be/",
-        "description": "清华博士后张凯羿与 GPT-6.3 合作，10 小时找出 41 年椭圆曲线难题新解。",
-        "detail": "清华博士后张凯羿公开了一篇 37 页的重磅论文，展示与 GPT-6.3 联手在 10 小时内为困扰密码学界 41 年的椭圆曲线难题找到新解。这一成果在量子计算机尚未到来之际，已为密码学界敲响警钟。",
+        "title": "AI 产品构建方式从 MVP 转向复杂系统",
+        "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+        "description": "Hang Xu 指出 AI 正在改变产品构建路径，从简单 MVP 转向更复杂的系统。",
+        "detail": "Hang Xu 在讨论中表示，与以往从简单 MVP 逐步扩展到大而复杂产品的方法不同，AI 正在改变产品构建方式。这一观点引发了对 AI 时代产品开发范式的思考。",
         "tag": "行业动态",
-        "sort_score": 92,
+        "sort_score": 50,
+        "source": "Simon Willison"
+      },
+      {
+        "title": "llm-openai-via-codex 插件发布 0.1a1 版本",
+        "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+        "description": "llm-openai-via-codex 插件发布 0.1a1 版本，修复兼容性问题。",
+        "detail": "llm-openai-via-codex 插件发布 0.1a1 版本，主要修复了兼容性问题。该插件用于通过 Codex 调用 OpenAI 模型，属于开发者工具生态的小幅更新。",
+        "tag": "工具与生态",
+        "sort_score": 45,
+        "source": "Simon Willison"
+      },
+      {
+        "title": "谷歌发布全新模型 Gemini Titanium",
+        "link": "https://www.producthunt.com/products/gemini-6",
+        "description": "谷歌上线 Gemini Titanium 模型，但未在常规 Gemini 应用和 API 中公开。",
+        "detail": "谷歌推出全新模型 Gemini Titanium，但发布方式反常：该模型未出现在 Gemini 应用或普通开发者 API 列表中。外界猜测其可能面向特定企业客户或内部测试，具体定位尚不明确。",
+        "tag": "模型发布",
+        "sort_score": 95,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "Inflow AI 相关动态",
+        "link": "https://www.producthunt.com/products/meridian-16",
+        "description": "Inflow AI 相关新闻，具体内容待补充。",
+        "detail": "Inflow AI 相关动态，目前信息有限，暂无法提供详细摘要。",
+        "tag": "公司动态",
+        "sort_score": 40,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "Raycast 推出 Agents 功能",
+        "link": "https://www.producthunt.com/products/raycast",
+        "description": "Raycast 上线 Agents 功能，扩展其启动器工具的 AI 能力。",
+        "detail": "Raycast 推出 Agents 功能，将其启动器工具进一步扩展至 AI 智能体领域。用户可通过 Raycast 调用智能体完成自动化任务，具体能力细节尚未完全披露。",
+        "tag": "新功能",
+        "sort_score": 72,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "Swytchcode 推出 Agent Policies 功能",
+        "link": "https://www.producthunt.com/products/swytchcode",
+        "description": "Swytchcode 发布 Agent Policies，用于管理智能体行为策略。",
+        "detail": "Swytchcode 推出 Agent Policies 功能，旨在为智能体提供行为策略管理。该功能可能涉及权限控制、行为约束等企业级需求，具体细节有限。",
+        "tag": "新功能",
+        "sort_score": 65,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "agentcall 工具发布",
+        "link": "https://www.producthunt.com/products/agentcall-3",
+        "description": "agentcall 工具发布，具体功能待进一步了解。",
+        "detail": "agentcall 工具发布，目前公开信息较少，暂无法提供详细摘要。",
+        "tag": "工具与生态",
+        "sort_score": 45,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "清华博士后联手 GPT-6.3 挑战椭圆曲线难题，10 小时找出新解",
+        "link": "https://aiera.com.cn/2026/12/18/other/admin/128312/%e6%b8%85%e5%8d%8e%e5%8d%9a%e5%a3%ab%e5%90%8e%e8%81%94%e6%89%8bgpt-6-3%ef%bc%8c%e6%8c%91%e6%88%9841%e5%b9%b4%e6%a4%ad%e5%9c%86%e6%9b%b2%e7%ba%bf%e9%9a%be%e9%a2%98%ef%bc%8110%e5%b0%8f%e6%97%b6%e6%89%be/",
+        "description": "清华博士后张凯羿与 GPT-6.3 合作，10 小时找出 41 年椭圆曲线难题的新解。",
+        "detail": "清华博士后张凯羿公开一篇 37 页论文，展示其与 GPT-6.3 合作在 10 小时内为困扰密码学界 41 年的椭圆曲线难题找到新解。这一成果引发对 AI 辅助数学研究和密码学安全的广泛讨论。",
+        "tag": "行业动态",
+        "sort_score": 90,
         "source": "新智元"
       },
       {
-        "title": "GPT-6.3 满分通关 ARC-AGI-3 并攻克数学猜想",
+        "title": "GPT-6.3 满分通关 ARC-AGI-3 并攻克丘成桐四极小球面猜想",
         "link": "https://aiera.com.cn/2026/12/18/other/admin/128299/%e5%88%9a%e5%88%9a%ef%bc%8cgpt-6-3%e6%bb%a1%e5%88%86%e9%80%9a%e5%85%b3arc-agi-3%ef%bc%81%e5%90%8c%e6%97%a5%e6%94%bb%e5%85%8b%e4%b8%98%e6%88%90%e6%a1%90%e5%9b%9b%e6%9e%81%e5%b0%8f%e7%90%83%e9%9d%a2/",
-        "description": "GPT-6.3 在 ARC-AGI-3 上获得首个满分，同日攻克丘成桐四极小球面猜想。",
-        "detail": "12 月 17 日凌晨，衡量通用人工智能核心推理能力的硬标尺 ARC-AGI-3 交出第一张满分考卷，GPT-6.3 满分通关。同日，GPT-6.3 还攻克了丘成桐四极小球面猜想，展现出强大的通用推理与数学能力。",
+        "description": "GPT-6.3 在 ARC-AGI-3 上取得满分，同日攻克丘成桐四极小球面猜想。",
+        "detail": "12 月 17 日凌晨，GPT-6.3 在衡量通用人工智能核心推理能力的 ARC-AGI-3 基准上交出首张满分考卷。同日，该模型还攻克了丘成桐四极小球面猜想，展现出强大的数学推理能力。",
         "tag": "模型发布",
         "sort_score": 98,
         "source": "新智元"
       },
       {
-        "title": "谷歌全新模型 Gemini Titanium 上线",
+        "title": "Skydive 泄密风波与 π₁ 发布交织，具身智能迎来疯狂 72 小时",
         "link": "https://aiera.com.cn/2026/12/18/other/admin/128285/%e5%88%9a%e5%88%9a%ef%bc%8c%e8%b0%b7%e6%ad%8c%e5%85%a8%e6%96%b0%e6%a8%a1%e5%9e%8bgemini-titanium%e4%b8%8a%e7%ba%bf%ef%bc%81/",
-        "description": "谷歌发布全新模型 Gemini Titanium，但未在 Gemini 应用和普通 API 中开放。",
-        "detail": "谷歌上线了全新模型 Gemini Titanium，这可能是谷歌历史上最反常的一次新模型发布。与以往不同，该模型未出现在 Gemini 应用中，也未进入普通开发者的 API 列表，引发外界对其定位和访问方式的猜测。",
-        "tag": "模型发布",
-        "sort_score": 95,
-        "source": "新智元"
-      },
-      {
-        "title": "Skydive 泄密风波与 π₁ 发布引发具身智能 72 小时反转",
-        "link": "https://aiera.com.cn/2026/12/18/other/admin/128274/%e6%b7%b1%e5%a4%9c%e7%82%b8%e5%9c%ba%ef%bc%81skydive%e6%b3%84%e5%af%86%e9%a3%8e%e6%b3%a2%e6%92%9e%e4%b8%8a%cf%80%e2%82%81%e5%8f%91%e5%b8%83%ef%bc%8c%e7%96%af%e7%8b%8272%e5%b0%8f%e6%97%b6%ef%bc%8c/",
-        "description": "全球具身智能圈经历疯狂 72 小时：Skydive 泄密风波撞上 π₁ 发布，迎来惊天反转。",
-        "detail": "全球具身智能领域在 72 小时内接连发生大事：周一 LeCun 的 JEPA 被曝迎来重大突破，世界模型再度刷屏；随后 Skydive 泄密风波与 π₁ 发布交织，最终迎来惊天反转。",
+        "description": "具身智能领域 72 小时内经历 Skydive 泄密、π₁ 发布等多起事件并出现反转。",
+        "detail": "全球具身智能圈经历疯狂 72 小时：周一 LeCun 的 JEPA 被曝重大突破，随后 Skydive 泄密风波与 π₁ 发布交织，事件最终迎来惊天反转。这一系列动态凸显具身智能领域竞争与信息博弈的激烈程度。",
         "tag": "行业动态",
         "sort_score": 85,
         "source": "新智元"
       },
       {
-        "title": "视频理解基准 VIKON 考倒 13 款大模型",
-        "link": "https://aiera.com.cn/2026/12/18/other/admin/128245/%e5%87%86%e7%a1%ae%e7%8e%87%e4%bb%8556%ef%bc%81%e8%a7%86%e9%a2%91%e7%90%86%e8%a7%a3%e5%9f%ba%e5%87%86vikon%e7%94%a8%e3%80%8c%e7%9f%a5%e8%af%86%e5%86%b2%e7%aa%81%e3%80%8d%e8%80%83%e5%80%9213%e6%ac%be/",
-        "description": "视频理解基准 VIKON 利用知识冲突测试，13 款大模型准确率仅 56%。",
-        "detail": "当视频内容与现实世界知识发生冲突时，模型能否摆脱先验知识干扰、依据视觉证据正确判断？视频理解基准 VIKON 用知识冲突考倒 13 款大模型，准确率仅 56%，揭示当前模型在视觉证据优先方面的不足。",
+        "title": "视频理解基准 VIKON 显示 13 款大模型准确率仅 56%",
+        "link": "https://aiera.com.cn/2026/12/18/other/admin/128274/%e6%b7%b1%e5%a4%9c%e7%82%b8%e5%9c%ba%ef%bc%81skydive%e6%b3%84%e5%af%86%e9%a3%8e%e6%b3%a2%e6%92%9e%e4%b8%8a%cf%80%e2%82%81%e5%8f%91%e5%b8%83%ef%bc%8c%e7%96%af%e7%8b%8272%e5%b0%8f%e6%97%b6%ef%bc%8c/",
+        "description": "新基准 VIKON 用知识冲突测试视频理解，13 款大模型准确率仅 56%。",
+        "detail": "视频理解基准 VIKON 通过构造视频内容与现实知识冲突的场景，测试模型能否依据视觉证据而非先验知识作出判断。结果显示 13 款大模型平均准确率仅 56%，暴露出当前模型在知识冲突下的推理短板。",
         "tag": "对比评测",
         "sort_score": 80,
         "source": "新智元"
       },
       {
-        "title": "豆包工作日活跃突破 1200 万，进厂一年省 3000 万电费",
-        "link": "https://aiera.com.cn/2026/12/18/other/admin/128234/%e8%b1%86%e5%8c%85%e5%b7%a5%e4%bd%9c%e6%97%a5%e6%b4%bb%e5%86%b2%e7%a0%b41200%e4%b8%87%ef%bc%81%e8%bf%9b%e5%8e%82%e4%b8%80%e5%b9%b4%e7%9c%81%e4%b8%8b3000%e4%b8%87%e7%94%b5%e8%b4%b9%ef%bc%8c%e5%8f%8c11/",
-        "description": "字节跳动 CEO 梁汝波披露豆包工作日活跃破 1200 万，工业场景一年省 3000 万电费。",
-        "detail": "12 月 16 日，字节跳动 CEO 梁汝波在火山引擎 FORCE 原动力大会上公布豆包最新数据：工作日活跃突破 1200 万。豆包进厂一年帮助节省 3000 万电费，并在双 11 期间助力追单抢爆款。",
+        "title": "豆包工作日活跃突破 1200 万，进厂一年省下 3000 万电费",
+        "link": "https://aiera.com.cn/2026/12/18/other/admin/128245/%e5%87%86%e7%a1%ae%e7%8e%87%e4%bb%8556%ef%bc%81%e8%a7%86%e9%a2%91%e7%90%86%e8%a7%a3%e5%9f%ba%e5%87%86vikon%e7%94%a8%e3%80%8c%e7%9f%a5%e8%af%86%e5%86%b2%e7%aa%81%e3%80%8d%e8%80%83%e5%80%9213%e6%ac%be/",
+        "description": "字节跳动 CEO 梁汝波披露豆包工作日活跃破 1200 万，工业场景成效显著。",
+        "detail": "字节跳动 CEO 梁汝波在火山引擎 FORCE 原动力大会上披露，豆包工作日活跃用户突破 1200 万。豆包在工业场景落地一年为企业节省 3000 万电费，并在双 11 期间助力追单抢爆款。",
         "tag": "公司动态",
-        "sort_score": 78,
+        "sort_score": 75,
         "source": "新智元"
       },
       {
-        "title": "美国 CS 专业在读生暴跌近 20%",
-        "link": "https://aiera.com.cn/2026/12/18/other/admin/128219/%e7%be%8e%e5%9b%bdcs%e4%b8%93%e4%b8%9a%e7%88%86%e5%86%b7%ef%bc%8c%e5%9c%a8%e8%af%bb%e7%94%9f%e6%9a%b4%e8%b7%8c%e8%bf%9120%ef%bc%81%e5%b9%b4%e8%bd%bb%e4%ba%ba%e8%bd%ac%e5%a4%b4%e5%ad%a6%e4%bf%ae/",
-        "description": "Anthropic 经济指数报告显示美国 CS 专业在读生暴跌近 20%，年轻人转向技工。",
-        "detail": "Anthropic 发布最新一期经济指数报告《暗流》（Undercurrents），指出美国计算机科学专业在读生人数暴跌近 20%。年轻人开始逃离计算机领域，转而学习修空调等技能型职业。",
+        "title": "Anthropic 报告：美国计算机专业在读生暴跌近 20%",
+        "link": "https://aiera.com.cn/2026/12/18/other/admin/128234/%e8%b1%86%e5%8c%85%e5%b7%a5%e4%bd%9c%e6%97%a5%e6%b4%bb%e5%86%b2%e7%a0%b41200%e4%b8%87%ef%bc%81%e8%bf%9b%e5%8e%82%e4%b8%80%e5%b9%b4%e7%9c%81%e4%b8%8b3000%e4%b8%87%e7%94%b5%e8%b4%b9%ef%bc%8c%e5%8f%8c11/",
+        "description": "Anthropic 经济指数报告显示美国 CS 专业在读生下降近 20%，年轻人转向技工。",
+        "detail": "Anthropic 发布最新一期经济指数报告《暗流》，指出美国计算机专业在读生数量暴跌近 20%。报告认为 AI 对编程岗位的冲击促使年轻人转向修空调等技工职业，引发对 AI 就业影响的讨论。",
         "tag": "行业动态",
         "sort_score": 70,
         "source": "新智元"
       },
       {
+        "title": "openJiuwen DataSwarm 以 49.43 分登顶 BIRD-Interact",
+        "link": "https://aiera.com.cn/2026/12/18/other/admin/128219/%e7%be%8e%e5%9b%bdcs%e4%b8%93%e4%b8%9a%e7%88%86%e5%86%b7%ef%bc%8c%e5%9c%a8%e8%af%bb%e7%94%9f%e6%9a%b4%e8%b7%8c%e8%bf%9120%ef%bc%81%e5%b9%b4%e8%bd%bb%e4%ba%ba%e8%bd%ac%e5%a4%b4%e5%ad%a6%e4%bf%ae/",
+        "description": "openJiuwen DataSwarm 在 BIRD-Interact 基准上以 49.43 分登顶。",
+        "detail": "openJiuwen DataSwarm 在 BIRD-Interact 基准测试中以 49.43 分登顶，展示了其在企业数据理解与交互任务上的能力。该成果旨在让 AI 更准确地读懂企业数据。",
+        "tag": "对比评测",
+        "sort_score": 78,
+        "source": "新智元"
+      },
+      {
         "title": "Cloudflare 允许网站为 AI 代理提供搜索端点",
-        "link": "https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG?utm_source=rss&utm_medium=article",
+        "link": "https://www.infoq.cn/article/9l0UJw58NipkLM7vjAMU?utm_source=rss&utm_medium=article",
         "description": "Cloudflare 推出新功能，允许网站为 AI 代理提供专用搜索端点。",
-        "detail": "Cloudflare 宣布允许网站为 AI 代理提供搜索端点，使网站能够以结构化方式向 AI 代理暴露内容。此举旨在改善 AI 代理访问网站信息的方式，并可能影响内容发布者与 AI 生态的交互模式。",
-        "tag": "新功能",
-        "sort_score": 75,
+        "detail": "Cloudflare 宣布允许网站为 AI 代理提供搜索端点，使网站能够以结构化方式向智能体开放内容检索。此举有望改善 AI 代理访问网站内容的效率与可控性。",
+        "tag": "工具与生态",
+        "sort_score": 76,
         "source": "InfoQ 中文"
       },
       {
-        "title": "Hugging Face 推出容器仓库托管 OCI 镜像及模型",
+        "title": "Hugging Face 推出容器仓库，托管 OCI 镜像及模型",
+        "link": "https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG?utm_source=rss&utm_medium=article",
+        "description": "Hugging Face 上线容器仓库，支持托管 OCI 镜像和模型。",
+        "detail": "Hugging Face 推出容器仓库功能，用于托管 OCI 镜像及模型。该功能扩展了 Hugging Face 的模型分发能力，方便开发者以容器方式部署和共享 AI 模型。",
+        "tag": "工具与生态",
+        "sort_score": 74,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "博主称学 AI 被 ChatGPT 警告会毁掉自己",
         "link": "https://www.infoq.cn/article/ofixbeYa8lkBqSaSxvZB?utm_source=rss&utm_medium=article",
-        "description": "Hugging Face 推出容器仓库，支持托管 OCI 镜像及模型。",
-        "detail": "Hugging Face 推出容器仓库功能，用于托管 OCI 镜像及模型。该功能扩展了 Hugging Face 的平台能力，使开发者能够更方便地分发和部署容器化 AI 应用与模型。",
-        "tag": "工具与生态",
-        "sort_score": 72,
+        "description": "有博主分享学习 AI 的经历，ChatGPT 却警告这可能毁掉他。",
+        "detail": "一位博主分享自己学习 AI 的经历，却得到 ChatGPT 的警告，称这种方式可能毁掉他。该话题引发关于 AI 辅助学习边界与风险的讨论。",
+        "tag": "行业动态",
+        "sort_score": 35,
         "source": "InfoQ 中文"
       },
       {
-        "title": "2026 年度单词：AI 时代我们更需要「能动性」",
-        "link": "https://www.ifanr.com/1701933?utm_source=rss&utm_medium=rss&utm_campaign",
-        "description": "2026 年度单词聚焦「能动性」，强调 AI 时代使用代理并保持自主性。",
-        "detail": "2026 年度单词评选聚焦「能动性」（agency），呼应 AI 时代人们既要使用代理（agents），也要保持自身能动性的主题。文章探讨了在 AI 日益普及的背景下，个人自主性与工具使用之间的关系。",
-        "tag": "行业动态",
-        "sort_score": 50,
-        "source": "爱范儿"
-      },
-      {
-        "title": "页问 Tabbit 深度体验：全能 AI 工作台",
-        "link": "https://www.ifanr.com/1702137?utm_source=rss&utm_medium=rss&utm_campaign",
-        "description": "页问 Tabbit 深度体验：兼具审美与实用性的全能 AI 工作台。",
-        "detail": "本文对页问 Tabbit 进行深度体验，评价其为一个既懂审美又懂需求的全能 AI 工作台。文章从外观设计和功能实用性两方面展开，展示其在日常工作中的表现。",
-        "tag": "工具与生态",
-        "sort_score": 65,
-        "source": "爱范儿"
-      },
-      {
-        "title": "早报：全球手机产量同比降近两成，微信语音新增清晰度增强",
-        "link": "https://www.ifanr.com/1702325?utm_source=rss&utm_medium=rss&utm_campaign",
-        "description": "早报涵盖全球手机产量下降、微信语音清晰度增强、GTA6 销售纪录等。",
-        "detail": "本期早报包括：全球手机产量同比降近两成；微信语音新增清晰度增强功能；《GTA VI》成为美国历史上首发规模最大的游戏；保时捷 CEO 称 911 永远不会推出纯电版；赛力斯首款消费级机器狗 Brio 亮相，搭载豆包大模型。",
+        "title": "2026 年度单词揭晓：AI 时代更需要「能动性」",
+        "link": "https://www.ifanr.com/1702504?utm_source=rss&utm_medium=rss&utm_campaign",
+        "description": "2026 年度单词聚焦「能动性」，强调 AI 时代使用智能体与保持自主。",
+        "detail": "2026 年度单词评选结果揭晓，主题为「能动性」（agency），呼应 AI 时代人们既要使用智能体（Use agents），也要保持自身能动性（Have agency）的讨论。",
         "tag": "行业动态",
         "sort_score": 40,
         "source": "爱范儿"
       },
       {
+        "title": "页问 Tabbit 深度体验：全能 AI 工作台",
+        "link": "https://www.ifanr.com/1701933?utm_source=rss&utm_medium=rss&utm_campaign",
+        "description": "页问 Tabbit 深度体验，定位为兼顾审美与需求的全能 AI 工作台。",
+        "detail": "文章对页问 Tabbit 进行深度体验，称其为一个既懂用户审美又懂需求的 AI 工作台。该产品试图整合多种 AI 能力，提供一站式工作台体验。",
+        "tag": "工具与生态",
+        "sort_score": 60,
+        "source": "爱范儿"
+      },
+      {
+        "title": "早报：全球手机产量同比降近两成，微信语音新增清晰度增强",
+        "link": "https://www.ifanr.com/1702137?utm_source=rss&utm_medium=rss&utm_campaign",
+        "description": "早报汇总手机产量下降、微信语音增强、GTA6 销售纪录等消息。",
+        "detail": "早报内容包括全球手机产量同比降近两成、微信语音新增清晰度增强功能、GTA6 创美国首发销售纪录。此外，保时捷 CEO 称 911 永不推出纯电版，赛力斯首款消费级机器狗 Brio 搭载豆包大模型亮相。",
+        "tag": "行业动态",
+        "sort_score": 30,
+        "source": "爱范儿"
+      },
+      {
         "title": "派早报：富士 X-T6 开售，大疆发布 Osmo Mobile 9",
-        "link": "https://sspai.com/post/120954",
-        "description": "派早报：富士 X-T6 相机开售、大疆 Osmo Mobile 9 发布、Anthropic 与 Arm 合作。",
-        "detail": "本期派早报包括：富士 X-T6 相机正式开售；大疆发布 Osmo Mobile 9 手机云台；Anthropic 与 Arm 合作推进 MHS 标准；一加发布 Turbo 7 系列等。",
+        "link": "https://www.ifanr.com/1702325?utm_source=rss&utm_medium=rss&utm_campaign",
+        "description": "派早报汇总富士相机、大疆云台、Anthropic 与 Arm 合作等消息。",
+        "detail": "派早报报道富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台。此外，Anthropic 与 Arm 合作推进 MHS 标准，一加发布 Turbo 7 系列。",
         "tag": "行业动态",
         "sort_score": 35,
+        "source": "爱范儿"
+      },
+      {
+        "title": "天猫金麦奖揭晓，良品铺子、美心等获年度大奖",
+        "link": "https://sspai.com/post/120954",
+        "description": "食品界「奥斯卡」天猫金麦奖出炉，10 个品牌获年度最佳影响力大奖。",
+        "detail": "12 月 17 日，食品界「奥斯卡」天猫金麦奖在杭州揭晓，伊利、雀巢、可口可乐、良品铺子、康师傅等 10 个品牌获得 2026 年度最佳影响力大奖。该新闻与 AI 模型及智能体无关。",
+        "tag": "行业动态",
+        "sort_score": 10,
         "source": "少数派"
       },
       {
-        "title": "0prompt：面向 LLM 端点的自动化红队与提示注入工具",
-        "link": "https://github.com/12123124/0prompt",
-        "description": "0prompt 提供自动化红队测试和提示注入功能，针对 LLM 端点。",
-        "detail": "0prompt 是一个面向 LLM 端点的自动化红队测试与提示注入工具，在 Hacker News 上获得关注。该工具旨在帮助开发者发现和评估大模型端点中的安全漏洞。",
-        "tag": "工具与生态",
-        "sort_score": 68,
-        "source": "hackernews"
+        "title": "GAIR 2026 空间智能与多模态分论坛将举行，MMLab 四代同台",
+        "link": "https://www.leiphone.com/category/industrynews/7nTcvssgtJAJqHyQ.html",
+        "description": "GAIR 2026 空间智能与多模态分论坛在深圳举行，MMLab 首次四代同台。",
+        "detail": "第九届 GAIR 全球人工智能与机器人大会于 12 月 18 至 19 日在深圳举行，开设「空间智能与多模态」分论坛。MMLab 首次四代同台，十位产学先锋将拆解产业下一程。",
+        "tag": "行业动态",
+        "sort_score": 65,
+        "source": "雷锋网"
       },
       {
-        "title": "开源约 30MB 的 Go 语言 OpenAI Skydive 替代品",
-        "link": "https://github.com/web-casa/divemakeup",
-        "description": "开源社区推出约 30MB 的 Go 语言替代方案，对标 OpenAI Skydive。",
-        "detail": "一个约 30MB 的开源 Go 语言项目在 Hacker News 上亮相，定位为 OpenAI Skydive 的替代品。该项目体积小巧，旨在提供轻量化的替代选择。",
+        "title": "AWS 大中华区多位 L8 高管分工大调整",
+        "link": "https://www.leiphone.com/category/industrynews/2f7EOzTps7ZZrQun.html",
+        "description": "AWS 大中华区进行组织架构与 L8 高管分工调整，田锋兼任新职。",
+        "detail": "亚马逊云科技大中华区近期进行组织架构与 L8 高管调整。Tian Feng（田锋）将兼任企业新客拓展团队负责人，持续拓展处于云计算旅程早期阶段的企业客户。",
+        "tag": "公司动态",
+        "sort_score": 60,
+        "source": "雷锋网"
+      },
+      {
+        "title": "开源约 30MB 的 Go 语言替代方案挑战 OpenAI Skydive",
+        "link": "https://www.leiphone.com/category/industrynews/oVxlLW7fes39Pa0e.html",
+        "description": "Hacker News 热议约 30MB 的 Go 语言开源替代方案，对标 OpenAI Skydive。",
+        "detail": "Hacker News 上出现一个约 30MB 的 Go 语言开源项目，定位为 OpenAI Skydive 的替代方案。该帖获得 108 分和 53 条评论，引发开发者对轻量级替代方案的讨论。",
         "tag": "工具与生态",
+        "sort_score": 68,
+        "source": "雷锋网"
+      },
+      {
+        "title": "Hacker News 讨论：AI 基准测试的谎言与统计陷阱",
+        "link": "https://github.com/web-casa/divemakeup",
+        "description": "Hacker News 文章探讨 AI 基准测试中的误导与统计问题。",
+        "detail": "Hacker News 上一篇题为《Lies, Damned Lies, and AI Benchmarks》的文章引发讨论，指出 AI 基准测试可能存在误导性。该帖获得 25 分和 8 条评论，反映社区对评测可信度的关注。",
+        "tag": "对比评测",
         "sort_score": 62,
         "source": "hackernews"
       },
       {
-        "title": "FusionAuth 推出实验性 Agent 沙箱",
-        "link": "https://free-tier-control-plane-production.up.railway.app/",
-        "description": "FusionAuth 在 Show HN 发布实验性 Agent 沙箱。",
-        "detail": "FusionAuth 在 Show HN 上发布实验性 Agent 沙箱，为 AI 代理提供隔离运行环境。该沙箱旨在帮助开发者安全地测试和部署代理应用。",
-        "tag": "工具与生态",
-        "sort_score": 60,
+        "title": "Lies, Damned Lies, and AI Benchmarks",
+        "link": "https://hamel.dev/blog/posts/benchmarks/",
+        "description": "[HN] +25 points · 8 comments · by matt_d",
+        "detail": "[HN] +25 points · 8 comments · by matt_d",
+        "tag": "行业动态",
+        "sort_score": 58,
         "source": "hackernews"
       }
     ]
