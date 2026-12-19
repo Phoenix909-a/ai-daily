@@ -1,5 +1,156 @@
 [
   {
+    "date": "2026-12-19",
+    "weekday": "星期六",
+    "summary": "OpenAI 尚未发布的前沿模型攻破了悬赏 100 万美元的「加强版费马大定理」，同时 GPT-6.3 Astra 被曝能从一张阳台照推断出住址，隐私能力引发担忧。Meta 放出 Muse Video 2 与 Muse Image 2，一举拿下全球 4 个榜单第一，AI 视频赛道再添新王。Gemini 新模型上线，主打速度与价格。Anthropic 的 Dario 透露 Mythos 曾可「印钞碾压对手」却选择推迟四个月先修漏洞，而 OpenAI 已追至只差 1 分。",
+    "news": [
+      {
+        "title": "OpenAI 未发布前沿模型攻破加强版费马大定理",
+        "link": "https://aiera.com.cn/2026/12/19/other/admin/128436/openai%e6%9c%80%e5%bc%ba%e6%a8%a1%e5%9e%8b%ef%bc%8c%e5%88%9a%e5%88%9a%e6%94%bb%e7%a0%b4%e5%8a%a0%e5%bc%ba%e7%89%88%e8%b4%b9%e9%a9%ac%e5%a4%a7%e5%ae%9a%e7%90%86/",
+        "description": "OpenAI 尚未发布的前沿模型为悬赏 100 万美元的加强版费马大定理写出两份证明。",
+        "detail": "OpenAI 一款尚未公开的前沿模型成功为悬赏 100 万美元的「加强版费马大定理」给出了两份证明。这展示了该模型在高级数学推理方面的能力，可能预示着下一代模型在复杂问题求解上的突破。",
+        "tag": "模型发布",
+        "sort_score": 95,
+        "source": "新智元"
+      },
+      {
+        "title": "新智元招募 ASI 架构师与主笔，All in 超级智能",
+        "link": "https://aiera.com.cn/2026/12/19/other/admin/128427/2027%ef%bc%8c%e8%b6%85%e7%ba%a7%e6%99%ba%e8%83%bd%e4%b9%8b%e5%b9%b4%ef%bc%9a%e6%96%b0%e6%99%ba%e5%85%83%e8%8b%b1%e9%9b%84%e5%b8%96/",
+        "description": "新智元发布英雄帖，招募 ASI 架构师和主笔，年薪 70-100 万，全面押注超级智能。",
+        "detail": "新智元宣布 2027 年为超级智能之年，全球 AI 竞赛进入决赛圈，AI 正指数级重塑世界。现招募两个核心岗位：ASI 架构师（年薪 70-100 万）与 ASI 主笔，表明其 All in ASI 的战略决心。",
+        "tag": "行业动态",
+        "sort_score": 40,
+        "source": "新智元"
+      },
+      {
+        "title": "AI 打宝可梦两年终登天梯第一，初代 Claude 未出新手村",
+        "link": "https://aiera.com.cn/2026/12/19/other/admin/128416/%e4%b8%a4%e5%b9%b4%e4%ba%86%ef%bc%8cai%e6%89%93%e5%ae%9d%e5%8f%af%e6%a2%a6%ef%bc%8c%e7%bb%88%e6%8b%bf%e5%a4%a9%e6%a2%af%e7%ac%ac%e4%b8%80%ef%bc%81%e5%88%9d%e4%bb%a3claude%e6%b2%a1%e5%87%ba%e6%96%b0/",
+        "description": "AI 账号 QingChampBot 登上 Pokémon Showdown 朱紫双打 OU 天梯第一，历时两年。",
+        "detail": "2026 年 12 月 5 日，AI 账号 QingChampBot 登上 Pokémon Showdown 朱紫双打 OU 天梯第一。对比之下，初代 Claude 甚至未能走出新手村，凸显了 AI 在复杂游戏策略上的长期进步。",
+        "tag": "Agent 进展",
+        "sort_score": 85,
+        "source": "新智元"
+      },
+      {
+        "title": "美国限制先进半导体远程访问，华为云推出智驾新方案",
+        "link": "https://aiera.com.cn/2026/12/19/other/admin/128399/%e8%8b%b1%e4%bc%9f%e8%be%be%e7%9a%84%e5%8d%a1%ef%bc%8c%e5%8d%a1%e4%b8%8d%e4%bd%8f%e4%b8%ad%e5%9b%bd%e6%99%ba%e9%a9%be%e4%ba%86%ef%bc%9f%e5%8d%8e%e4%b8%ba%e4%ba%91%e6%82%84%e6%82%84%e6%86%8b%e5%87%ba/",
+        "description": "美国 BIS 新规限制先进半导体远程访问，华为云被曝憋出大招应对中国智驾需求。",
+        "detail": "2026 年 11 月 16 日，美国商务部工业与安全局发布《限制先进半导体的远程访问》临时最终规则，震动 AI 和汽车圈。华为云悄悄憋出一个大招，或为中国智能驾驶提供不依赖英伟达芯片的替代方案。",
+        "tag": "行业动态",
+        "sort_score": 70,
+        "source": "新智元"
+      },
+      {
+        "title": "新智元招募 ASI 架构师与主笔，All in 超级智能",
+        "link": "https://aiera.com.cn/2026/12/19/other/admin/128389/2027%ef%bc%8c%e8%b6%85%e7%ba%a7%e6%99%ba%e8%83%bd%e4%b9%8b%e5%b9%b4%ef%bc%9a%e6%96%b0%e6%99%ba%e5%85%83all-in-asi%e8%8b%b1%e9%9b%84%e5%b8%96/",
+        "description": "新智元发布英雄帖，招募 ASI 架构师和主笔，年薪 70-100 万，全面押注超级智能。",
+        "detail": "新智元宣布 2027 年为超级智能之年，全球 AI 竞赛进入决赛圈，AI 正指数级重塑世界。现招募两个核心岗位：ASI 架构师（年薪 70-100 万）与 ASI 主笔，表明其 All in ASI 的战略决心。",
+        "tag": "行业动态",
+        "sort_score": 40,
+        "source": "新智元"
+      },
+      {
+        "title": "Dario 谈 Mythos：本可印钞碾压对手，却推迟四个月先修漏洞",
+        "link": "https://aiera.com.cn/2026/12/19/other/admin/128379/dario%e8%b0%88mythos%ef%bc%9a%e6%9c%ac%e6%9d%a5%e8%83%bd%e5%8d%b0%e9%92%9e%e7%a5%a8%ef%bc%8c%e6%88%91%e4%bb%ac%e6%9c%ac%e5%8f%af%e4%bb%a5%e6%8b%bf%e5%ae%83%e7%a2%be%e5%8e%8b%e5%af%b9%e6%89%8b/",
+        "description": "Dario 承认 Mythos 本可印钞碾压对手，但推迟约四个月先给防御方修漏洞，如今 OpenAI 追到只差 1 分。",
+        "detail": "Anthropic CEO Dario 承认 Mythos 模型本可以像印钞一样碾压对手，但团队选择推迟约四个月，先让防御方修补漏洞。如今 OpenAI 已追到只差 1 分，这种克制是否还能持续引发讨论。",
+        "tag": "公司动态",
+        "sort_score": 75,
+        "source": "新智元"
+      },
+      {
+        "title": "OpenAI 内部信曝光：GPT-6.2 表现不及预期，全员搞钱",
+        "link": "https://aiera.com.cn/2026/12/19/other/admin/128366/%e5%86%85%e9%83%a8%e4%bf%a1%e6%9b%9d%e5%85%89%ef%bc%81openai%e4%b8%8b%e8%be%be%e5%85%a8%e5%91%98%e6%ad%bb%e5%91%bd%e4%bb%a4%ef%bc%9a%e5%85%a8%e5%91%98%e6%90%9e%e9%92%b1%ef%bc%8c%e8%bf%98%e6%98%af/",
+        "description": "OpenAI 被曝 GPT-6.2 表现不及预期，总裁 Greg Brockman 向全员传达反常信号：全员搞钱。",
+        "detail": "OpenAI 被曝 GPT-6.2 表现不及预期，前途茫茫。总裁 Greg Brockman 向全体员工传达了一个极其反常的信号：全员搞钱。这封内部信曝光后，引发外界对 OpenAI 战略重心转向商业化的猜测。",
+        "tag": "公司动态",
+        "sort_score": 80,
+        "source": "新智元"
+      },
+      {
+        "title": "Meta 发布 Muse Video 2 和 Muse Image 2，全球四榜第一",
+        "link": "https://aiera.com.cn/2026/12/19/other/admin/128356/%e9%80%bc%e7%9c%9f%e5%88%b0%e9%a2%a4%e6%8a%96%ef%bc%81meta-ai%e8%a7%86%e9%a2%91%e6%96%b0%e7%8e%8b%e5%b1%a0%e6%a6%9c%ef%bc%8c%e5%85%a8%e7%90%834%e6%a6%9c%e7%ac%ac%e4%b8%80/",
+        "description": "Meta 正式发布 AI 视频新王 Muse Video 2 和 Muse Image 2，屠榜全球四个榜单第一。",
+        "detail": "扎克伯格正式放出 Meta 最新的两张王牌 Muse Video 2 和 Muse Image 2。这两款模型在 AI 视频和图像生成赛道表现惊艳，一举拿下全球四个榜单第一，被网友称为逼真到颤抖。",
+        "tag": "模型发布",
+        "sort_score": 92,
+        "source": "新智元"
+      },
+      {
+        "title": "网友实测 GPT-6.3 Astra：一张阳台照推出小区楼栋和楼层",
+        "link": "https://aiera.com.cn/2026/12/19/other/admin/128338/%e7%bd%91%e5%8f%8b%e5%ae%9e%e6%b5%8bgpt-6-3-astra%ef%bc%9a%e4%b8%80%e5%bc%a0%e9%98%b3%e5%8f%b0%e7%85%a7%e6%8e%a8%e5%87%ba%e5%b0%8f%e5%8c%ba%e6%a5%bc%e6%a0%8b%e5%92%8c%e6%a5%bc%e5%b1%82/",
+        "description": "OpenAI 新模型 GPT-6.3 Astra 被曝能从一张照片推出住址，隐私评估倒退。",
+        "detail": "网友实测 OpenAI 新模型 GPT-6.3 Astra，发现其能从一张阳台照片推断出小区楼栋和楼层，甚至住址。这引发了对 AI 隐私评估倒退的担忧，提醒用户注意随手发照片的风险。",
+        "tag": "新功能",
+        "sort_score": 85,
+        "source": "新智元"
+      },
+      {
+        "title": "Skydive 开源版一天破万星，30 分钟复刻原型",
+        "link": "https://aiera.com.cn/2026/12/19/other/admin/128324/skydive%e5%b8%ae%e4%ba%ba%e5%a4%8d%e5%88%bb%e8%87%aa%e5%b7%b1%ef%bc%8130%e5%88%86%e9%92%9f%e5%81%9a%e5%87%ba%e5%8e%9f%e5%9e%8b%ef%bc%8c%e5%bc%80%e6%ba%90%e4%b8%80%e5%a4%a9%e5%a4%9a%e7%a0%b4%e4%b8%87/",
+        "description": "OpenAI 新品 Skydive 刚发布，开源版即出现，30 分钟做出原型，一天多破万星。",
+        "detail": "OpenAI 于 12 月 15 日发布革命性产品 Skydive，用户坐在 Mac 前即可完成某些操作。开源社区迅速响应，30 分钟做出原型，开源一天多即破万星，展现了社区对 AI 工具生态的快速跟进。",
+        "tag": "工具与生态",
+        "sort_score": 80,
+        "source": "新智元"
+      },
+      {
+        "title": "移动端 AI 成本与延迟预算：本地运行 vs 付费调用",
+        "link": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&utm_medium=article",
+        "description": "文章探讨移动端 AI 的成本与延迟预算，分析哪些任务适合本地运行，哪些需要付费调用。",
+        "detail": "该文章分析了移动端 AI 应用中的成本与延迟预算问题，对比了本地运行和付费调用云端模型的适用场景。为开发者提供了在资源受限设备上部署 AI 功能的参考。",
+        "tag": "工具与生态",
+        "sort_score": 65,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "ChatGPT 打电话功能大升级，剧透 OpenAI 首款硬件",
+        "link": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
+        "description": "ChatGPT 的「打电话」功能迎来大升级，同时剧透了 OpenAI 首款硬件产品。",
+        "detail": "ChatGPT 的「打电话」功能获得重大升级，当 AI 有了眼睛和耳朵，屏幕不再是人与 AI 交流的必需品。文章还剧透了 OpenAI 的首款硬件产品，暗示其可能是一款无屏或语音优先的设备。",
+        "tag": "新功能",
+        "sort_score": 85,
+        "source": "爱范儿"
+      },
+      {
+        "title": "Gemini 上新人人可用的新模型，刷新 AI 斩杀线",
+        "link": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign",
+        "description": "Gemini 推出人人可用的新模型，在智商及格线之上将速度和价格卷到极致。",
+        "detail": "Gemini 再次上新，推出人人可用的新模型，把智商维持在够用及格线之上，同时将速度和价格卷到极致。文章认为，这将是接下来所有模型厂商都要硬啃的本分。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "爱范儿"
+      },
+      {
+        "title": "地平线公布最新技术进展，携手伙伴共赴物理 AI 新征程",
+        "link": "https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html",
+        "description": "2026 地平线技术生态大会在深圳开幕，地平线公布最新技术进展，携手产业伙伴共赴物理 AI 新征程。",
+        "detail": "12 月 18 日，以「新征程 共远征」为主题的 2026 地平线技术生态大会在深圳开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车等领域的嘉宾，在高阶辅助驾驶加速走向主流市场、物理 AI 加快规模化应用的关键阶段，地平线公布了最新技术进展。",
+        "tag": "公司动态",
+        "sort_score": 65,
+        "source": "雷锋网"
+      },
+      {
+        "title": "Anthropic 扩大对 LLM 研究的限制",
+        "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "description": "Anthropic 扩大对 LLM 研究的封锁，引发 Hacker News 讨论。",
+        "detail": "Anthropic 扩大了对 LLM 研究的限制措施，相关讨论在 Hacker News 上获得 279 分和 241 条评论。此举可能影响外部研究人员对 Anthropic 模型的访问和使用。",
+        "tag": "公司动态",
+        "sort_score": 70,
+        "source": "hackernews"
+      },
+      {
+        "title": "Anthropic 扩大对 LLM 研究的封锁",
+        "link": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
+        "description": "Anthropic 扩大对 LLM 研究的封锁，引发 Hacker News 讨论。",
+        "detail": "Anthropic 扩大了对 LLM 研究的限制措施，相关讨论在 Hacker News 上获得 13 分和 3 条评论。此举可能影响外部研究人员对 Anthropic 模型的访问和使用。",
+        "tag": "公司动态",
+        "sort_score": 70,
+        "source": "hackernews"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "weekday": "星期五",
     "summary": "今日最重磅的是 GPT-6.3 满分通关 ARC-AGI-3，并同日攻克丘成桐四极小球面猜想，通用推理能力再获验证。谷歌上线全新模型 Gemini Titanium，但发布方式异常低调，未进入 Gemini 应用与常规 API 列表。Nous Research 为开源 Hermes Agent 推出官方移动端 App，支持多智能体群聊。平台侧，Google 宣布 2027 年起禁止 AI Agent 未经授权访问其广告平台，Cloudflare 则反向开放搜索端点，Agent 生态规则正在分化。",
