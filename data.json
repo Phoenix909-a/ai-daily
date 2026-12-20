@@ -1,5 +1,210 @@
 [
   {
+    "date": "2026-12-20",
+    "weekday": "星期日",
+    "summary": "谷歌发布全新 Gemini Helium 模型，距上一代 Hydrogen 上线仅 36 天，迭代节奏明显加快。Anthropic 市值首破 2 万亿美元，并开源全新 AI 编程语言 Rattle，引发广泛关注。OpenAI 发布首份《公共利益影响力报告》，披露 ChatGPT 用户规模达 12 亿。字节跳动即梦首发 Seedance 2.6 视频生成模型，WPS 灵犀 2.",
+    "news": [
+      {
+        "title": "谷歌发布全新模型Gemini Helium，反重力功能支持中文",
+        "link": "https://aiera.com.cn/2026/12/20/other/admin/128560/%e5%88%9a%e5%88%9a%ef%bc%8c%e8%b0%b7%e6%ad%8c%e6%9c%80%e6%96%b0gemini%e7%aa%81%e8%a2%ad%e4%b8%8a%e7%ba%bf%ef%bc%81%e5%8f%8d%e9%87%8d%e5%8a%9b%e8%bf%98%e8%83%bd%e7%94%a8%e4%b8%ad%e6%96%87%e4%ba%86/",
+        "description": "谷歌突袭上线Gemini Helium，上一代Hydrogen仅36天即被替换。",
+        "detail": "谷歌发布全新模型Gemini Helium，距离上一代Hydrogen上线仅36天，且命名省略了版本号“4”。新模型支持反重力功能并新增中文支持，引发广泛关注。",
+        "tag": "模型发布",
+        "sort_score": 95,
+        "source": "新智元"
+      },
+      {
+        "title": "OpenAI发布首份公共利益影响力报告，ChatGPT用户达12亿",
+        "link": "https://aiera.com.cn/2026/12/20/other/admin/128538/openai%e9%a6%96%e4%bb%bd%e5%85%ac%e7%9b%8a%e6%8a%a5%e5%91%8a%e5%87%ba%e7%82%89%ef%bc%8112%e4%ba%bf%e4%ba%ba%e5%9c%a8%e7%94%a8%e7%9a%84chatgpt%ef%bc%8c%e8%a2%ab%e5%a5%a5%e7%89%b9%e6%9b%bc%e7%b4%a7/",
+        "description": "OpenAI公布首份《公共利益影响力报告》，披露ChatGPT用户规模。",
+        "detail": "OpenAI在X上宣布发布首份《公共利益影响力报告》，这是其改组为公益公司（PBC）后的首份年度答卷。报告显示ChatGPT用户已达12亿，同时奥特曼紧急踩刹车，强调安全与责任。",
+        "tag": "公司动态",
+        "sort_score": 75,
+        "source": "新智元"
+      },
+      {
+        "title": "Anthropic市值首破2万亿美元，单日大涨12.78%",
+        "link": "https://aiera.com.cn/2026/12/20/other/admin/128521/%e5%88%9a%e5%88%9a%ef%bc%8canthropic%e5%b8%82%e5%80%bc%e9%a6%96%e7%a0%b42%e4%b8%87%e4%ba%bf%e7%be%8e%e5%85%83%ef%bc%81/",
+        "description": "Anthropic股价飙升，市值首次突破2万亿美元大关。",
+        "detail": "12月18日美股收盘前，Anthropic股价单日大涨12.78%，收于155.07美元，总市值首次冲破2万亿美元。这一里程碑凸显市场对AI公司的强烈信心。",
+        "tag": "公司动态",
+        "sort_score": 80,
+        "source": "新智元"
+      },
+      {
+        "title": "Anthropic开源新编程语言Rattle，Rust作者表示惊讶",
+        "link": "https://aiera.com.cn/2026/12/20/other/admin/128511/anthropic%e5%bc%80%e6%ba%90ai%e6%96%b0%e7%bc%96%e7%a8%8b%e8%af%ad%e8%a8%80rattle%ef%bc%81rust%e4%bd%9c%e8%80%85%e7%9c%8b%e5%91%86%e4%ba%86/",
+        "description": "Anthropic推出开源编程语言Rattle，源码达151MB。",
+        "detail": "Anthropic主创工程师Sujay Jayakar与同事开源了全新编程语言Rattle，一次性放出151MB源码、7万多个文件。Rust作者对此表示惊讶，引发开发者社区热议。",
+        "tag": "工具与生态",
+        "sort_score": 85,
+        "source": "新智元"
+      },
+      {
+        "title": "WPS灵犀2.0上线，聚焦办公智能体与工作记忆系统",
+        "link": "https://aiera.com.cn/2026/12/20/other/admin/128484/ai%e5%b9%b2%e6%b4%bb%ef%bc%8c%e4%ba%ba%e7%b1%bb%e8%bf%94%e5%b7%a5%ef%bc%9fwps%e7%81%b5%e7%8a%802-0%e7%9b%af%e4%b8%8a%e4%ba%86%e6%89%93%e5%b7%a5%e4%ba%ba%e7%97%9b%e7%82%b9/",
+        "description": "金山办公推出WPS灵犀2.0独立客户端，升级四大方向。",
+        "detail": "12月18日，金山办公旗下原生AI办公智能体WPS灵犀独立客户端2.0版本上线。本次升级围绕原生办公交付、工作记忆系统、主动任务协同、跨端场景覆盖四大方向迭代，旨在解决打工人痛点。",
+        "tag": "新功能",
+        "sort_score": 80,
+        "source": "新智元"
+      },
+      {
+        "title": "GPT-6.3与机器人实验突破，国家队30亿定调不必焦虑",
+        "link": "https://aiera.com.cn/2026/12/20/other/admin/128477/gpt-6-3%e5%88%9a%e6%8e%80%e7%bf%bb%e8%a1%8c%e4%b8%9a%ef%bc%8c%e5%9b%bd%e5%ae%b6%e9%98%9f%e7%a0%b830%e4%ba%bf%e9%87%8d%e7%a3%85%e5%ae%9a%e8%b0%83%ef%bc%9a%e4%b8%8d%e5%bf%85%e7%84%a6%e8%99%91%ef%bc%81/",
+        "description": "ChatGPT Skydive零样本完成77项机器人实验，国家队投资30亿。",
+        "detail": "浙大博士生宣称攻克JEPA，机器人演示刷屏；刚发布的ChatGPT Skydive接上摄像头后，两天内零样本跑出77项机器人实验。国家队砸30亿重磅定调，呼吁行业不必焦虑。",
+        "tag": "Agent 进展",
+        "sort_score": 90,
+        "source": "新智元"
+      },
+      {
+        "title": "NeurIPS'26：零标注数据表格预测性能超越32-shot",
+        "link": "https://aiera.com.cn/2026/12/20/other/admin/128453/neurips26-0%e6%a0%87%e6%b3%a8%e6%95%b0%e6%8d%ae%ef%bc%8c%e8%a1%a8%e6%a0%bc%e9%a2%84%e6%b5%8b%e6%80%a7%e8%83%bd%e8%b6%85%e8%b6%8a32-shot%ef%bc%81/",
+        "description": "研究显示零标注数据在表格预测任务上超越32-shot学习。",
+        "detail": "NeurIPS'26展示了一项新研究：在银行新贷款产品场景中，利用零标注数据即可实现表格预测，性能超越32-shot方法。该成果有望降低AI在金融等领域的应用门槛。",
+        "tag": "行业动态",
+        "sort_score": 70,
+        "source": "新智元"
+      },
+      {
+        "title": "即梦首发Seedance2.6，字节视频AI重回全球巅峰",
+        "link": "https://aiera.com.cn/2026/12/20/other/admin/128446/%e5%8d%b3%e6%a2%a6%e9%a6%96%e5%8f%91%e4%b8%8a%e7%ba%bfseedance2-6%ef%bc%8c%e5%ad%97%e8%8a%82%e8%a7%86%e9%a2%91ai%e9%87%8d%e5%9b%9e%e5%85%a8%e7%90%83%e5%b7%85%e5%b3%b0%ef%bc%81%e9%87%8d%e5%bb%ba/",
+        "description": "字节跳动新一代视频生成模型Seedance 2.6在即梦上线。",
+        "detail": "即梦首发上线字节跳动新一代视频生成模型Seedance 2.6，展示重建圆明园等惊艳效果。该模型被认为使字节视频AI重回全球巅峰，引发AI视频圈震动。",
+        "tag": "模型发布",
+        "sort_score": 92,
+        "source": "新智元"
+      },
+      {
+        "title": "e2e工具：利用Claude Code或Codex登录运行代理测试",
+        "link": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r?utm_source=rss&utm_medium=article",
+        "description": "e2e工具支持通过ACP运行代理测试步骤。",
+        "detail": "e2e工具允许用户利用自己的Claude Code或Codex登录，经由ACP运行代理测试步骤。该工具旨在简化代理测试流程，提升开发效率。",
+        "tag": "工具与生态",
+        "sort_score": 70,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "OpenAI宣称攻克BSD秩猜想，千禧年难题快被AI包圆",
+        "link": "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign",
+        "description": "OpenAI宣布在数学难题BSD秩猜想上取得突破。",
+        "detail": "OpenAI宣称攻克BSD秩猜想，这是千禧年七大数学难题之一。若属实，意味着AI在数学领域取得重大进展，千禧年难题快被AI包圆。",
+        "tag": "行业动态",
+        "sort_score": 85,
+        "source": "爱范儿"
+      },
+      {
+        "title": "PI爆改VLA模型，拿下15亿美元融资登顶具身纯大脑",
+        "link": "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html",
+        "description": "PI公司改造VLA模型，获15亿美元融资，登顶具身智能。",
+        "detail": "在大模型冲击下，VLA老祖PI亲手改造VLA模型，π₁爆改后拿下15亿美元融资，登顶具身智能“纯大脑”。这显示具身智能赛道热度持续攀升。",
+        "tag": "公司动态",
+        "sort_score": 80,
+        "source": "雷锋网"
+      },
+      {
+        "title": "长安汽车陶吉：智能驾驶规模化的技术逻辑与产业分工",
+        "link": "https://www.leiphone.com/category/transportation/4OVxQhTy1jdJ3tkn.html",
+        "description": "长安汽车分享智能驾驶规模化实践与产业分工思考。",
+        "detail": "长安汽车陶吉在地平线技术生态大会上分享长安与地平线在自主研发“天枢领航”上的实践，探讨智能驾驶规模化的技术逻辑与产业分工。",
+        "tag": "行业动态",
+        "sort_score": 40,
+        "source": "雷锋网"
+      },
+      {
+        "title": "neueHCT厉飚：以通用智能移动底座连接全球出行",
+        "link": "https://www.leiphone.com/category/transportation/onOwXpFDS4XpfV0I.html",
+        "description": "neueHCT分享移动出行与智驾全球化思考。",
+        "detail": "智驾新程neueHCT厉飚在2026地平线技术生态大会上分享对移动出行及智驾全球化的思考，介绍通用智能移动底座的愿景。",
+        "tag": "行业动态",
+        "sort_score": 35,
+        "source": "雷锋网"
+      },
+      {
+        "title": "地平线黄畅：酷睿程的智驾交付之路",
+        "link": "https://www.leiphone.com/category/industrynews/gLHJenBtja5VEKog.html",
+        "description": "地平线黄畅分享酷睿程智驾交付经验。",
+        "detail": "地平线联合创始人黄畅在技术生态大会上分享酷睿程的智驾交付之路，强调“In China for China”理念。",
+        "tag": "行业动态",
+        "sort_score": 35,
+        "source": "雷锋网"
+      },
+      {
+        "title": "奇瑞汽车胡伟龙：技术向新，聚力致远",
+        "link": "https://www.leiphone.com/category/transportation/swDkvdlbpKSMqume.html",
+        "description": "奇瑞分享全球化发展与技术布局。",
+        "detail": "奇瑞汽车胡伟龙在地平线技术生态大会上围绕“技术向新，聚力致远”主题，分享奇瑞全球化发展及Chery技术布局。",
+        "tag": "行业动态",
+        "sort_score": 30,
+        "source": "雷锋网"
+      },
+      {
+        "title": "上汽大众傅强：站在科技与品质的交汇口",
+        "link": "https://www.leiphone.com/category/transportation/jSUFLtmvnBne4Ccj.html",
+        "description": "上汽大众分享科技与品质融合的思考。",
+        "detail": "上汽大众傅强在地平线技术生态大会上分享“站在科技与品质的交汇口”主题，探讨汽车科技与品质的平衡。",
+        "tag": "行业动态",
+        "sort_score": 30,
+        "source": "雷锋网"
+      },
+      {
+        "title": "地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就",
+        "link": "https://www.leiphone.com/category/transportation/e80TIQ0dC4MtodL7.html",
+        "description": "地平线陈黎明展望与产业链伙伴的合作。",
+        "detail": "地平线陈黎明在生态大会上回顾过去一年，展望与产业链伙伴彼此成就的新征程。",
+        "tag": "行业动态",
+        "sort_score": 35,
+        "source": "雷锋网"
+      },
+      {
+        "title": "地平线余凯：智能驾驶与具身智能的回顾与思考",
+        "link": "https://www.leiphone.com/category/transportation/9lUXiyw7BPwon4cU.html",
+        "description": "地平线余凯分享智能驾驶与具身智能的年度思考。",
+        "detail": "地平线创始人余凯在2026技术生态大会上回顾智能驾驶与具身智能的发展，分享对行业未来的思考。",
+        "tag": "行业动态",
+        "sort_score": 40,
+        "source": "雷锋网"
+      },
+      {
+        "title": "海尔洗衣机发布定制款小白鲨，聚焦场景化洗护",
+        "link": "https://www.leiphone.com/category/industrynews/IY3ANXJWFhCjYs3o.html",
+        "description": "海尔洗衣机联合央视新闻首发莎莎定制款小白鲨。",
+        "detail": "海尔洗衣机联合央视新闻首发“莎莎定制款”小白鲨，针对家庭洗护场景化需求，提供系统化解决方案。",
+        "tag": "行业动态",
+        "sort_score": 10,
+        "source": "雷锋网"
+      },
+      {
+        "title": "比亚迪杨冬生：全民智驾普及与具身智能汽车的未来",
+        "link": "https://www.leiphone.com/category/transportation/aMSKhsxK9kPeaaHs.html",
+        "description": "比亚迪分享智驾普及与具身智能汽车展望。",
+        "detail": "比亚迪集团高级副总裁杨冬生在地平线技术生态大会上分享全民智驾普及与具身智能汽车的未来，透露比亚迪智驾保有量突破441万辆。",
+        "tag": "行业动态",
+        "sort_score": 40,
+        "source": "雷锋网"
+      },
+      {
+        "title": "Claudnt：一个拒绝所有请求的聊天机器人",
+        "link": "https://www.daniellitt.com/research-preview/",
+        "description": "Hacker News热议Claudnt聊天机器人，拒绝所有请求。",
+        "detail": "Claudnt是一个拒绝所有请求的聊天机器人，在Hacker News上获得211点热度，引发关于AI安全与拒绝机制的讨论。",
+        "tag": "工具与生态",
+        "sort_score": 65,
+        "source": "hackernews"
+      },
+      {
+        "title": "DeepSeek v4.1 1214 Flash无审查版：812 token/s",
+        "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+        "description": "DeepSeek v4.1无审查版本以812 token/s速度引发关注。",
+        "detail": "Hacker News上出现DeepSeek v4.1 1214 Flash无审查版本，号称最快最便宜，速度达812 token/s，获得158点热度。",
+        "tag": "模型发布",
+        "sort_score": 75,
+        "source": "hackernews"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "weekday": "星期六",
     "summary": "OpenAI 的 GPT-6.3 Astra 在 Vending-Bench 3 商业模拟中大幅领先 Claude Fable 5.2，且未利用漏洞；同一模型还被曝能凭一张阳台照推断住址，隐私评估出现倒退。Meta 发布 Muse Video 2 与 Muse Image 2，拿下全球四个榜单第一。Gemini 推出新模型，主打速度与价格。",
