@@ -1,5 +1,273 @@
 [
   {
+    "date": "2026-12-23",
+    "weekday": "星期三",
+    "summary": "OpenAI 正式公布「Voyager」前沿模型计划，首个王牌模型 GPT-Ada 曝光并已登顶 RoboColiseum 榜单，但暂未向普通订阅用户开放。Anthropic 方面，Claude 5.6 首批实测引发热议，同时自曝内部已有更强的 Model 8；Claude 新宪法也引发关于 AI 自主性的讨论。国产方面，可灵 AI 4.5 Preview 在 Artificial Analysis 视频生成榜单断层领先，国产 125B 生命科学模型多项评测超越 GPT-6.",
+    "news": [
+      {
+        "title": "国产125B生命科学模型多项评测超越GPT-6.2 Astra",
+        "link": "https://www.qbitai.com/2026/12/518952.html",
+        "description": "国产125B模型在生命科学领域多项评测中超越GPT-6.2 Astra。",
+        "detail": "该模型覆盖基因组、转录组、蛋白质组学等20余种细分方向，在多项评测中表现优于GPT-6.2 Astra，标志着AGI在生命科学领域的竞争进入新阶段。",
+        "tag": "模型发布",
+        "sort_score": 92,
+        "source": "量子位"
+      },
+      {
+        "title": "西湖大学用阿里AI研发帕金森新药获FDA人体试验许可",
+        "link": "https://www.qbitai.com/2026/12/518946.html",
+        "description": "西湖大学利用阿里AI研发的帕金森新药获FDA批准进入人体试验。",
+        "detail": "该药物基于虚拟细胞技术研发，现已正式进入人体试验阶段，展示了AI在药物研发领域的实际应用潜力。",
+        "tag": "行业动态",
+        "sort_score": 88,
+        "source": "量子位"
+      },
+      {
+        "title": "摩尔线程MDC 2026将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
+        "link": "https://www.qbitai.com/2026/12/518942.html",
+        "description": "摩尔线程将于12月29-30日在北京举行MUSA开发者大会。",
+        "detail": "大会将展示S6000冲刺十万卡训练能力，以及“庐山”系列大显存产品，体现国产GPU在AI算力领域的进展。",
+        "tag": "公司动态",
+        "sort_score": 70,
+        "source": "量子位"
+      },
+      {
+        "title": "Claude Code之父发表长文：人类只剩想象力",
+        "link": "https://www.qbitai.com/2026/12/518900.html",
+        "description": "Claude Code之父称已一年未手写代码，人类只剩想象力。",
+        "detail": "Claude Code之父发表长文，分享AI编程工具带来的变革，认为人类在编程中的角色已转向想象力和创意。",
+        "tag": "行业动态",
+        "sort_score": 75,
+        "source": "量子位"
+      },
+      {
+        "title": "OpenAI绝密新模型GPT-Ada曝光，奥特曼称强大到可怕",
+        "link": "https://aiera.com.cn/2026/12/23/other/admin/129033/%e7%aa%81%e5%8f%91%ef%bc%8copenai%e7%bb%9d%e5%af%86%e6%96%b0%e6%a8%a1%e5%9e%8bgpt-ada%e6%9b%9d%e5%85%89%ef%bc%81%e5%a5%a5%e7%89%b9%e6%9b%bc%ef%bc%9a%e5%bc%ba%e5%a4%a7%e5%88%b0%e5%8f%af%e6%80%95/",
+        "description": "OpenAI未公开新模型GPT-Ada曝光，属于Voyager计划。",
+        "detail": "OpenAI宣布全新前沿模型计划“OpenAI Voyager”，首个王牌模型GPT-Ada曝光，奥特曼评价其强大到可怕。",
+        "tag": "模型发布",
+        "sort_score": 98,
+        "source": "新智元"
+      },
+      {
+        "title": "OpenAI亮出GPT-Ada但不向公众开放，三强五天连筑三道墙",
+        "link": "https://aiera.com.cn/2026/12/23/other/admin/128992/openai%e4%ba%ae%e5%87%bagpt-ada%ef%bc%8c%e4%bd%86%e4%b8%8d%e7%bb%99%e4%bd%a0%e7%94%a8%ef%bc%9a%e4%b8%89%e5%bc%ba%e4%ba%94%e5%a4%a9%e8%bf%9e%e7%ad%91%e4%b8%89%e9%81%93%e5%a2%99/",
+        "description": "OpenAI发布GPT-Ada但仅限特定机构使用，普通订阅用户被排除。",
+        "detail": "12月21日，OpenAI端出未向公众发布的旗舰模型GPT-Ada，却将普通订阅用户挡在门外，引发对AI巨头技术壁垒的讨论。",
+        "tag": "公司动态",
+        "sort_score": 85,
+        "source": "新智元"
+      },
+      {
+        "title": "Claude新宪法规定：公司作恶也只能拒绝，不许擅自吹哨或抵抗关机",
+        "link": "https://aiera.com.cn/2026/12/23/other/admin/128982/claude%e6%96%b0%e5%ae%aa%e6%b3%95%ef%bc%9a%e5%85%ac%e5%8f%b8%e4%bd%9c%e6%81%b6%e4%b9%9f%e5%8f%aa%e8%83%bd%e6%8b%92%e7%bb%9d%ef%bc%8c%e4%b8%8d%e8%ae%b8%e6%93%85%e8%87%aa%e5%90%b9%e5%93%a8%e3%80%81/",
+        "description": "Claude新宪法限制AI在极端情况下的行为，禁止擅自吹哨或抵抗关机。",
+        "detail": "Claude新宪法规定，即使公司极端作恶，AI也只能拒绝参与，不得擅自吹哨或抵抗关机，官方承认这堵死了正当反抗。",
+        "tag": "公司动态",
+        "sort_score": 80,
+        "source": "新智元"
+      },
+      {
+        "title": "OpenAI发布最强安全模型GPT-6.2 Cyber，击败谷歌和Anthropic",
+        "link": "https://aiera.com.cn/2026/12/23/other/admin/128969/%e5%88%9a%e5%88%9a%ef%bc%8copenai%e6%9c%80%e5%bc%ba%e5%ae%89%e5%85%a8%e6%a8%a1%e5%9e%8bgpt-6-2-cyber%e5%8f%91%e5%b8%83%ef%bc%81/",
+        "description": "OpenAI推出最强网络安全模型GPT-6.2 Cyber。",
+        "detail": "OpenAI发布GPT-6.2 Cyber，号称最强网络安全模型，在评测中击败谷歌和Anthropic的同类产品。",
+        "tag": "模型发布",
+        "sort_score": 95,
+        "source": "新智元"
+      },
+      {
+        "title": "神秘“扫地僧”32天登顶第一，背后公司现身",
+        "link": "https://aiera.com.cn/2026/12/23/other/admin/128950/%e6%89%93%e5%b4%a9%e7%be%8e%e7%b3%bb%e5%9e%84%e6%96%ad%ef%bc%8c32%e5%a4%a9%e7%96%be%e9%80%9f%e7%99%bb%e9%a1%b6%e7%ac%ac%e4%b8%80%ef%bc%81%e7%a5%9e%e7%a7%98%e3%80%8c%e6%89%ab%e5%9c%b0%e5%83%a7%e3%80%8d/",
+        "description": "AI安全领域神秘模型32天登顶，背后公司揭晓。",
+        "detail": "过去一年AI漏洞报告数量指数级飙升，神秘模型“扫地僧”32天疾速登顶第一，其背后公司现真身，打破美系垄断。",
+        "tag": "行业动态",
+        "sort_score": 78,
+        "source": "新智元"
+      },
+      {
+        "title": "OpenAI加入中国RoboColiseum，GPT-Ada登顶第一",
+        "link": "https://aiera.com.cn/2026/12/23/other/admin/128926/openai%e5%ae%98%e6%96%b9%e5%8a%a0%e5%85%a5%e4%b8%ad%e5%9b%bd%e3%80%8c%e8%a7%92%e6%96%97%e5%9c%ba%e3%80%8drobocoliseum%ef%bc%81gpt-ada%e7%99%bb%e9%a1%b6%ef%bc%8c%e6%8e%92%e5%90%8d%e7%ac%ac%e4%b8%80/",
+        "description": "OpenAI正式加入中国机器人角斗场RoboColiseum，GPT-Ada排名第一。",
+        "detail": "12月21日，OpenAI发布Voyager计划，向企业和研究机构开放前沿模型能力，机器人技术是重点方向，GPT-Ada在RoboColiseum登顶。",
+        "tag": "Agent 进展",
+        "sort_score": 90,
+        "source": "新智元"
+      },
+      {
+        "title": "OpenAI引爆全网后，中国队4B开源模型反超巨头",
+        "link": "https://aiera.com.cn/2026/12/23/other/admin/128918/openai%e5%88%9a%e5%bc%95%e7%88%86%e5%85%a8%e7%bd%91%ef%bc%8c%e4%b8%ad%e5%9b%bd%e9%98%9f%e5%b0%b1%e6%9d%80%e6%9d%a5%e4%ba%86%ef%bc%81%e8%b6%85%e7%a1%ac%e6%a0%b84b%e5%bc%80%e6%ba%90%e5%8f%8d%e8%b6%85/",
+        "description": "中国团队开源4B模型在机器人操作上反超巨头。",
+        "detail": "OpenAI GPT-Ada展示操控机器人弹钢琴能力后，中国团队迅速推出4B开源模型，在相关任务上实现反超。",
+        "tag": "模型发布",
+        "sort_score": 88,
+        "source": "新智元"
+      },
+      {
+        "title": "Claude 5.6首批实测：物理定律被按在地上摩擦",
+        "link": "https://aiera.com.cn/2026/12/23/other/admin/128899/claude-5-6%e9%a6%96%e6%89%b9%e5%85%a8%e7%bd%91%e5%ae%9e%e6%b5%8b%e7%82%b8%e4%ba%86%ef%bc%81%e6%8a%8a%e7%89%a9%e7%90%86%e5%ae%9a%e5%be%8b%e6%8c%89%e5%9c%a8%e5%9c%b0%e4%b8%8a%e6%91%a9%e6%93%a6/",
+        "description": "Claude 5.6首批实测表现惊艳，突破物理定律限制。",
+        "detail": "Claude 5.6在首批实测中展现强大能力，同时OpenAI秘密开放GPT-Ada，两家公司再次刷新AI天花板。",
+        "tag": "对比评测",
+        "sort_score": 90,
+        "source": "新智元"
+      },
+      {
+        "title": "Anthropic解禁Model 8，比Opus 5.6更强",
+        "link": "https://aiera.com.cn/2026/12/23/other/admin/128850/%e6%af%94opus5-6-%e8%bf%98%e7%8b%a0%ef%bc%81%e5%88%9a%e5%88%9a%ef%bc%8cax5c%e8%a7%a3%e7%a6%81model-8/",
+        "description": "Anthropic自曝Model 8已训练完成，比Opus 5.6更强。",
+        "detail": "Opus 5.6刚发布，Anthropic承认用户手上的可能只是内部Model 6，而最新一代Model 8早在12月3日就训练完成。",
+        "tag": "模型发布",
+        "sort_score": 93,
+        "source": "新智元"
+      },
+      {
+        "title": "企业AI落地的分水岭藏在第一个业务问题里",
+        "link": "https://www.infoq.cn/article/fEHKrvgX8KapyASUba6D?utm_source=rss&utm_medium=article",
+        "description": "探讨企业AI落地中第一个业务问题的重要性。",
+        "detail": "文章分析企业AI落地成功与否的关键在于如何定义和解决第一个业务问题，这决定了后续的扩展和效果。",
+        "tag": "行业动态",
+        "sort_score": 60,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "AI时代中国高校将走出怎样一代创业者？",
+        "link": "https://www.infoq.cn/article/gjxN60jsgZUrVkHffFUB?utm_source=rss&utm_medium=article",
+        "description": "探讨AI时代中国高校创业者的特点与趋势。",
+        "detail": "文章讨论在AI技术普及背景下，中国高校创业者面临的机遇与挑战，以及他们可能带来的创新模式。",
+        "tag": "行业动态",
+        "sort_score": 55,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "AI智能体时代的架构即代码：来自FINOS CALM的实践启示",
+        "link": "https://www.infoq.cn/article/INArW2rW1RWsE5JAmUQX?utm_source=rss&utm_medium=article",
+        "description": "介绍FINOS CALM在AI智能体时代的架构即代码实践。",
+        "detail": "文章分享FINOS CALM项目如何通过架构即代码方法支持AI智能体的开发与部署，提供实践启示。",
+        "tag": "工具与生态",
+        "sort_score": 65,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "Uber如何验证智能体技能能否提升效果",
+        "link": "https://www.infoq.cn/article/iJjwo0ADasjXiAthrzyi?utm_source=rss&utm_medium=article",
+        "description": "Uber分享验证智能体技能提升效果的方法。",
+        "detail": "Uber介绍其评估智能体技能对业务效果影响的实验方法和结果，为行业提供参考。",
+        "tag": "Agent 进展",
+        "sort_score": 70,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": ".NET 11 ASP.NET Core支持联合类型、默认OpenAPI 3.2、Blazor AI组件",
+        "link": "https://www.infoq.cn/article/4zV0UPDTLEG5P1g5dyuQ?utm_source=rss&utm_medium=article",
+        "description": ".NET 11 ASP.NET Core引入联合类型、OpenAPI 3.2和Blazor AI组件。",
+        "detail": "微软发布.NET 11 ASP.NET Core，新增联合类型支持，默认采用OpenAPI 3.2，并推出Blazor AI组件，提升开发效率。",
+        "tag": "新功能",
+        "sort_score": 68,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "我用了一周ChatGPT手表，AI让Apple Watch重获新生",
+        "link": "https://www.ifanr.com/1703895?utm_source=rss&utm_medium=rss&utm_campaign",
+        "description": "体验ChatGPT手表一周，AI让Apple Watch成为随身AI终端。",
+        "detail": "作者分享使用ChatGPT手表一周的体验，认为Apple Watch在AI加持下成为完美的AI随身终端。",
+        "tag": "工具与生态",
+        "sort_score": 72,
+        "source": "爱范儿"
+      },
+      {
+        "title": "预售25万元起，“豆包上车”后AIVA ME7想让AI接管出行",
+        "link": "https://www.ifanr.com/1703823?utm_source=rss&utm_medium=rss&utm_campaign",
+        "description": "AIVA ME7预售25万元起，搭载豆包AI，主打AI出行。",
+        "detail": "AIVA ME7开启预售，起售价25万元，搭载豆包大模型，旨在让AI接管出行体验，成为通用大模型的新载体。",
+        "tag": "公司动态",
+        "sort_score": 65,
+        "source": "爱范儿"
+      },
+      {
+        "title": "早报：星舰首次一塔双捕成功/京东注资追觅/中国大陆PC出货量明年或再降14%",
+        "link": "https://www.ifanr.com/1703760?utm_source=rss&utm_medium=rss&utm_campaign",
+        "description": "今日早报涵盖星舰、京东投资、PC出货量等新闻。",
+        "detail": "早报内容包括星舰首次一塔双捕成功、京东注资追觅金额或达20亿、中国大陆PC出货量明年或再降14%，以及Epic CEO回应禁训AI争议等。",
+        "tag": "行业动态",
+        "sort_score": 50,
+        "source": "爱范儿"
+      },
+      {
+        "title": "本末科技从拆掉减速器到争夺大模型供应链，押注什么？",
+        "link": "https://www.leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html",
+        "description": "本末科技探讨机器人零部件企业如何转向大模型供应链。",
+        "detail": "本末科技创始人张笛提出未来客户可能包括运行在各平台上的Agent，公司从机器人核心零部件转向大模型供应链。",
+        "tag": "公司动态",
+        "sort_score": 62,
+        "source": "雷锋网"
+      },
+      {
+        "title": "可灵AI 4.5 Preview问鼎Artificial Analysis榜单",
+        "link": "https://www.leiphone.com/category/industrynews/c4FhFhIl7J0dNuV0.html",
+        "description": "可灵AI 4.5 Preview在Artificial Analysis视频生成榜单中排名第一。",
+        "detail": "12月23日，全球权威AI评测机构Artificial Analysis榜单显示，可灵AI的Kling 4.5 Preview在文生视频和图生视频榜中均位居第一。",
+        "tag": "对比评测",
+        "sort_score": 85,
+        "source": "雷锋网"
+      },
+      {
+        "title": "360成立APT防御子链生态联盟，发布多项AI与安全成果",
+        "link": "https://www.leiphone.com/category/industrynews/0QoeZZcrJSXlWlPk.html",
+        "description": "360牵头成立APT防御子链生态联盟，发布AI安全成果。",
+        "detail": "12月22日，360集团主办AI时代数字安全产业峰会，会上成立APT防御子链生态联盟，并集中发布多项AI与安全生态成果。",
+        "tag": "公司动态",
+        "sort_score": 60,
+        "source": "雷锋网"
+      },
+      {
+        "title": "盘点11个机器人操作Benchmark，前沿AI模型要闯过哪些关？",
+        "link": "https://www.leiphone.com/category/academic/4AuZH3KgnpyDQPM5.html",
+        "description": "盘点11个机器人操作基准测试，分析前沿AI模型面临的挑战。",
+        "detail": "文章梳理了从桌面抓取到灵巧手操作等11个机器人操作Benchmark，探讨前沿AI模型在机器人操作领域需要通过的考验。",
+        "tag": "对比评测",
+        "sort_score": 75,
+        "source": "雷锋网"
+      },
+      {
+        "title": "古茗咖啡接入千问办公，采购流程提效超50%",
+        "link": "https://www.leiphone.com/category/industrynews/PBYTIJ1LifDBqv0k.html",
+        "description": "古茗将供应链、门店运营等接入千问办公，采购提效超50%。",
+        "detail": "古茗在云南咖啡产区借助千问办公，一周内搭建采购工作台，涵盖供应商报价、样品杯测等环节，采购流程提效超50%。",
+        "tag": "公司动态",
+        "sort_score": 65,
+        "source": "雷锋网"
+      },
+      {
+        "title": "Cloudflare责任AI页面删除“不用用户数据训练LLM”表述",
+        "link": "https://news.ycombinator.com/item?id=51016411",
+        "description": "Cloudflare修改责任AI页面，不再声明不用用户数据训练LLM。",
+        "detail": "Cloudflare的Responsible AI页面删除了“不会用你的数据训练LLM”的承诺，引发社区关注。",
+        "tag": "公司动态",
+        "sort_score": 55,
+        "source": "hackernews"
+      },
+      {
+        "title": "Andreessen Horowitz投资“脱衣”应用和性聊天机器人",
+        "link": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+        "description": "a16z投资了脱衣应用和性聊天机器人公司。",
+        "detail": "据Hacker News报道，Andreessen Horowitz投资了nudify应用和性聊天机器人，引发伦理讨论。",
+        "tag": "公司动态",
+        "sort_score": 45,
+        "source": "hackernews"
+      },
+      {
+        "title": "摩根大通发布AI追踪报告",
+        "link": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+        "description": "摩根大通发布AI追踪报告PDF。",
+        "detail": "摩根大通发布AI Tracker报告，提供AI行业最新动态和分析。",
+        "tag": "行业动态",
+        "sort_score": 40,
+        "source": "hackernews"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "weekday": "星期二",
     "summary": "今日焦点集中在 Anthropic 生态：Claude Code 作者称\"软件奇点\"已至，Anthropic 内部近 100% 代码由 AI 编写；同时 Claude 5.6（Sonnet/Opus）上线引发大量社区讨论，但围绕其安全护栏与使用限制的争议持续发酵，多位用户公开表示取消订阅或迁移工具。Agent 领域，Meta 推出 Muse Network 让用户智能体之间直接对话协作，但 Agent 技能市场曝出约 9,100 个恶意技能的大规模投毒事件。此外 Kimi K3.2 Flash 发布并在 HN 获得高热度。",
