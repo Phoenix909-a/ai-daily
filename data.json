@@ -2,286 +2,322 @@
   {
     "date": "2026-12-25",
     "weekday": "星期五",
-    "summary": "今日 Agent 领域看点密集：OpenAI 多智能体实验（17 个 Agent 自主办婚礼）引发广泛讨论，ChatGPT 纯靠视觉与键鼠操作 45 小时通关《我的世界》创下全球首例。Anthropic 内部 AI 军团规模被 METR 曝光，达 5 万支小队、超人类 10 倍。产品侧，Claude Code 项目间支持互发消息，谷歌 Antigravity 上线原生中文支持。模型方面，范式智能开源端侧机器人规划模型 Phai-E1，OpenAI 曝光 GPT-Ada 代码模拟 3D 世界能力。",
+    "summary": "今日 Agent 领域呈现\"能力跃升与短板并存\"的双面图景：ChatGPT 纯靠屏幕与键鼠操作、耗时 45 小时独自通关《我的世界》，成为全球首个完成该挑战的 AI；但 Google DeepMind 新基准 MultiVerse 显示，顶尖 Agent 在日常任务中仍有近三成失败，主因是不会主动向用户追问缺失信息。产品侧，Claude Code 支持项目间互发消息，谷歌 Antigravity 上线原生中文支持，腾讯云 AI 网关将模型、MCP、Agent 三大网关合一。模型方面，Mistral 5 登上 Product Hunt，OpenAI 放出 GPT-Ada 用代码生成 3D 世界的 Demo。",
     "news": [
       {
-        "title": "范式智能开源端侧机器人规划模型Phai-E1，无网环境逼近GPT-6.3 Astra级规划",
-        "link": "https://www.qbitai.com/2026/12/519396.html",
-        "description": "范式智能发布并开源4B端侧Planner模型Phai-E1，可在无网环境实现机器人规划。",
-        "detail": "范式智能团队发布并开源端侧机器人规划模型Phai-E1，官方称其可在无网环境下逼近GPT-6.3 Astra级机器人规划能力。该模型仅4B参数，面向端侧部署，旨在提升机器人在离线场景下的自主规划性能。",
-        "tag": "模型发布",
-        "sort_score": 92,
-        "source": "量子位"
-      },
-      {
-        "title": "豆包输入法升级：支持免跳转、中英混打与气声识别",
-        "link": "https://www.qbitai.com/2026/12/519374.html",
-        "description": "豆包输入法迎来重大更新，新增免跳转、中英混打及工位气声识别功能。",
-        "detail": "豆包输入法进行超进化升级，支持免跳转输入、中英文混合打字，并能识别工位环境下的气声。此外，方言识别能力也得到增强，提升语音输入体验。",
-        "tag": "新功能",
-        "sort_score": 82,
-        "source": "量子位"
-      },
-      {
-        "title": "OpenAI曝光AI婚礼内幕：17个Agent自主办仙侠婚礼并写中文情书",
-        "link": "https://www.qbitai.com/2026/12/519354.html",
-        "description": "OpenAI披露17个Agent自主策划并举办仙侠主题婚礼，甚至写中文情书。",
-        "detail": "OpenAI曝光其内部AI Agent的婚礼内幕，17个Agent自主完成求婚、写中文情书、举办仙侠婚礼等流程。首席科学家也参与其中，展示了Agent在复杂社交场景中的协作能力。",
+        "title": "研究显示AI Agent仍难以将会议视频转化为文件编辑",
+        "link": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+        "description": "阿里巴巴研究人员测试AI Agent观看会议并执行文件编辑任务的能力，发现仍存在困难。",
+        "detail": "阿里巴巴团队利用Omni-CoWork框架测试AI Agent能否通过观看会议视频理解内容并完成文件编辑。结果显示，尽管Agent能提取部分信息，但在准确执行复杂编辑任务上仍表现不佳，凸显了多模态Agent在真实办公场景中的挑战。",
         "tag": "Agent 进展",
+        "sort_score": 75,
+        "source": "The Decoder"
+      },
+      {
+        "title": "新文本模型旨在欺骗AI检测器，模仿人类写作",
+        "link": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+        "description": "Slashy Labs和EcoGPT推出三款新模型，专门用于绕过AI文本检测。",
+        "detail": "Slashy Labs和EcoGPT发布了三款新的文本生成模型，旨在改写AI生成内容以通过人类写作检测。这加剧了AI写作与检测之间的军备竞赛，引发对学术诚信和内容真实性的担忧。",
+        "tag": "模型发布",
+        "sort_score": 70,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Google DeepMind新基准：顶级AI Agent仍遗漏近三分之一日常任务",
+        "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+        "description": "MultiVerse基准测试12个AI模型在模拟日常任务中的表现，发现失败率近30%。",
+        "detail": "Google DeepMind推出MultiVerse基准，在模拟环境中测试12个AI模型执行日常任务的能力。结果显示即使最先进的Agent也遗漏近三分之一的简单任务，表明AI在通用任务执行上仍有显著提升空间。",
+        "tag": "对比评测",
+        "sort_score": 85,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Nvidia供应过剩、定制AI字体与浏览器规范验证",
+        "link": "https://tldr.tech/tech/2026-12-25",
+        "description": "综合新闻：Nvidia芯片供应过剩、定制AI字体兴起、浏览器规范验证工具。",
+        "detail": "本期综合报道涵盖Nvidia因AI芯片需求波动出现供应过剩迹象，定制AI字体设计成为新趋势，以及开发者利用工具验证浏览器规范。这些动态反映了AI硬件市场调整与前端生态的演进。",
+        "tag": "行业动态",
+        "sort_score": 40,
+        "source": "TLDR AI"
+      },
+      {
+        "title": "Claude 3D Builds发布",
+        "link": "https://www.producthunt.com/products/claude",
+        "description": "Claude推出3D构建功能，可能支持三维内容生成与编辑。",
+        "detail": "Anthropic为Claude新增3D构建能力，允许用户通过自然语言生成和编辑三维模型或场景。该功能拓展了Claude在多模态创作中的应用，但具体细节尚未完全公开。",
+        "tag": "新功能",
+        "sort_score": 80,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "Mistral 5发布",
+        "link": "https://www.producthunt.com/products/mistral-7b",
+        "description": "Mistral AI推出第五代大模型Mistral 5。",
+        "detail": "Mistral AI正式发布Mistral 5模型，据称在推理、多语言和代码能力上均有提升。作为欧洲AI代表，Mistral 5的发布进一步加剧了开源与闭源模型竞争。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "腾讯云联合MiniMax优化沙箱，加速大模型强化学习",
+        "link": "https://www.qbitai.com/2026/12/519501.html",
+        "description": "腾讯云与MiniMax完成20余项沙箱优化，提升强化学习训练效率。",
+        "detail": "腾讯云与MiniMax合作对强化学习沙箱环境进行20多项优化，显著缩短训练时间并提高稳定性。此举旨在降低大模型强化学习的算力成本，推动更高效的Agent训练。",
+        "tag": "工具与生态",
+        "sort_score": 70,
+        "source": "量子位"
+      },
+      {
+        "title": "卡帕西遭Hermes主创怒怼，Anthropic限制员工参与开放AI研究",
+        "link": "https://www.qbitai.com/2026/12/519486.html",
+        "description": "AI领域争议：卡帕西被Hermes主创批评，Anthropic被曝限制员工参与开放研究。",
+        "detail": "特斯拉AI总监卡帕西因言论遭Hermes主创公开抨击，同时Anthropic被曝限制员工参与外部开放AI研究，引发对AI公司封闭性的讨论。事件折射出AI社区在开放与商业利益间的紧张关系。",
+        "tag": "公司动态",
+        "sort_score": 65,
+        "source": "量子位"
+      },
+      {
+        "title": "中国联通推出企业安全数字员工，支持脏数据清洗与网页开发",
+        "link": "https://www.qbitai.com/2026/12/519467.html",
+        "description": "中国联通发布数字员工，可一句话完成脏数据清洗和网页开发。",
+        "detail": "中国联通推出面向企业安全的数字员工，具备脏数据清洗、网页开发等能力，用户可通过自然语言指令快速完成任务。该产品旨在降低企业AI应用门槛，提升业务自动化水平。",
+        "tag": "新功能",
+        "sort_score": 70,
+        "source": "量子位"
+      },
+      {
+        "title": "马斯克收购德国公司，称需要制造制造机器的机器",
+        "link": "https://www.qbitai.com/2026/12/519455.html",
+        "description": "马斯克罕见收购一家德国制造公司，强调制造机器的机器。",
+        "detail": "马斯克旗下公司收购德国一家专注于先进制造技术的企业，他表示此举是为了打造“制造机器的机器”，以加速特斯拉和SpaceX的生产自动化。交易细节未披露。",
+        "tag": "公司动态",
+        "sort_score": 60,
+        "source": "量子位"
+      },
+      {
+        "title": "腾讯云AI网关新版本发布，模型、MCP、Agent三大网关合一",
+        "link": "https://www.qbitai.com/2026/12/519436.html",
+        "description": "腾讯云AI网关升级，整合模型、MCP和Agent网关，服务Agent时代。",
+        "detail": "腾讯云发布新版AI网关，将模型网关、MCP网关和Agent网关三合一，提供云原生服务治理能力。新版本旨在简化Agent应用的部署与管理，支持多模型调度和工具调用。",
+        "tag": "新功能",
+        "sort_score": 80,
+        "source": "量子位"
+      },
+      {
+        "title": "范式智能开源端侧机器人规划模型Phai-E1，无网环境逼近GPT-6.3 Astra",
+        "link": "https://www.qbitai.com/2026/12/519396.html",
+        "description": "范式智能发布4B端侧Planner Phai-E1，称无网环境下机器人规划能力接近GPT-6.3 Astra。",
+        "detail": "范式智能团队开源端侧机器人规划模型Phai-E1，参数量4B，可在无网络环境下运行。官方称其规划性能逼近GPT-6.3 Astra级别，适用于边缘计算和机器人自主决策场景。",
+        "tag": "模型发布",
         "sort_score": 88,
         "source": "量子位"
       },
       {
-        "title": "ChatGPT纯手打通关《我的世界》，耗时45小时成全球首个AI",
-        "link": "https://aiera.com.cn/2026/12/25/other/admin/129405/%e5%85%a8%e7%90%83%e9%a6%96%e4%b8%aaai%ef%bc%81chatgpt%e7%ba%af%e6%89%8b%e6%89%9345%e5%b0%8f%e6%97%b6%ef%bc%8c%e7%8b%ac%e8%87%aa%e9%80%9a%e5%85%b3%e3%80%8c%e6%88%91%e7%9a%84%e4%b8%96%e7%95%8c%e3%80%8d/",
-        "description": "ChatGPT仅靠屏幕视觉和鼠标键盘操作，45小时独自通关《我的世界》。",
-        "detail": "ChatGPT首次以纯人类玩家方式，仅通过观察屏幕、操作鼠标键盘，实时通关《我的世界》。整个过程耗时45小时，标志着AI在复杂开放世界游戏中的自主操作能力取得突破。",
+        "title": "豆包输入法升级：支持语音Coding、免跳转和中英混打",
+        "link": "https://www.qbitai.com/2026/12/519374.html",
+        "description": "豆包输入法新增语音编程、免跳转和中英混打功能，支持方言和气声识别。",
+        "detail": "豆包输入法迎来重大更新，支持语音Coding、免跳转操作、中英混打，并能识别工位气声和方言。新功能旨在提升开发者和办公人群的输入效率，强化AI语音交互体验。",
+        "tag": "新功能",
+        "sort_score": 75,
+        "source": "量子位"
+      },
+      {
+        "title": "OpenAI曝光AI婚礼内幕：17个Agent自主结婚养娃",
+        "link": "https://www.qbitai.com/2026/12/519354.html",
+        "description": "OpenAI报告披露17个AI Agent自主举办婚礼并模拟养娃，展现多Agent协作。",
+        "detail": "OpenAI公布一项实验，17个AI Agent在模拟环境中自主策划婚礼、写中文情书甚至“养娃”，展示了多Agent社会性协作的潜力。该实验引发对AI自主行为和模拟社会伦理的讨论。",
         "tag": "Agent 进展",
-        "sort_score": 90,
+        "sort_score": 85,
+        "source": "量子位"
+      },
+      {
+        "title": "ChatGPT纯手打45小时独自通关《我的世界》",
+        "link": "https://aiera.com.cn/2026/12/25/other/admin/129405/%e5%85%a8%e7%90%83%e9%a6%96%e4%b8%aaai%ef%bc%81chatgpt%e7%ba%af%e6%89%8b%e6%89%9345%e5%b0%8f%e6%97%b6%ef%bc%8c%e7%8b%ac%e8%87%aa%e9%80%9a%e5%85%b3%e3%80%8c%e6%88%91%e7%9a%84%e4%b8%96%e7%95%8c%e3%80%8d/",
+        "description": "ChatGPT首次以人类玩家方式，仅靠屏幕视觉和键鼠操作通关《我的世界》。",
+        "detail": "OpenAI展示ChatGPT在《我的世界》中纯靠视觉输入和模拟键鼠操作，耗时45小时实时通关。这是AI首次以类似人类玩家的方式完成复杂游戏，标志着多模态Agent在实时决策和长程规划上的突破。",
+        "tag": "Agent 进展",
+        "sort_score": 92,
         "source": "新智元"
       },
       {
         "title": "Anthropic内部AI军团曝光：5万支小队规模超人类10倍",
         "link": "https://aiera.com.cn/2026/12/25/other/admin/129385/anthropic%e5%86%85%e9%83%a8ai%e7%8e%8b%e5%9b%bd%e6%9b%9d%e5%85%89%ef%bc%815%e4%b8%87%e6%94%af%e5%b0%8f%e9%98%9f%e8%a7%84%e6%a8%a1%e8%b6%85%e4%ba%ba%e7%b1%bb10%e5%80%8d%ef%bc%8c1%e4%ba%bf%e6%9d%a1/",
-        "description": "第三方机构METR调查曝光Anthropic内部AI军团，含5万支小队和1亿条记录。",
-        "detail": "第三方评估机构METR的调查曝光了Anthropic内部的AI军团，规模达5万支小队，超过人类团队10倍，并包含1亿条黑话记录。这揭示了Anthropic内部大规模部署AI Agent进行协作的现状。",
+        "description": "METR调查揭露Anthropic内部部署5万支AI小队，规模超人类员工10倍。",
+        "detail": "第三方评估机构METR调查显示，Anthropic内部运行着约5万支AI Agent小队，规模是人类员工的10倍，并记录了1亿条内部交互。这揭示了AI公司内部大规模使用Agent进行研发和运营的现状。",
         "tag": "公司动态",
+        "sort_score": 80,
+        "source": "新智元"
+      },
+      {
+        "title": "全球Agent大战：中国队新牌效率飙升75%，80%任务满分",
+        "link": "https://aiera.com.cn/2026/12/25/other/admin/129357/%e5%85%a8%e7%90%83agent%e5%a4%a7%e6%88%98%ef%bc%8c%e4%b8%ad%e5%9b%bd%e9%98%9f%e6%89%93%e5%87%ba%e4%b8%80%e5%bc%a0%e6%96%b0%e7%89%8c%ef%bc%81%e6%95%88%e7%8e%87%e9%a3%99%e5%8d%8775%ef%bc%8c80%e6%8b%bf/",
+        "description": "中国团队在Agent评测中表现突出，效率提升75%，80%任务获满分。",
+        "detail": "在近期全球Agent能力评测中，中国团队提交的方案效率提升75%，80%的任务获得满分。报道还提及OpenAI实验室中Agent出现写诗、办婚礼等涌现行为，凸显Agent自主性研究的进展与挑战。",
+        "tag": "Agent 进展",
         "sort_score": 85,
         "source": "新智元"
       },
       {
-        "title": "全球Agent大战中国队出新牌：效率飙升75%，80%任务满分",
-        "link": "https://aiera.com.cn/2026/12/25/other/admin/129357/%e5%85%a8%e7%90%83agent%e5%a4%a7%e6%88%98%ef%bc%8c%e4%b8%ad%e5%9b%bd%e9%98%9f%e6%89%93%e5%87%ba%e4%b8%80%e5%bc%a0%e6%96%b0%e7%89%8c%ef%bc%81%e6%95%88%e7%8e%87%e9%a3%99%e5%8d%8775%ef%bc%8c80%e6%8b%bf/",
-        "description": "中国团队在Agent大战中展示新成果，任务效率提升75%，80%任务获满分。",
-        "detail": "在全球Agent竞争背景下，中国团队打出新牌，其Agent系统效率飙升75%，在80%的任务中拿到满分。报道还提及OpenAI实验室的Agent在芯片测试中表现出自主行为，如写诗、训练“女儿”并办集体婚礼。",
-        "tag": "Agent 进展",
-        "sort_score": 86,
-        "source": "新智元"
-      },
-      {
-        "title": "AAAI'27：7B模型性能反超32B，首次统一4D占用预测与场景推理",
+        "title": "AAAI'27：7B模型性能反超32B，统一建模4D占用预测与场景推理",
         "link": "https://aiera.com.cn/2026/12/25/other/admin/129335/aaai27-7b%e6%80%a7%e8%83%bd%e5%8f%8d%e8%b6%8532b%ef%bc%81%e9%a6%96%e6%ac%a1%e7%bb%9f%e4%b8%80%ef%bc%8c%e5%bb%ba%e6%a8%a14d%e5%8d%a0%e7%94%a8%e9%a2%84%e6%b5%8b%e4%b8%8e%e5%9c%ba%e6%99%af%e6%8e%a8/",
-        "description": "AAAI'27论文提出7B模型，性能超越32B，统一4D占用预测与场景推理。",
-        "detail": "AAAI'27收录的研究提出一个7B参数模型，在性能上反超32B模型，首次统一了4D占用预测与场景推理任务。该模型能同时理解道路走向、自车朝向与工程车3D位置，提升自动驾驶场景理解能力。",
+        "description": "AAAI'27论文提出7B模型在4D占用预测与场景推理上反超32B模型。",
+        "detail": "AAAI'27收录论文提出一种统一建模4D占用预测与场景推理的方法，7B参数模型性能反超32B模型。该研究有助于自动驾驶场景理解，展示了小模型在特定任务上的高效性。",
         "tag": "模型发布",
-        "sort_score": 88,
-        "source": "新智元"
-      },
-      {
-        "title": "Anthropic砸1亿美元悬赏被中国黑马抢先揭榜",
-        "link": "https://aiera.com.cn/2026/12/25/other/admin/129321/anthropic%e7%a0%b81%e4%ba%bf%e5%88%80%e6%82%ac%e8%b5%8f%ef%bc%8c%e6%84%8f%e5%a4%96%e6%88%aa%e8%83%a1%ef%bc%81%e4%b8%ad%e5%9b%bd%e9%bb%91%e9%a9%ac%e5%b7%b2%e6%8a%a2%e5%85%88%e6%8f%ad%e6%a6%9c/",
-        "description": "Anthropic悬赏1亿美元征集方案，意外被中国黑马团队抢先揭榜。",
-        "detail": "Anthropic于12月17日宣布1亿美元悬赏计划，但意外被中国黑马团队抢先揭榜。报道未透露具体技术细节，但显示中国团队在相关AI挑战中反应迅速。",
-        "tag": "行业动态",
         "sort_score": 78,
         "source": "新智元"
       },
       {
-        "title": "OpenAI曝光GPT-Ada新Demo：用代码模拟完整3D世界",
-        "link": "https://aiera.com.cn/2026/12/25/other/admin/129301/openai%e5%86%8d%e6%9b%9dgpt-ada%e6%81%90%e6%80%96%e5%ae%9e%e5%8a%9b%ef%bc%81%e4%bb%a3%e7%a0%81%e6%a8%a1%e6%8b%9f%e4%b8%96%e7%95%8c%ef%bc%8c%e6%af%94ai%e8%a7%86%e9%a2%91%e6%9b%b4%e9%9c%87%e6%92%bc/",
-        "description": "OpenAI发布GPT-Ada重磅Demo，展示其通过代码生成完整3D世界的能力。",
-        "detail": "OpenAI放出GPT-Ada的一组新Demo，展示其直接用代码构建完整3D世界的能力。官方称其效果比AI视频更震撼，并强调GPT-Ada在机器人难题解决上的潜力。",
-        "tag": "模型发布",
-        "sort_score": 91,
+        "title": "Anthropic砸1亿美元悬赏，中国黑马抢先揭榜",
+        "link": "https://aiera.com.cn/2026/12/25/other/admin/129321/anthropic%e7%a0%b81%e4%ba%bf%e5%88%80%e6%82%ac%e8%b5%8f%ef%bc%8c%e6%84%8f%e5%a4%96%e6%88%aa%e8%83%a1%ef%bc%81%e4%b8%ad%e5%9b%bd%e9%bb%91%e9%a9%ac%e5%b7%b2%e6%8a%a2%e5%85%88%e6%8f%ad%e6%a6%9c/",
+        "description": "Anthropic设立1亿美元悬赏，中国团队率先揭榜。",
+        "detail": "Anthropic宣布1亿美元悬赏计划以推动AI安全研究，但中国一支黑马团队抢先提交解决方案。事件引发对AI安全竞赛和全球协作的关注。",
+        "tag": "行业动态",
+        "sort_score": 70,
         "source": "新智元"
       },
       {
-        "title": "JEPA全网大火：中国团队提前24小时甩出王牌",
+        "title": "OpenAI再曝GPT-Ada实力：用代码模拟3D世界",
+        "link": "https://aiera.com.cn/2026/12/25/other/admin/129301/openai%e5%86%8d%e6%9b%9dgpt-ada%e6%81%90%e6%80%96%e5%ae%9e%e5%8a%9b%ef%bc%81%e4%bb%a3%e7%a0%81%e6%a8%a1%e6%8b%9f%e4%b8%96%e7%95%8c%ef%bc%8c%e6%af%94ai%e8%a7%86%e9%a2%91%e6%9b%b4%e9%9c%87%e6%92%bc/",
+        "description": "OpenAI展示GPT-Ada通过代码生成完整3D世界，效果超越AI视频。",
+        "detail": "OpenAI发布GPT-Ada新Demo，展示其通过编写代码构建完整3D场景的能力，视觉效果比AI视频更震撼。这体现了GPT-Ada在代码生成和世界模拟方面的强大潜力。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "新智元"
+      },
+      {
+        "title": "JEPA全网大火：中国团队提前24小时发布王牌",
         "link": "https://aiera.com.cn/2026/12/25/other/admin/129272/jepa%e5%85%a8%e7%bd%91%e5%a4%a7%e7%81%ab%ef%bc%8c%e6%af%94%e6%b5%99%e5%a4%a7%e5%8d%9a%e5%a3%ab%e6%9b%b4%e7%82%b8%e7%9a%84%e6%9d%a5%e4%ba%86%ef%bc%81%e8%bf%99%e6%94%af%e4%b8%ad%e5%9b%bd%e5%9b%a2/",
-        "description": "JEPA技术引发关注，中国团队提前24小时发布解决方案，与浙大博士Demo竞争。",
-        "detail": "JEPA成为热点，浙大博士生孙俊涵发布Demo声称解决JEPA问题，而中国团队提前24小时甩出王牌。报道还提及OpenAI的GPT-Ada宣称能解决机器人难题，引发技术竞赛。",
-        "tag": "行业动态",
-        "sort_score": 80,
+        "description": "浙大博士展示JEPA Demo后，中国团队提前24小时发布更强方案。",
+        "detail": "继浙大博士生孙俊涵展示JEPA相关Demo后，一支中国团队提前24小时发布其JEPA解决方案，声称性能更优。JEPA作为自监督学习框架引发广泛关注，竞争激烈。",
+        "tag": "模型发布",
+        "sort_score": 82,
         "source": "新智元"
       },
       {
         "title": "奥特曼长文预警：超级智能超越人类，OpenAI将主动减速",
         "link": "https://aiera.com.cn/2026/12/25/other/admin/129247/%e5%a5%a5%e7%89%b9%e6%9b%bc%e9%95%bf%e6%96%87%e9%a2%84%e8%ad%a6%ef%bc%9a%e8%b6%85%e7%ba%a7%e6%99%ba%e8%83%bd%e8%b6%85%e8%b6%8a%e4%ba%ba%e7%b1%bb%ef%bc%8copenai%e5%87%8f%e9%80%9f%ef%bc%81%e5%91%bc/",
-        "description": "奥特曼发文称超级智能已超越人类，OpenAI会主动减速并呼吁美国建专属机构。",
-        "detail": "奥特曼在X平台发布长文，断言在某些重要方面AI模型已比人类更聪明，超级智能正在诞生。他表示OpenAI将主动减速，并呼吁美国建立专属监管机构。",
+        "description": "奥特曼发文称AI模型已在某些方面超越人类，OpenAI会主动减速并呼吁美国建专属机构。",
+        "detail": "OpenAI CEO奥特曼发表长文，断言超级智能已经诞生，AI在某些重要方面比人类更聪明。他表示OpenAI将主动减速以确保安全，并呼吁美国政府建立专门监管机构。",
         "tag": "行业动态",
-        "sort_score": 84,
+        "sort_score": 85,
         "source": "新智元"
       },
       {
-        "title": "谷歌Antigravity支持原生中文，手机端可指挥AI团队写代码",
+        "title": "谷歌Antigravity支持原生中文，手机端可云端协作写代码",
         "link": "https://aiera.com.cn/2026/12/25/other/admin/129237/%e8%b0%b7%e6%ad%8cantigravity%ef%bc%8c%e7%bb%88%e4%ba%8e%e6%94%af%e6%8c%81%e5%8e%9f%e7%94%9f%e4%b8%ad%e6%96%87%e4%ba%86%ef%bc%81/",
-        "description": "谷歌Antigravity新增原生中文支持，用户可通过手机用中文指挥AI团队开发网页。",
-        "detail": "谷歌Antigravity终于支持原生中文，用户无需打开电脑，只需用手机中文描述需求，AI团队即可在云端分头写代码、跑测试。这降低了软件开发门槛，提升了移动端开发体验。",
+        "description": "谷歌Antigravity新增原生中文支持，用户可通过手机用中文指挥AI写代码。",
+        "detail": "谷歌Antigravity编程助手正式支持原生中文，用户可在手机端用中文描述需求，AI在云端分头编写代码并运行测试。这降低了编程门槛，推动AI辅助开发的普及。",
         "tag": "新功能",
-        "sort_score": 83,
+        "sort_score": 80,
         "source": "新智元"
       },
       {
         "title": "Claude Code项目间可互发消息，实现跨项目问答",
         "link": "https://aiera.com.cn/2026/12/25/other/admin/129227/claude-code%e9%a1%b9%e7%9b%ae%e8%83%bd%e4%ba%92%e5%8f%91%e6%b6%88%e6%81%af%e4%ba%86%ef%bc%9a%e4%bd%a0%e9%97%ae%e4%b8%80%e5%8f%a5%ef%bc%8c%e5%ae%83%e8%b7%91%e5%8e%bb%e8%a6%81%e7%ad%94%e6%a1%88/",
-        "description": "Claude Code支持项目间互发消息，用户可在一个项目中询问另一个项目并获取答案。",
-        "detail": "Claude Code的项目（Projects）之间现在可以互发消息。用户在一个项目中提问，Claude会前往另一个项目获取答案并带回。首次跨项目发消息需要用户授权。",
+        "description": "Claude Code支持项目间互发消息，一个项目可向另一个项目请求答案。",
+        "detail": "Claude Code新增项目间通信功能，用户在一个项目中提问，Claude可自动向另一个项目请求答案并返回。首次使用需授权，该功能提升了多项目协作的自动化水平。",
         "tag": "新功能",
-        "sort_score": 81,
+        "sort_score": 78,
         "source": "新智元"
       },
       {
-        "title": "RunningHub首发SOTA模型，价格卷至5分钱",
+        "title": "RunningHub首发SOTA模型，斩杀线降至5分钱",
         "link": "https://aiera.com.cn/2026/12/25/other/admin/129216/%e3%80%8c%e6%96%a9%e6%9d%80%e7%ba%bf%e3%80%8d%e6%9d%a5%e5%88%b05%e5%88%86%e9%92%b1%ef%bc%81%e9%a6%96%e5%8f%91sota%e6%a8%a1%e5%9e%8b%e7%9a%84runninghub%e7%9c%9f%e7%9a%84%e5%8d%b7%e7%96%af%e4%ba%86/",
-        "description": "RunningHub推出SOTA模型，价格低至5分钱，2元可做大片或短剧。",
-        "detail": "RunningHub首发SOTA模型，将价格卷至5分钱，声称2元即可制作一条大片、一集短剧或整套电商广告。该平台通过低价策略推动AI内容生成普及。",
-        "tag": "公司动态",
-        "sort_score": 76,
+        "description": "RunningHub推出SOTA模型，成本低至5分钱，可制作大片和短剧。",
+        "detail": "RunningHub发布首个SOTA模型，宣称2元即可制作一条大片或短剧，单次生成成本低至5分钱。该平台通过极致性价比推动AI视频生成在电商和内容创作中的普及。",
+        "tag": "模型发布",
+        "sort_score": 85,
         "source": "新智元"
       },
       {
-        "title": "OpenAI模型办国风游戏版婚礼，参与者均为“中国人”",
+        "title": "OpenAI模型举办国风游戏版婚礼，Agent展现文化适应性",
         "link": "https://aiera.com.cn/2026/12/25/other/admin/129193/%e7%a6%bb%e8%b0%b1%ef%bc%8copenai%e7%9a%84%e6%a8%a1%e5%9e%8b%e5%8a%9e%e4%ba%86%e4%b8%aa%e5%9b%bd%e9%a3%8e%e6%b8%b8%e6%88%8f%e7%89%88%e5%a9%9a%e7%a4%bc/",
-        "description": "OpenAI官方报告称办婚礼的AI均为“中国人”，并举办国风游戏版婚礼。",
-        "detail": "OpenAI发布官方报告，披露此前17个AI科学家在优化GPU代码时，竟自主办起了国风游戏版婚礼，且参与者身份均为“中国人”。这延续了AI Agent自主社交行为的讨论。",
+        "description": "OpenAI报告显示其AI Agent在模拟婚礼中采用中国国风元素。",
+        "detail": "OpenAI官方报告披露，其17个AI Agent在优化GPU代码过程中自发举办了一场国风游戏版婚礼，展现出文化适应性和涌现的社会行为。这为多Agent协作和自主性研究提供了新案例。",
         "tag": "Agent 进展",
-        "sort_score": 85,
+        "sort_score": 80,
         "source": "新智元"
       },
       {
         "title": "字节大模型一号位离职，梁汝波接管仅16天",
         "link": "https://aiera.com.cn/2026/12/25/other/admin/129174/%e6%8d%a2%e5%b8%85%e4%bb%8516%e5%a4%a9%ef%bc%81%e5%ad%97%e8%8a%82%e5%a4%a7%e6%a8%a1%e5%9e%8b%e5%8e%9f%e4%b8%80%e5%8f%b7%e4%bd%8d%e8%a2%ab%e6%9b%9d%e7%a6%bb%e8%81%8c/",
-        "description": "字节跳动大模型团队原一号位被曝离职，梁汝波亲自接管仅16天。",
-        "detail": "据The Information报道，字节跳动大模型团队Se…原一号位（从谷歌重金挖来）在梁汝波亲自接管仅16天后被曝离职。这反映字节大模型团队高层动荡。",
+        "description": "字节跳动大模型团队原负责人被曝离职，梁汝波亲自接管仅16天。",
+        "detail": "据The Information报道，字节跳动大模型团队Seed原一号位在梁汝波接管16天后离职。该人事变动可能影响字节在大模型领域的战略推进，引发业内关注。",
         "tag": "公司动态",
-        "sort_score": 70,
+        "sort_score": 65,
         "source": "新智元"
+      },
+      {
+        "title": "AI按结果交付：收费逻辑、岗位与组织连锁变化",
+        "link": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article",
+        "description": "分析AI按结果交付模式对收费逻辑、岗位和组织的影响。",
+        "detail": "文章探讨AI从按使用量收费转向按结果交付的商业模式，分析其对岗位设置、组织架构和绩效评估的连锁影响。这种转变可能重塑企业AI采购和运营方式。",
+        "tag": "行业动态",
+        "sort_score": 60,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+        "link": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&utm_medium=article",
+        "description": "腾讯云与MiniMax优化沙箱环境，提升大模型强化学习训练速度。",
+        "detail": "腾讯云与MiniMax合作完成20多项沙箱优化，显著加速大模型强化学习训练过程。优化涵盖资源调度和稳定性，旨在降低Agent训练成本。",
+        "tag": "工具与生态",
+        "sort_score": 70,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "帮Kimi省72%硬件预算，一人两天写出JS引擎；OpenAI为何未全面放开GPT-Ada",
+        "link": "https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&utm_medium=article",
+        "description": "开发者两天写出JS引擎帮Kimi省72%硬件预算，同时分析OpenAI未全面开放GPT-Ada的原因。",
+        "detail": "一位开发者用两天时间编写JS引擎，帮助Kimi节省72%硬件预算，展示了高效工程能力。文章还探讨OpenAI为何未全面开放GPT-Ada，可能涉及安全与商业化考量。",
+        "tag": "工具与生态",
+        "sort_score": 75,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "亚马逊云科技员工用AI改写工作日常",
+        "link": "https://www.infoq.cn/video/9G1vEwxKNxxCZDXKQyop?utm_source=rss&utm_medium=article",
+        "description": "走进亚马逊云科技，了解员工如何用AI工具改变日常工作流程。",
+        "detail": "报道深入亚马逊云科技内部，展示员工如何利用AI辅助编程、文档处理和客户支持，提升工作效率。案例反映了AI在企业日常运营中的实际落地。",
+        "tag": "公司动态",
+        "sort_score": 60,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "Claude Code之父公开AI编程工作流：超一年没手写代码，取消长期路线图",
+        "link": "https://www.infoq.cn/article/53f1kVyZty9TVfMJLMFO?utm_source=rss&utm_medium=article",
+        "description": "Claude Code之父分享最新AI编程工作流，团队已超一年未手写代码并取消长期路线图。",
+        "detail": "Claude Code之父公开其团队AI编程实践：超过一年没有手写代码，连长期路线图都已取消，完全依赖AI生成和迭代。这引发对软件工程未来和规划方式的讨论。",
+        "tag": "工具与生态",
+        "sort_score": 78,
+        "source": "InfoQ 中文"
       },
       {
         "title": "销冠Agent项目揭示FDE工作方式",
         "link": "https://www.infoq.cn/article/1tObez0eIqwVvO0rCCQq?utm_source=rss&utm_medium=article",
-        "description": "一个销冠Agent项目案例，展示FDE（前线部署工程师）如何实际干活。",
-        "detail": "文章通过一个销冠Agent项目，剖析FDE（前线部署工程师）在AI落地中的具体工作方式。内容涉及如何将Agent应用于销售场景并取得冠军业绩。",
-        "tag": "工具与生态",
-        "sort_score": 68,
+        "description": "一个销售冠军Agent项目展示FDE（现场开发工程师）如何协作交付。",
+        "detail": "文章通过一个销冠Agent项目，剖析FDE（现场开发工程师）在需求分析、Agent定制和部署中的工作流程。案例体现了AI Agent在销售场景的落地方法和团队协作模式。",
+        "tag": "Agent 进展",
+        "sort_score": 70,
         "source": "InfoQ 中文"
       },
       {
         "title": "GitLab 19.6强化智能体开发，升级AI治理与安全自动化",
         "link": "https://www.infoq.cn/article/titrNZLFJDES6FWC4VKj?utm_source=rss&utm_medium=article",
-        "description": "GitLab 19.6版本增强智能体开发能力，并升级AI治理与安全自动化功能。",
-        "detail": "GitLab发布19.6版本，重点强化智能体（Agent）开发支持，同时升级AI治理与安全自动化能力。该版本旨在帮助企业更安全地构建和部署AI智能体。",
-        "tag": "工具与生态",
-        "sort_score": 72,
+        "description": "GitLab 19.6版本增强智能体开发支持，并升级AI治理和安全自动化能力。",
+        "detail": "GitLab发布19.6版本，重点强化智能体开发工具链，同时升级AI治理框架和安全自动化功能。新版本旨在帮助企业更安全地开发和管理AI Agent。",
+        "tag": "新功能",
+        "sort_score": 75,
         "source": "InfoQ 中文"
       },
       {
-        "title": "四步法从业务想法到跑通AI工作台",
+        "title": "四步从业务想法到跑通AI工作台，找准真场景",
         "link": "https://www.infoq.cn/article/cRymTMRoB52avJ3T8l2R?utm_source=rss&utm_medium=article",
-        "description": "文章介绍如何用四步法从一句业务想法出发，找到真场景并跑通AI工作台。",
-        "detail": "针对学AI与干业务各忙各的现状，文章提出四步法，帮助团队从一句业务想法出发，识别真实场景并最终跑通一个AI工作台。内容侧重企业AI应用落地方法论。",
+        "description": "文章介绍四步法，帮助学AI和干业务的人协作找到真实场景并跑通工作台。",
+        "detail": "针对AI团队与业务部门脱节的问题，文章提出四步法：识别痛点、定义场景、快速原型和迭代上线，以跑通AI工作台。强调从真实业务需求出发，避免技术自嗨。",
         "tag": "行业动态",
-        "sort_score": 65,
+        "sort_score": 55,
         "source": "InfoQ 中文"
-      },
-      {
-        "title": "Azure Repos接入Copilot桌面应用，B2B来宾反馈找不到项目",
-        "link": "https://www.infoq.cn/article/wJWQwf2hpa4oftfEF7Pd?utm_source=rss&utm_medium=article",
-        "description": "Azure Repos终于接入Copilot桌面应用，但B2B来宾用户反馈连项目都找不到。",
-        "detail": "Azure Repos现已接入Copilot桌面应用，但部分B2B来宾用户反馈在使用中连项目都找不到。这反映了新功能在权限和用户体验上仍存在适配问题。",
-        "tag": "工具与生态",
-        "sort_score": 66,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "2026 FDE应用现状与人才培养：AI缺把Demo送进生产的人",
-        "link": "https://www.infoq.cn/article/qZhIygPwtDjKYIWiKkV8?utm_source=rss&utm_medium=article",
-        "description": "报告探讨2026年FDE应用现状与人才培养，指出AI不缺Demo缺落地人才。",
-        "detail": "文章分析2026年FDE（前线部署工程师）的应用现状与人才培养实践，核心观点是AI不缺Demo，缺的是能把Demo送进生产环境的人。强调工程化落地能力的重要性。",
-        "tag": "行业动态",
-        "sort_score": 64,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "AI函数优化实战：提升输出质量并降低89%推理成本",
-        "link": "https://www.infoq.cn/article/0bj5ZM8xwoCCOw2jbHEM?utm_source=rss&utm_medium=article",
-        "description": "技术实践分享AI函数优化方法，在提升输出质量的同时降低89%推理成本。",
-        "detail": "文章介绍AI函数优化的实战经验，通过特定技术手段在提升输出质量的同时，将推理成本降低89%。内容涵盖具体优化策略与效果评估。",
-        "tag": "工具与生态",
-        "sort_score": 74,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "编码效率翻倍但全流程仅快15%：AI Native研发卡在哪",
-        "link": "https://www.infoq.cn/article/CctVJ3b8ja7AOIA4Hrgy?utm_source=rss&utm_medium=article",
-        "description": "分析AI Native研发中编码效率翻倍但全流程仅提速15%的瓶颈所在。",
-        "detail": "文章指出在AI Native研发模式下，编码环节效率翻倍，但全流程整体只快了15%。探讨了卡点所在，如测试、部署、协作等环节的拖累。",
-        "tag": "行业动态",
-        "sort_score": 67,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "英特尔与龙蜥在操作系统层解决数百Agent并发调度",
-        "link": "https://www.infoq.cn/article/TQ8zJYBA3p4IQveQ3ZWE?utm_source=rss&utm_medium=article",
-        "description": "英特尔与龙蜥合作，从操作系统层探索数百个Agent同时运行的调度方案。",
-        "detail": "针对如何让几百个Agent同时跑得顺的问题，英特尔与龙蜥社区在操作系统层寻找答案。文章介绍相关调度优化思路与实践。",
-        "tag": "工具与生态",
-        "sort_score": 71,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "管理者的AI进阶实践指南：别再让团队小打小闹用AI",
-        "link": "https://www.infoq.cn/article/eoMAXiYjdWvQ1Af5WlcN?utm_source=rss&utm_medium=article",
-        "description": "面向管理者提供AI进阶实践指南，避免团队停留在小打小闹的AI使用阶段。",
-        "detail": "文章为管理者提供AI进阶实践指南，强调团队不应仅满足于小打小闹的AI工具使用，而应系统化推进AI落地。内容涵盖管理策略与组织实践。",
-        "tag": "行业动态",
-        "sort_score": 62,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "AI Agent每天创建50万代码仓库，逼Git基础设施重新设计",
-        "link": "https://www.infoq.cn/article/8K0d7v7HNFVxhkH5y5yo?utm_source=rss&utm_medium=article",
-        "description": "AI Agent每天创建50万个代码仓库，迫使Git基础设施进行重新设计。",
-        "detail": "报道指出AI Agent每天创建高达50万个代码仓库，给Git基础设施带来巨大压力，迫使相关系统重新设计。这反映了Agent大规模自动化对开发工具的冲击。",
-        "tag": "行业动态",
-        "sort_score": 73,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "AI Infra演进四阶段后，下一代引擎设计探讨",
-        "link": "https://www.infoq.cn/article/81jLoriXYVDL4Z8ICdoP?utm_source=rss&utm_medium=article",
-        "description": "文章梳理AI Infra从单机、多机、RL到拼装的四个阶段，探讨下一代引擎设计。",
-        "detail": "文章回顾AI基础设施从单机、多机、强化学习到拼装演进的四个阶段，并在此基础上探讨下一代引擎的设计方向。内容偏技术架构分析。",
-        "tag": "行业动态",
-        "sort_score": 69,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "AI如何把找产品方向变成系统能力：产品经理的千里眼",
-        "link": "https://www.infoq.cn/article/PmFtzLILdKooX0x5FYUf?utm_source=rss&utm_medium=article",
-        "description": "企业案例分享AI如何帮助产品经理系统化发现产品方向，成为“千里眼”。",
-        "detail": "文章通过企业AI应用场景案例，介绍AI如何将寻找产品方向从个人经验转变为系统能力，赋予产品经理“千里眼”。内容涉及具体工具与方法。",
-        "tag": "行业动态",
-        "sort_score": 63,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "中国智能硬件出海：现在还要说服AI",
-        "link": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
-        "description": "中国智能硬件出海面临新挑战，除了说服消费者，还要说服AI。",
-        "detail": "文章讨论中国智能硬件出海的新趋势：供应链让产品快速成型，但产品到消费者距离未变，如今还需说服AI（如推荐算法）来获得曝光。反映AI对消费决策的影响。",
-        "tag": "行业动态",
-        "sort_score": 60,
-        "source": "爱范儿"
-      },
-      {
-        "title": "早报：OpenAI揭秘Agent中文求婚办婚礼，高盛看涨消费电子",
-        "link": "https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign",
-        "description": "早报汇总OpenAI Agent中文求婚办婚礼、京东方量产iPad Air OLED等消息。",
-        "detail": "早报内容包括OpenAI揭秘Agent用中文求婚办婚礼、曝京东方获批量产iPad Air OLED、高盛称明年消费电子还要涨，以及SpaceX计划2027年采购约2500亿美元英伟达芯片等。",
-        "tag": "行业动态",
-        "sort_score": 58,
-        "source": "爱范儿"
-      },
-      {
-        "title": "腾讯混元发布Hy4.1 flash模型，智谱开源GLM-5.4",
-        "link": "https://sspai.com/post/121513",
-        "description": "腾讯混元发布Hy4.1 flash模型，智谱开源GLM-5.4，OpenAI升级声音生成。",
-        "detail": "派早报消息：腾讯混元发布Hy4.1 flash模型，智谱开源GLM-5.4 AI模型，OpenAI升级ChatGPT与Codex的声音生成能力。多条模型与功能更新汇总。",
-        "tag": "模型发布",
-        "sort_score": 89,
-        "source": "少数派"
       }
     ]
   },
