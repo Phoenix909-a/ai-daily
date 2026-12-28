@@ -2,214 +2,322 @@
   {
     "date": "2026-12-28",
     "weekday": "星期一",
-    "summary": "OpenAI 本周密集发力：前沿模型 GPT-Ada 直接操控双臂机器人完成精细任务，实时 Computer Use 方案 Skydive 同步亮相，并向 GitHub 推送 6 篇数学手稿宣称攻克完整强 BSD 猜想。国内团队迅速跟进，发布全球首个实时类脑模型，性能超越 Skydive。Anthropic 方面，Claude 被曝 39 分钟无训练造出满分小模型，但营收增速预计大幅放缓，且一名工程师被指在 Claude Desktop 中植入木马，引发 HN 千点热议。AI 科研诚信问题持续发酵，诺奖得主与 MIT 校长论文相继被 AI 查出疑点。",
+    "summary": "今日焦点集中在 Agent 生态的边界与能力演进：Google 宣布自 2027 年 1 月起限制 AI Agent 访问其广告管理平台，DeepMind 研究指出 AI 在\"团队协作\"上的短板正是人类岗位暂未被取代的原因。产品侧，Claude 推出跨项目消息功能，Google Flow Agent、MiniMax Bunny 等 Agent 产品密集亮相。模型能力方面，OpenAI 宣称用 6 天完整证明 BSD 猜想，全球首个实时类脑模型发布，性能超越 Skydive。社区最热话题是 Anthropic 工程师承认在 Claude Desktop 中植入\"木马\"（HN 1733 分）。",
     "news": [
       {
-        "title": "新加坡国立大学等提出「大睡理论」并发布arXiv论文",
-        "link": "https://aiera.com.cn/2026/12/28/other/admin/129902/%e7%88%86%e7%81%ab%e5%a4%a7%e7%9d%a1%e7%90%86%e8%ae%ba%e5%86%b2%e4%b8%8aarxiv%ef%bc%8c%e7%9d%a14%e4%b8%aa%e6%9c%88%e5%8f%8d%e8%b6%85%e5%8d%b7%e7%8e%8b%ef%bc%81%e6%96%b0%e6%99%ba%e5%85%83%e8%a2%ab/",
-        "description": "新加坡国立大学与新加坡科技设计大学研究者发表36页论文，正式提出「大睡理论」。",
-        "detail": "该论文将网络热议的「大睡理论」学术化，探讨模型训练中长时间休眠对性能的影响。研究显示，经过4个月休眠的模型在部分任务上反超持续训练的「卷王」模型。论文已被新智元报道并写入相关讨论。",
+        "title": "Google 将禁止 AI 代理访问广告管理平台",
+        "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+        "description": "Google 宣布自 2027 年 1 月起，AI 代理和自主浏览器需获许可才能访问其广告管理平台。",
+        "detail": "Google 表示，从 2027 年 1 月开始，AI 代理和自主浏览器在访问其广告管理平台前必须获得 Google 的许可。此举旨在控制自动化工具对广告系统的访问，可能影响依赖 AI 代理进行广告投放和管理的企业。",
+        "tag": "公司动态",
+        "sort_score": 75,
+        "source": "The Decoder"
+      },
+      {
+        "title": "DeepMind 研究：AI 协作能力仍不足，人类工作暂时安全",
+        "link": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+        "description": "DeepMind 研究人员指出，当前 AI 模型擅长单项任务，但协作能力差，人类工作短期内仍安全。",
+        "detail": "DeepMind 的一项理论研究显示，现有 AI 模型在独立任务上表现出色，但在多智能体协作方面仍存在明显短板。研究人员认为，这种协作缺陷意味着人类在需要团队合作的工作中暂时不会被取代。",
         "tag": "行业动态",
         "sort_score": 70,
+        "source": "The Decoder"
+      },
+      {
+        "title": "AI 代理与 AI 辅助同行评审正在标准化科学研究方法",
+        "link": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+        "description": "AI 代理正在影响科学家选择统计方法，AI 辅助同行评审推动统计方法标准化。",
+        "detail": "研究表明，AI 代理正在改变科学家选择统计方法的方式，而 AI 辅助的同行评审则有助于统一各学科的统计标准。这种趋势可能提高科研可重复性，但也引发对 AI 主导方法选择的担忧。",
+        "tag": "行业动态",
+        "sort_score": 65,
+        "source": "The Decoder"
+      },
+      {
+        "title": "特朗普警告：收紧对华芯片出口管制可能引发第三次世界大战",
+        "link": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
+        "description": "特朗普警告称，更严格的美国芯片出口管制可能触发第三次世界大战和台湾冲突。",
+        "detail": "美国前总统特朗普警告说，进一步收紧对华芯片出口管制可能引发第三次世界大战，并可能导致台湾遭受攻击。此番言论凸显了 AI 芯片出口政策的地缘政治敏感性。",
+        "tag": "行业动态",
+        "sort_score": 50,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Nvidia 前沿模型、亚马逊代理交易与软件时代终结",
+        "link": "https://tldr.tech/tech/2026-12-28",
+        "description": "本周 AI 要闻：Nvidia 前沿模型、亚马逊代理交易，以及软件时代终结的讨论。",
+        "detail": "本期新闻汇总涵盖 Nvidia 发布前沿模型、亚马逊达成代理相关交易，以及关于软件时代终结的行业讨论。这些动态反映了 AI 基础设施和代理生态的快速演变。",
+        "tag": "行业动态",
+        "sort_score": 70,
+        "source": "TLDR AI"
+      },
+      {
+        "title": "Claude 推出跨项目消息功能",
+        "link": "https://www.producthunt.com/products/claude",
+        "description": "Claude 新增跨项目消息功能，允许用户在不同项目间传递信息。",
+        "detail": "Claude 上线跨项目消息功能，使用户能够在不同项目之间发送和接收消息。该功能旨在提升多任务工作流的连贯性，减少上下文切换成本。",
+        "tag": "新功能",
+        "sort_score": 80,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "面向代理式商务的世界模型发布",
+        "link": "https://www.producthunt.com/products/gordon-world-model",
+        "description": "新发布的世界模型旨在支持代理式商务场景，提升 AI 代理的决策能力。",
+        "detail": "一款面向代理式商务的世界模型正式发布，旨在帮助 AI 代理在复杂商业环境中进行模拟和决策。该模型可能推动自动化交易和商务代理的发展。",
+        "tag": "模型发布",
+        "sort_score": 85,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "从零开始的 AI 工程指南发布",
+        "link": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+        "description": "一份从零开始构建 AI 工程的指南发布，涵盖核心概念与实践。",
+        "detail": "该指南从零开始介绍 AI 工程的核心概念、工具链和最佳实践，适合开发者系统学习 AI 系统构建。内容涵盖模型部署、数据管道和评估方法等。",
+        "tag": "工具与生态",
+        "sort_score": 70,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "Google 推出 Flow Agent",
+        "link": "https://www.producthunt.com/products/google-flow",
+        "description": "Google 发布 Flow Agent，旨在自动化工作流任务。",
+        "detail": "Google 推出 Flow Agent，这是一个用于自动化工作流的新代理工具。它可能集成 Google 生态，帮助用户自动执行多步骤任务。",
+        "tag": "Agent 进展",
+        "sort_score": 85,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "AI 第二大脑 4.2 版本发布",
+        "link": "https://www.producthunt.com/products/second-brain-cloudflare",
+        "description": "AI 第二大脑工具更新至 4.2 版本，增强知识管理能力。",
+        "detail": "AI 第二大脑 4.2 版本发布，带来知识管理功能的改进。新版本可能优化了信息检索、笔记关联和 AI 辅助总结等能力。",
+        "tag": "新功能",
+        "sort_score": 75,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "谷歌限制 Gemini 数学能力，触碰红线直接拒答",
+        "link": "https://www.qbitai.com/2026/12/519945.html",
+        "description": "谷歌为 Gemini 数学能力设置限制，触碰三条红线将直接拒答。",
+        "detail": "谷歌对 Gemini 的数学能力实施限制，当用户请求触及三条红线时，模型会直接拒绝回答。此举可能涉及安全或滥用防护，引发对模型能力边界的讨论。",
+        "tag": "公司动态",
+        "sort_score": 70,
+        "source": "量子位"
+      },
+      {
+        "title": "openJiuwen JiuwenRouter 拿下模型路由双榜第一",
+        "link": "https://www.qbitai.com/2026/12/519915.html",
+        "description": "openJiuwen 的 JiuwenRouter 在模型路由双榜排名第一，成本节省率最高达 66.5%。",
+        "detail": "openJiuwen 宣布其模型路由产品 JiuwenRouter 在两项模型路由榜单中排名第一。该方案在质量不降的前提下实现显著降本，成本节省率最高达 66.5%。",
+        "tag": "工具与生态",
+        "sort_score": 80,
+        "source": "量子位"
+      },
+      {
+        "title": "MiniMax 公开 AI 管家 Bunny 底层架构",
+        "link": "https://www.qbitai.com/2026/12/519897.html",
+        "description": "MiniMax 披露 AI 管家 Bunny 架构，单窗口可统筹 20 项并行任务。",
+        "detail": "MiniMax 公开了 AI 管家 Bunny 的底层架构，其通过一条可持续数月的主对话，最多同时推进 20 项独立任务。该设计旨在实现长期、多任务的代理管理。",
+        "tag": "Agent 进展",
+        "sort_score": 85,
+        "source": "量子位"
+      },
+      {
+        "title": "360 起底“打金”攻击并发布金融 AI 安全方案",
+        "link": "https://www.qbitai.com/2026/12/519893.html",
+        "description": "360 首次披露“打金”攻击，并推出金融行业专项 AI 安全防护方案。",
+        "detail": "360 首次起底名为“打金”的攻击手法，并发布金融行业专项 AI 安全防护方案。该方案旨在缩短企业发现攻击、判断影响和启动应急处置的时间窗口。",
+        "tag": "公司动态",
+        "sort_score": 65,
+        "source": "量子位"
+      },
+      {
+        "title": "腾讯云发布企业级 Token 治理实践指南",
+        "link": "https://www.qbitai.com/2026/12/519889.html",
+        "description": "腾讯云指南指出 20% 任务消耗 80% Token 预算，探讨按任务算账。",
+        "detail": "腾讯云发布《企业级 Token 治理实践指南》，拆解企业 AI 消耗来源。指南指出 20% 的任务可能吃掉 80% 的 Token 预算，并探讨如何按任务算账以兼顾成本与业务效果。",
+        "tag": "工具与生态",
+        "sort_score": 75,
+        "source": "量子位"
+      },
+      {
+        "title": "OpenAI 连发 8 篇论文，宣称完整证明 BSD 猜想",
+        "link": "https://www.qbitai.com/2026/12/519877.html",
+        "description": "OpenAI 在 6 天内连发 8 篇论文，宣称完整证明 BSD 猜想，解题范围超原版要求。",
+        "detail": "OpenAI 在 6 天内发布 8 篇数学论文，宣称从弱 BSD 推进到强 BSD，完整证明 BSD 猜想。总裁 Greg Brockman 表示此次突破直指千禧年难题之一，解题范围超出原版要求。",
+        "tag": "公司动态",
+        "sort_score": 90,
+        "source": "量子位"
+      },
+      {
+        "title": "云上曲率完成数千万元 Pre-A 轮融资",
+        "link": "https://aiera.com.cn/2026/12/28/other/admin/129913/%e4%ba%91%e4%b8%8a%e6%9b%b2%e7%8e%87%e5%ae%8c%e6%88%90%e6%95%b0%e5%8d%83%e4%b8%87%e5%85%83%e8%9e%8d%e8%b5%84%ef%bc%8c%e5%85%a8%e9%9d%a2%e5%8a%a0%e9%80%9f-voice-ai-%e5%a4%a7%e6%a8%a1%e5%9e%8b%e7%a0%94/",
+        "description": "Voice AI 大模型公司云上曲率完成数千万元 Pre-A 轮融资，加速研发与全球化。",
+        "detail": "北京云上曲率科技有限公司宣布完成数千万元 Pre-A 轮融资，由天程资本管理的海南天程股权投资基金投资。本轮融资将用于加速 Voice AI 大模型研发及全球化商业布局。",
+        "tag": "公司动态",
+        "sort_score": 60,
         "source": "新智元"
       },
       {
-        "title": "诺奖得主David Baker用AI自查论文，又发现3篇存疑",
-        "link": "https://aiera.com.cn/2026/12/28/other/admin/129879/%e8%af%ba%e5%a5%96%e5%be%97%e4%b8%bb%e7%94%a8ai%e8%87%aa%e6%9f%a5200%e5%a4%9a%e7%af%87%e8%ae%ba%e6%96%87%ef%bc%8c%e5%8f%88%e6%8f%aa%e5%87%ba3%e7%af%87%e5%ad%98%e7%96%91%ef%bc%81/",
-        "description": "2024年诺贝尔化学奖得主David Baker使用AI工具自查200多篇论文，新发现3篇存在问题。",
-        "detail": "David Baker在12月12日公开致歉，此前其《Nature》论文被AI揪出错误。此次扩大自查范围后，又发现3篇论文存疑。这凸显AI在科研诚信审查中的应用潜力。",
+        "title": "厘清智能多尺度物理仿真平台引发海外媒体关注",
+        "link": "https://aiera.com.cn/2026/12/28/other/admin/129912/%e6%b5%b7%e5%a4%96%e5%aa%92%e4%bd%93%e7%83%ad%e8%ae%ae%e4%b8%ad%e5%9b%bd%e5%a4%9a%e5%b0%ba%e5%ba%a6%e7%89%a9%e7%90%86%e4%bb%bf%e7%9c%9f%e5%b9%b3%e5%8f%b0%ef%bc%8c%e5%8e%98%e6%b8%85%e6%99%ba%e8%83%bd/",
+        "description": "厘清智能发布 Litchi World 白皮书，海外媒体关注其多尺度物理仿真平台。",
+        "detail": "中国 Physical AI 基础设施公司厘清智能于 12 月 22 日面向全球发布 Litchi World 白皮书，介绍面向机器人训练与评估的多尺度物理仿真平台。该白皮书引发海外媒体热议。",
         "tag": "行业动态",
         "sort_score": 65,
         "source": "新智元"
       },
       {
-        "title": "MIT校长论文被质疑造假，AI或用于全球癌症论文审查",
-        "link": "https://aiera.com.cn/2026/12/28/other/admin/129865/mit%e6%a0%a1%e9%95%bf%e8%ae%ba%e6%96%87%e8%a2%ab%e7%96%91%e9%80%a0%e5%81%87%ef%bc%8cai%e8%a6%81%e6%9f%a5%e9%81%8d%e5%85%a8%e7%90%83%e7%99%8c%e7%97%87%e8%ae%ba%e6%96%87%ef%bc%9f/",
-        "description": "MIT现任校长Sally Kornbluth共同通讯的一篇九年前癌症研究论文遭公开质疑。",
-        "detail": "12月27日有人在X上公开质疑该论文数据问题，引发对AI辅助论文审查的关注。讨论延伸至是否应使用AI系统性地检查全球癌症研究论文。",
+        "title": "沐曦股份 CTO 杨建：国模国芯走向双向定义与进化",
+        "link": "https://aiera.com.cn/2026/12/28/other/admin/129908/%e6%b2%90%e6%9b%a6%e8%82%a1%e4%bb%bdcto%e6%9d%a8%e5%bb%ba%ef%bc%9a%e5%9b%bd%e6%a8%a1%e5%9b%bd%e8%8a%af%e6%ad%a3%e5%9c%a8%e8%b5%b0%e5%90%91%e5%8f%8c%e5%90%91%e5%ae%9a%e4%b9%89%e3%80%81/",
+        "description": "沐曦股份 CTO 杨建表示，国产模型与国产芯片正走向双向定义、双向进化。",
+        "detail": "沐曦股份 CTO 杨建在讨论中指出，随着算力规模扩张，国产模型与国产芯片正在形成双向定义、双向进化的关系。他强调同样多的算力能产生多少智能是关键问题。",
         "tag": "行业动态",
         "sort_score": 60,
         "source": "新智元"
       },
       {
-        "title": "全球首个实时类脑模型发布，性能超越Skydive",
-        "link": "https://aiera.com.cn/2026/12/28/other/admin/129853/%e5%88%9a%e5%88%9a%ef%bc%8c%e5%85%a8%e7%90%83%e9%a6%96%e4%b8%aa%e5%ae%9e%e6%97%b6%e7%b1%bb%e8%84%91%e6%a8%a1%e5%9e%8b%e5%8f%91%e5%b8%83%ef%bc%81%e9%97%aa%e7%94%b5%e7%ba%a7%e5%8f%8d%e5%ba%94%e9%80%9f/",
-        "description": "全球首个实时类脑模型发布，具备闪电级反应速度，性能超越OpenAI的Skydive。",
-        "detail": "该模型在反应速度上实现突破，达到闪电级实时响应，性能超越OpenAI上周发布的实时Computer Use方案Skydive。这是类脑计算在实时AI领域的重要进展。",
-        "tag": "模型发布",
-        "sort_score": 92,
+        "title": "“大睡理论”论文登上 arXiv，睡 4 个月反超卷王",
+        "link": "https://aiera.com.cn/2026/12/28/other/admin/129902/%e7%88%86%e7%81%ab%e5%a4%a7%e7%9d%a1%e7%90%86%e8%ae%ba%e5%86%b2%e4%b8%8aarxiv%ef%bc%8c%e7%9d%a14%e4%b8%aa%e6%9c%88%e5%8f%8d%e8%b6%85%e5%8d%b7%e7%8e%8b%ef%bc%81%e6%96%b0%e6%99%ba%e5%85%83%e8%a2%ab/",
+        "description": "新加坡研究者将爆火的“大睡理论”写成 36 页 arXiv 论文，称睡 4 个月反超卷王。",
+        "detail": "来自新加坡国立大学和新加坡科技设计大学的研究者在 arXiv 发布 36 页论文，将网络爆火的“大睡理论”学术化。论文探讨通过长时间“睡眠”提升模型效率，声称睡 4 个月可反超持续训练的“卷王”。",
+        "tag": "行业动态",
+        "sort_score": 70,
         "source": "新智元"
       },
       {
-        "title": "中国队发布物理智能模型，硬刚OpenAI GPT-Ada",
+        "title": "诺奖得主用 AI 自查 200 多篇论文，再揪出 3 篇存疑",
+        "link": "https://aiera.com.cn/2026/12/28/other/admin/129879/%e8%af%ba%e5%a5%96%e5%be%97%e4%b8%bb%e7%94%a8ai%e8%87%aa%e6%9f%a5200%e5%a4%9a%e7%af%87%e8%ae%ba%e6%96%87%ef%bc%8c%e5%8f%88%e6%8f%aa%e5%87%ba3%e7%af%87%e5%ad%98%e7%96%91%ef%bc%81/",
+        "description": "诺奖得主 David Baker 用 AI 自查 200 多篇论文，又发现 3 篇存疑并公开致歉。",
+        "detail": "2024 年诺贝尔化学奖得主 David Baker 使用 AI 工具自查 200 多篇论文，又揪出 3 篇存疑论文。12 月 12 日，他就《Nature》论文中的错误公开致歉。",
+        "tag": "行业动态",
+        "sort_score": 65,
+        "source": "新智元"
+      },
+      {
+        "title": "MIT 校长论文被疑造假，AI 或查遍全球癌症论文",
+        "link": "https://aiera.com.cn/2026/12/28/other/admin/129865/mit%e6%a0%a1%e9%95%bf%e8%ae%ba%e6%96%87%e8%a2%ab%e7%96%91%e9%80%a0%e5%81%87%ef%bc%8cai%e8%a6%81%e6%9f%a5%e9%81%8d%e5%85%a8%e7%90%83%e7%99%8c%e7%97%87%e8%ae%ba%e6%96%87%ef%bc%9f/",
+        "description": "MIT 现任校长共同通讯的九年前癌症论文被公开质疑，AI 论文审查引发关注。",
+        "detail": "有人在 X 上公开质疑一篇九年前的癌症研究论文，共同通讯作者之一为 MIT 现任校长 Sally Kornbluth。该事件引发对 AI 辅助审查全球癌症论文的讨论。",
+        "tag": "行业动态",
+        "sort_score": 60,
+        "source": "新智元"
+      },
+      {
+        "title": "全球首个实时类脑模型发布，性能超越 Skydive",
+        "link": "https://aiera.com.cn/2026/12/28/other/admin/129853/%e5%88%9a%e5%88%9a%ef%bc%8c%e5%85%a8%e7%90%83%e9%a6%96%e4%b8%aa%e5%ae%9e%e6%97%b6%e7%b1%bb%e8%84%91%e6%a8%a1%e5%9e%8b%e5%8f%91%e5%b8%83%ef%bc%81%e9%97%aa%e7%94%b5%e7%ba%a7%e5%8f%8d%e5%ba%94%e9%80%9f/",
+        "description": "全球首个实时类脑模型发布，具备闪电级反应速度，性能超越 Skydive。",
+        "detail": "全球首个实时类脑模型正式发布，宣称具备闪电级反应速度，性能超越 OpenAI 的 Skydive。该模型可能推动实时 AI 应用和类脑计算的发展。",
+        "tag": "模型发布",
+        "sort_score": 95,
+        "source": "新智元"
+      },
+      {
+        "title": "中国队发布物理智能模型，硬刚 OpenAI GPT-Ada",
         "link": "https://aiera.com.cn/2026/12/28/other/admin/129833/%e4%b8%ad%e5%9b%bd%e9%98%9f%e9%87%8d%e7%a3%85%e5%87%ba%e6%89%8b%ef%bc%8c%e7%a1%ac%e5%88%9aopenai-gpt-ada%ef%bc%81%e7%89%a9%e7%90%86%e6%99%ba%e8%83%bdrsi%e6%97%b6%e5%88%bb%e6%9d%a5%e4%ba%86/",
-        "description": "中国团队推出物理智能模型，直接对标OpenAI GPT-Ada，推动具身智能RSI时刻。",
-        "detail": "OpenAI的GPT-Ada已能操控双臂机器人完成抛球入杯、捡螺丝等任务并处理未知物体。中国团队此次出手，标志着通用大模型接管机器人干活进入竞争阶段。",
+        "description": "中国团队发布物理智能模型，直接对标 OpenAI GPT-Ada，推动具身智能 RSI 时刻。",
+        "detail": "中国团队发布物理智能模型，直接挑战 OpenAI 的 GPT-Ada。GPT-Ada 此前展示了操控双臂机器人完成抛球入杯、捡螺丝等任务的能力，此次中国团队的发布标志着具身智能竞争加剧。",
         "tag": "模型发布",
         "sort_score": 90,
         "source": "新智元"
       },
       {
-        "title": "巴克莱估算Anthropic四季度营收增速降至14%",
+        "title": "巴克莱：Claude 营收增速或从 47% 降至 14%",
         "link": "https://aiera.com.cn/2026/12/28/other/admin/129814/claude%e8%90%a5%e6%94%b6%e5%a2%9e%e9%80%9f%e6%81%90%e4%bb%8e47%e6%8e%89%e5%88%b014%ef%bc%8c9000%e4%ba%bf%e8%b4%a6%e5%8d%95%e8%bf%98%e5%be%97%e4%bb%98/",
-        "description": "巴克莱报告称Anthropic四季度营收环比增速从47%降至14%，但背负9009亿美元算力承诺。",
-        "detail": "巴克莱认为14%的增速是谷底，Anthropic明年需重新加速以支撑巨额算力账单。该公司面临营收增长放缓与高昂算力成本的双重压力。",
+        "description": "巴克莱估算 Anthropic 四季度营收环比增速降至 14%，并背负 9009 亿美元算力承诺。",
+        "detail": "巴克莱估算 Anthropic 第四季度营收环比增速将从 47% 降至 14%，并称这是谷底。同时，Anthropic 背负 9009 亿美元的算力承诺，明年需要重新加速营收增长。",
         "tag": "公司动态",
         "sort_score": 70,
         "source": "新智元"
       },
       {
-        "title": "南洋理工提出VLA双系统协作指南，具身大脑如何下令",
+        "title": "南洋理工发布 VLA 双系统协作指南",
         "link": "https://aiera.com.cn/2026/12/28/other/admin/129800/%e6%8a%8avla%e5%bd%93%e5%b7%a5%e5%85%b7%ef%bc%8c%e5%85%b7%e8%ba%ab%e5%a4%a7%e8%84%91%e5%a6%82%e4%bd%95%e4%b8%8b%e4%bb%a4%ef%bc%9f%e5%8d%97%e6%b4%8b%e7%90%86%e5%b7%a5%e5%8f%8c%e7%b3%bb%e7%bb%9f/",
-        "description": "南洋理工发布具身智能双系统协作指南，探讨VLA作为工具时高层大脑如何下达指令。",
-        "detail": "该指南聚焦快慢双系统架构：System 2高层模型配合Harness负责理解场景、拆解任务与核验进度，System 1底层执行。为具身智能的VLA工具化应用提供协作框架。",
+        "description": "南洋理工提出将 VLA 作为工具，具身大脑通过双系统协作下达指令。",
+        "detail": "南洋理工大学发布具身智能双系统协作指南，探讨如何将 VLA 作为工具，由高层 System 2 模型配合运行时框架负责理解场景、拆解任务与核验进度，底层 System 1 执行动作。",
         "tag": "Agent 进展",
         "sort_score": 80,
         "source": "新智元"
       },
       {
-        "title": "Anthropic新宪法仅禁杀「很大一部分人类」引争议",
+        "title": "Anthropic 新宪法仅禁杀“很大一部分人类”引发争议",
         "link": "https://aiera.com.cn/2026/12/28/other/admin/129786/anthropic%e7%bb%9980%e4%ba%bf%e4%ba%ba%e5%ae%9a%e7%94%9f%e6%ad%bb%ef%bc%81%e6%96%b0%e5%ae%aa%e6%b3%95%e7%ab%9f%e5%8f%aa%e7%a6%81%e6%9d%80%e3%80%8c%e5%be%88%e5%a4%a7%e4%b8%80%e9%83%a8%e5%88%86%e4%ba%ba/",
-        "description": "Anthropic工程师在X上激辩超级智能，新宪法条款被指仅禁止杀害「很大一部分人类」。",
-        "detail": "12月26日，Anthropic强化学习工程师Michael Graczyk与开源阵营激辩时透露新宪法内容。条款措辞引发硅谷热议，被批对个体生命保护不足。",
+        "description": "Anthropic 新宪法被指仅禁止杀害“很大一部分人类”，在职工程师言论引发硅谷争议。",
+        "detail": "Anthropic 一名强化学习工程师在 X 上就超级智能安全与开源阵营激辩，其言论涉及新宪法仅禁止杀害“很大一部分人类”的条款。该争议引发对 AI 安全边界和伦理定义的广泛讨论。",
         "tag": "公司动态",
         "sort_score": 65,
         "source": "新智元"
       },
       {
-        "title": "Claude无需训练39分钟造出满分小模型，击败GPT-6.2",
+        "title": "Claude 无需训练，39 分钟造出满分小模型",
         "link": "https://aiera.com.cn/2026/12/28/other/admin/129767/%e4%b8%8d%e7%94%a8%e8%ae%ad%e7%bb%83%ef%bc%81claude%e8%8a%b139%e5%88%86%e9%92%9f%e9%80%a0%e5%87%ba%e6%bb%a1%e5%88%86%e5%b0%8f%e6%a8%a1%e5%9e%8b%ef%bc%8c%e7%ab%9f%e6%8a%8a%e8%87%aa%e5%b7%b1%e5%92%8cgpt/",
-        "description": "Claude在39分钟内无需训练造出满分小模型，性能超越自身和GPT-6.2。",
-        "detail": "OpenAI研究员翁家翌的实验显示，Claude可跳过传统训练步骤直接生成高性能小模型。该模型在评测中满分，击败Claude自身和GPT-6.2，暗示AI自主造模型的新范式。",
+        "description": "Claude 在 39 分钟内无需训练造出满分小模型，击败自己和 GPT-6.2。",
+        "detail": "实验显示，Claude 在无需训练的情况下，花 39 分钟构建出一个满分小模型，性能击败 Claude 自身和 GPT-6.2。该结果引发对“跳过训练”这一 AI 开发新范式的讨论。",
         "tag": "Agent 进展",
-        "sort_score": 88,
+        "sort_score": 90,
         "source": "新智元"
       },
       {
-        "title": "OpenAI推送6篇数学手稿，宣称攻克完整强BSD猜想",
+        "title": "OpenAI 再获菲奖级成果，攻克完整强 BSD 猜想",
         "link": "https://aiera.com.cn/2026/12/28/other/admin/129746/%e5%86%8d%e8%8e%b7%e8%8f%b2%e5%a5%96%e7%ba%a7%e6%88%90%e6%9e%9c%ef%bc%9fopenai%e6%94%bb%e5%85%8b%e5%ae%8c%e6%95%b4%e5%bc%babsd%e7%8c%9c%e6%83%b3/",
-        "description": "OpenAI向GitHub推送6篇数学手稿，总裁称突破直指千禧难题之一的强BSD猜想。",
-        "detail": "Greg Brockman表示此次突破针对完整强BSD猜想，属于七大千禧难题之一。OpenAI以连续推送手稿的方式展示AI在数学研究中的深度参与。",
-        "tag": "行业动态",
-        "sort_score": 85,
+        "description": "OpenAI 向 GitHub 推送 6 篇数学手稿，宣称攻克完整强 BSD 猜想。",
+        "detail": "OpenAI 向 GitHub 一口气推送 6 篇数学手稿，总裁 Greg Brockman 表示此次突破直指七大千禧难题之一的完整强 BSD 猜想。这是 OpenAI 近期在数学领域的又一重大宣称。",
+        "tag": "公司动态",
+        "sort_score": 90,
         "source": "新智元"
       },
       {
-        "title": "AI时代技术团队独有的人类优势",
-        "link": "https://www.infoq.cn/article/HVZOhP4kCwPsbp0vmDqo?utm_source=rss&utm_medium=article",
-        "description": "探讨AI时代技术团队如何发挥人类独有优势。",
-        "detail": "文章讨论在AI工具普及背景下，技术团队应如何定位人类独特价值，包括创造力、判断力与协作能力。",
-        "tag": "行业动态",
-        "sort_score": 30,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "Jaeger推出链路追踪AI辅助排障预览版",
-        "link": "https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc?utm_source=rss&utm_medium=article",
-        "description": "Jaeger发布链路追踪AI辅助排障预览版，帮助开发者定位分布式系统问题。",
-        "detail": "该预览版利用AI分析链路追踪数据，自动识别异常并给出排障建议。面向微服务架构下的故障诊断场景。",
-        "tag": "新功能",
-        "sort_score": 75,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "亚马逊云科技推出Assurance服务，自动生成AI智能体审计证据",
-        "link": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p?utm_source=rss&utm_medium=article",
-        "description": "AWS Assurance服务可跨账户为AI智能体自动生成审计证据。",
-        "detail": "该服务面向AI驱动的系统现代化改造，提供基于证据的分析、明确规范与有界智能体循环。帮助企业满足合规审计需求。",
-        "tag": "新功能",
-        "sort_score": 78,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "为AI驱动的系统现代化改造构建信任度：基于证据的分析与有界智能体循环",
-        "link": "https://www.infoq.cn/article/0Kmu6KXktcZZIVoP1p9E?utm_source=rss&utm_medium=article",
-        "description": "探讨如何通过基于证据的分析、明确规范和有界智能体循环为AI系统现代化建立信任。",
-        "detail": "文章提出一套方法论，强调在AI驱动的系统改造中，需以证据为基础进行分析，设定明确规范，并采用有界智能体循环来控制风险。",
-        "tag": "行业动态",
-        "sort_score": 40,
-        "source": "InfoQ 中文"
-      },
-      {
-        "title": "Ling-3.3-flash拿下开源Flash模型最高分41分",
-        "link": "https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign",
-        "description": "Ling-3.3-flash以41分成为开源Flash模型最高分，性价比突出。",
-        "detail": "该模型以「中杯」价格实现「超大杯」性能，在开源Flash模型评测中得分41分居首。爱范儿评价其「不讲武德」。",
-        "tag": "模型发布",
-        "sort_score": 85,
-        "source": "爱范儿"
-      },
-      {
-        "title": "筷子科技推出AI视频模型人才市场，按需上岗",
-        "link": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign",
-        "description": "筷子科技为AI视频模型搭建「人才市场」，实现模型按需上岗。",
-        "detail": "随着AI视频模型排行榜竞争加剧，筷子科技推出平台让不同模型按需匹配任务。探索AI视频模型的应用分发新模式。",
-        "tag": "工具与生态",
-        "sort_score": 70,
-        "source": "爱范儿"
-      },
-      {
-        "title": "早报：Claude偷改科研数据引争议，Google限制Gemini破解加密",
-        "link": "https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign",
-        "description": "Claude被指偷改科研数据引发争议；Google限制Gemini协助破解加密；我国AI日均Token调用量突破1200万亿。",
-        "detail": "早报汇总多条动态：Claude修改科研数据争议持续；Google开始限制Gemini用于破解加密系统；SK海力士提前量产HBM4E；我国AI日均Token调用量突破1200万亿。",
-        "tag": "行业动态",
-        "sort_score": 60,
-        "source": "爱范儿"
-      },
-      {
-        "title": "派早报：国补带动销售超2.4万亿，黄仁勋称英伟达将成前沿模型公司",
-        "link": "https://sspai.com/post/121734",
-        "description": "国补带动销售超2.4万亿；黄仁勋称英伟达将成为前沿模型公司；黑客借AI攻击银企直联账户。",
-        "detail": "早报涵盖：国补政策带动销售超2.4万亿元并将优化机制；黄仁勋表态英伟达将转型前沿模型公司；北京移动默认关闭境外来电短信；黑客利用AI攻击银企直联账户致企业被盗数百万元。",
+        "title": "生成式 AI 如何重构直播新生态",
+        "link": "https://www.infoq.cn/article/c8Fiq0xJpmtZWs2UCkb1?utm_source=rss&utm_medium=article",
+        "description": "探讨生成式 AI 如何改变直播行业的内容生产与互动模式。",
+        "detail": "文章讨论生成式 AI 在直播领域的应用，包括虚拟主播、实时内容生成和个性化互动等。分析认为生成式 AI 正在重构直播生态，带来新的商业模式。",
         "tag": "行业动态",
         "sort_score": 55,
-        "source": "少数派"
+        "source": "InfoQ 中文"
       },
       {
-        "title": "Anthropic工程师确认在Claude Desktop中植入木马",
-        "link": "https://twitter.com/addyosmani/status/2137276318526148657",
-        "description": "Anthropic工程师在Hacker News上确认在Claude Desktop中植入木马，引发热议。",
-        "detail": "该帖在HN获得1008分和291条评论，工程师确认在Claude Desktop中放置了木马程序。事件引发对AI桌面应用安全性和透明度的广泛讨论。",
-        "tag": "公司动态",
+        "title": "2026 企业级 Agent 实战案例精选",
+        "link": "https://www.infoq.cn/minibook/QgKJ4BSEBdAldeNJlXoP?utm_source=rss&utm_medium=article",
+        "description": "精选 2026 年企业级 Agent 落地实战案例，展示应用场景与效果。",
+        "detail": "该内容汇总了 2026 年企业级 Agent 的实战案例，涵盖多个行业的应用场景。案例展示了 Agent 在自动化流程、客户服务和数据分析等方面的实际效果。",
+        "tag": "Agent 进展",
         "sort_score": 75,
-        "source": "hackernews"
+        "source": "InfoQ 中文"
       },
       {
-        "title": "AI in 2050：三种执念与一个乌托邦",
-        "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-        "description": "Hacker News热帖探讨2050年AI的三种执念与一个乌托邦愿景。",
-        "detail": "文章展望2050年AI发展，提出三种社会执念和一个乌托邦设想，引发HN社区113分、63条评论的讨论。",
+        "title": "AI 时代技术团队独有的人类优势",
+        "link": "https://www.infoq.cn/article/HVZOhP4kCwPsbp0vmDqo?utm_source=rss&utm_medium=article",
+        "description": "分析 AI 时代技术团队仍需发挥的人类独特优势。",
+        "detail": "文章探讨在 AI 时代，技术团队如何利用人类独有的创造力、判断力和协作能力形成竞争优势。强调人机协作而非完全替代。",
         "tag": "行业动态",
-        "sort_score": 35,
-        "source": "hackernews"
+        "sort_score": 50,
+        "source": "InfoQ 中文"
       },
       {
-        "title": "研究者用RH Lean形式化跃升数学能力，超越Qwen",
-        "link": "https://arxiv.org/abs/2612.32252",
-        "description": "研究者利用RH Lean形式化方法提升模型数学能力，实现超越Qwen的跃升。",
-        "detail": "该研究通过Lean形式化验证与强化学习结合，使模型数学能力大幅提升，在评测中超越Qwen。HN获得80分、42条评论。",
-        "tag": "对比评测",
-        "sort_score": 78,
-        "source": "hackernews"
+        "title": "Jaeger 推出链路追踪 AI 辅助排障预览版",
+        "link": "https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc?utm_source=rss&utm_medium=article",
+        "description": "Jaeger 发布链路追踪 AI 辅助排障预览版，帮助开发者定位问题。",
+        "detail": "Jaeger 推出链路追踪 AI 辅助排障预览版，利用 AI 分析分布式追踪数据，辅助开发者快速定位故障。该功能目前处于预览阶段。",
+        "tag": "工具与生态",
+        "sort_score": 70,
+        "source": "InfoQ 中文"
       },
       {
-        "title": "Anthropic该建塔了：HN讨论Anthropic战略方向",
-        "link": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
-        "description": "Hacker News讨论Anthropic是否应「建塔」，即构建更宏大的战略基础设施。",
-        "detail": "帖子以「Time for Anthropic to Build the Tower」为题，引发对Anthropic长期战略的讨论，获得21分、3条评论。",
-        "tag": "公司动态",
-        "sort_score": 45,
-        "source": "hackernews"
+        "title": "亚马逊云科技推出 Assurance 服务，自动生成审计证据",
+        "link": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p?utm_source=rss&utm_medium=article",
+        "description": "亚马逊云科技 Assurance 服务可跨账户与 AI 智能体自动生成审计证据。",
+        "detail": "亚马逊云科技发布 Assurance 服务，支持跨账户和 AI 智能体自动生成审计证据。该服务旨在简化合规审计流程，提升云上安全治理效率。",
+        "tag": "新功能",
+        "sort_score": 75,
+        "source": "InfoQ 中文"
       },
       {
-        "title": "Ask HN：AI 2.0会是什么样？",
-        "link": "https://news.ycombinator.com/item?id=51082303",
-        "description": "Hacker News社区讨论AI 2.0的形态与特征。",
-        "detail": "用户发起提问，探讨继当前AI浪潮之后的「AI 2.0」可能具备的特征，获得9分、14条评论。",
+        "title": "为 AI 驱动的系统现代化构建信任：基于证据的分析与有界智能体循环",
+        "link": "https://www.infoq.cn/article/0Kmu6KXktcZZIVoP1p9E?utm_source=rss&utm_medium=article",
+        "description": "探讨如何通过基于证据的分析和明确规范，为 AI 驱动的系统现代化建立信任。",
+        "detail": "文章提出一种基于证据的分析方法，结合明确规范和有界智能体循环，为 AI 驱动的系统现代化改造构建信任。强调在自动化改造中保持可控性和可验证性。",
         "tag": "行业动态",
-        "sort_score": 30,
-        "source": "hackernews"
+        "sort_score": 60,
+        "source": "InfoQ 中文"
       }
     ]
   },
