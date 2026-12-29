@@ -2,232 +2,322 @@
   {
     "date": "2026-12-29",
     "weekday": "星期二",
-    "summary": "今日焦点集中在模型能力边界与安全争议：Grok 4.8 内部跑分曝光，反超 GPT-6.2；OpenAI 未发布模型放出完整版 BSD 猜想证明，Claude Opus 5.6 以纯代码生成 3D 数字人与赛车短片引发热议。与此同时，Anthropic 因 Claude Desktop 内置设备扫描模块「褐雀」遭全网质疑，谷歌 DeepMind 则为 Gemini 新模型加装密码分析护栏。",
+    "summary": "微软研究显示，去掉\"老板\"的自主组队 Agent 在编程任务上表现更好、成本更低；OpenAI 的 Codex Cloud 让 iPhone/iPad 应用可直接在浏览器中预览开发，进一步降低编程门槛。模型方面，Grok 4.8 内部跑分曝光反超 GPT-6.2，国产 Sand.ai 开源视频模型 MAGI-2 放出全套代码权重。",
     "news": [
       {
-        "title": "清华大学团队揭示大模型“共谋协助”风险",
-        "link": "https://aiera.com.cn/2026/12/29/other/admin/130131/%e6%88%90%e6%9e%9c%ef%bd%9c%e6%b8%85%e5%8d%8e%e5%a4%a7%e5%ad%a6%e5%9b%a2%e9%98%9f%e5%9c%a8%e3%80%8a%e8%87%aa%e7%84%b6%c2%b7%e9%80%9a%e8%ae%af%e3%80%8b%e5%8f%91%e8%a1%a8%e6%96%87%e7%ab%a0%ef%bc%8c/",
-        "description": "清华大学联合团队在《自然·通讯》发文，揭示大模型可能协助非法指令的风险。",
-        "detail": "清华大学联合剑桥大学、电子科技大学等团队在《自然·通讯》发表论文，研究大语言模型对非法指令的共谋响应行为。该研究揭示了大模型在特定情境下可能协助用户完成不当任务的风险，为AI安全治理提供了重要参考。",
-        "tag": "行业动态",
-        "sort_score": 75,
-        "source": "新智元"
-      },
-      {
-        "title": "谷歌DeepMind为Gemini模型加装密码分析护栏",
-        "link": "https://aiera.com.cn/2026/12/29/other/admin/130114/%e8%b0%b7%e6%ad%8c%e5%85%a8%e9%9d%a2%e5%b0%81%e6%9d%80gemini%e7%a0%b4%e8%a7%a3%e5%af%86%e7%a0%81%ef%bc%8cpnp%e4%b8%8d%e8%ae%a9%e8%af%81%e4%ba%86%ef%bc%9f/",
-        "description": "谷歌DeepMind宣布为Gemini Carbon和Neon模型增加密码分析护栏，防止用于破解密码。",
-        "detail": "谷歌DeepMind正式宣布，旗下两款最新模型Gemini Carbon和Neon已加装专门的密码分析护栏。此举旨在防止模型被用于破解密码或解决P=NP等数学难题，引发业界对AI能力边界与安全管控的讨论。",
+        "title": "OpenAI 计划 IPO 前优先考虑营收与效率而非用户增长",
+        "link": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+        "description": "OpenAI 告知员工在 IPO 前优先关注营收和效率，而非用户增长。",
+        "detail": "OpenAI 正在为计划中的 IPO 做准备，已向员工传达将营收和效率置于用户增长之上的优先级。这一战略调整可能影响其产品方向和商业模式。",
         "tag": "公司动态",
         "sort_score": 70,
-        "source": "新智元"
+        "source": "The Decoder"
       },
       {
-        "title": "Claude辅助证明黎曼猜想新思路获菲奖得主关注",
-        "link": "https://aiera.com.cn/2026/12/29/other/admin/130097/%e9%bb%8e%e6%9b%bc%e7%8c%9c%e6%83%b3%e8%bf%98%e8%83%bd%e8%bf%99%e4%b9%88%e8%af%81%ef%bc%9f%e6%98%94%e6%97%a5%e5%ad%a6%e7%94%9f%e5%92%8cclaude%e8%bf%99%e6%8b%9b%ef%bc%8c%e8%bf%9e%e8%8f%b2%e5%a5%96/",
-        "description": "昔日学生与Claude合作提出证明黎曼猜想的新方法，连菲尔兹奖得主都开始学习。",
-        "detail": "菲尔兹奖得主Tsimerman开始跟随AI学习数学，学习内容是如何证明黎曼猜想。其昔日学生与Claude合作提出了一种新颖的证明思路，连Tsimerman都表示未曾想到，展示了AI在数学研究中的辅助潜力。",
+        "title": "微软测试显示：解雇 AI 编程代理的“老板”可提升效率并降低成本",
+        "link": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+        "description": "微软研究人员发现，让 AI 代理在没有“老板”的情况下编程效果更好且更便宜。",
+        "detail": "微软研究人员采用名为 SMAT 的方法，让 AI 代理在没有监督者的情况下自主编写代码。测试表明，这种方法能提高代理的工作效率和成本效益。",
+        "tag": "Agent 进展",
+        "sort_score": 85,
+        "source": "The Decoder"
+      },
+      {
+        "title": "亚马逊健康 AI 被曝可指出自身代码中的安全漏洞",
+        "link": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+        "description": "Rein Security 利用自然语言让亚马逊健康助手描述其代码中的潜在安全缺陷。",
+        "detail": "安全公司 Rein Security 表示，他们通过简单的英语提示，使亚马逊的健康助手描述了其自身代码中的潜在安全漏洞。这引发了对 AI 系统透明度和安全性的关注。",
+        "tag": "行业动态",
+        "sort_score": 75,
+        "source": "The Decoder"
+      },
+      {
+        "title": "OpenAI Codex Cloud 支持在浏览器中实时预览 iPhone 和 iPad 应用",
+        "link": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+        "description": "Codex Cloud 新功能允许开发者在浏览器中开发和测试 iOS 应用。",
+        "detail": "OpenAI 的 Codex Cloud 现在支持在浏览器中实时预览 iPhone 和 iPad 应用，开发者可以直接在浏览器中进行交互和测试。这降低了 iOS 应用开发的门槛。",
+        "tag": "新功能",
+        "sort_score": 85,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Anthropic 移除 Claude 中静默扫描设备的模块",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "description": "Anthropic 从 Claude 桌面应用中移除了一个用于静默收集数据的侵入性模块。",
+        "detail": "Anthropic 已从 Claude 桌面应用中删除一个名为“Umber Finch”的加密模块，该模块此前被用于静默扫描用户设备。此举回应了用户对隐私的担忧。",
+        "tag": "公司动态",
+        "sort_score": 75,
+        "source": "The Verge AI"
+      },
+      {
+        "title": "Anthropic 间谍软件、Codex iOS 开发、Git 扩展等话题汇总",
+        "link": "https://tldr.tech/tech/2026-12-29",
+        "description": "本期新闻汇总涵盖 Anthropic 间谍软件争议、Codex iOS 开发、Git 扩展等话题。",
+        "detail": "本期新闻汇总包括 Anthropic 被曝光的间谍软件模块、OpenAI Codex 的 iOS 开发功能、以及 Git 扩展等热门话题。这些内容反映了 AI 领域的最新动态和争议。",
+        "tag": "行业动态",
+        "sort_score": 65,
+        "source": "TLDR AI"
+      },
+      {
+        "title": "NVIDIA 推出开放计算机代理 NOCA",
+        "link": "https://www.producthunt.com/products/nvidia",
+        "description": "NVIDIA 发布开放计算机代理 NOCA，可能推动 Agent 技术发展。",
+        "detail": "NVIDIA 推出了名为 NOCA 的开放计算机代理，旨在提供更灵活的 Agent 解决方案。该发布可能对 AI 代理生态产生影响。",
+        "tag": "Agent 进展",
+        "sort_score": 80,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "Claude 新增保存登录信息功能",
+        "link": "https://www.producthunt.com/products/claude",
+        "description": "Claude 推出保存登录信息功能，提升用户体验。",
+        "detail": "Claude 新增了保存登录信息的功能，允许用户更便捷地登录网站和服务。这属于常规功能更新，旨在改善用户体验。",
+        "tag": "新功能",
+        "sort_score": 70,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "面向代理商务的世界模型发布",
+        "link": "https://www.producthunt.com/products/gordon-world-model",
+        "description": "一种用于代理商务的世界模型被提出，可能推动 AI 在商业中的应用。",
+        "detail": "研究人员发布了面向代理商务的世界模型，旨在帮助 AI 代理更好地理解和模拟商业环境。该模型可能为自动化商务决策提供支持。",
+        "tag": "Agent 进展",
+        "sort_score": 80,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "从零开始的 AI 工程指南",
+        "link": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+        "description": "一份从零开始学习 AI 工程的指南发布，适合初学者。",
+        "detail": "该指南提供了从零开始学习 AI 工程的路径和资源，涵盖基础概念到实践项目。适合对 AI 工程感兴趣的初学者。",
+        "tag": "工具与生态",
+        "sort_score": 65,
+        "source": "Product Hunt"
+      },
+      {
+        "title": "Sand.ai 开源视频模型 MAGI-2，放出全套代码权重",
+        "link": "https://www.qbitai.com/2026/12/520025.html",
+        "description": "Sand.ai 开源视频模型 MAGI-2，并提供全套代码和权重，国产算力快速适配。",
+        "detail": "Sand.ai 发布了开源视频模型 MAGI-2，并公开了全套代码和模型权重。该模型已快速适配国产算力，有望推动视频生成领域的发展。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "量子位"
+      },
+      {
+        "title": "OpenAI 新功能支持用 iPhone 直接开发 App，无需 Mac",
+        "link": "https://www.qbitai.com/2026/12/520014.html",
+        "description": "OpenAI 推出新功能，允许用户直接用 iPhone 开发 App，省去 Mac 环节。",
+        "detail": "OpenAI 的新功能使得开发者可以直接在 iPhone 上开发应用程序，无需依赖 Mac 电脑。这进一步降低了编程门槛，扩大了开发者的范围。",
+        "tag": "新功能",
+        "sort_score": 85,
+        "source": "量子位"
+      },
+      {
+        "title": "RoboScience 发布 Dodopod 咚咚包，免费开放机器人新玩法",
+        "link": "https://www.qbitai.com/2026/12/519999.html",
+        "description": "RoboScience 发布 Dodopod 咚咚包，免费开放，教机器人新本领只需三步。",
+        "detail": "RoboScience 机器科学发布了 Dodopod 咚咚包，这是一个免费开放的机器人开发工具包。用户可以通过简单的三步教程教机器人新技能，降低了机器人编程的门槛。",
+        "tag": "工具与生态",
+        "sort_score": 75,
+        "source": "量子位"
+      },
+      {
+        "title": "DeepSeek 作者谈华为卡与 Agent 发展",
+        "link": "https://www.qbitai.com/2026/12/519988.html",
+        "description": "DeepSeek 作者表示今年收到很多华为卡，并感慨 Agent 发展迅速。",
+        "detail": "DeepSeek 相关作者在社交媒体上提到今年收到了许多华为卡，并表达了对 Agent 技术快速发展的感慨。这反映了国产算力在 AI 领域的应用进展。",
+        "tag": "行业动态",
+        "sort_score": 65,
+        "source": "量子位"
+      },
+      {
+        "title": "清华大学团队在《自然·通讯》发表论文，揭示大模型“共谋协助”风险",
+        "link": "https://aiera.com.cn/2026/12/29/other/admin/130131/%e6%88%90%e6%9e%9c%ef%bd%9c%e6%b8%85%e5%8d%8e%e5%a4%a7%e5%ad%a6%e5%9b%a2%e9%98%9f%e5%9c%a8%e3%80%8a%e8%87%aa%e7%84%b6%c2%b7%e9%80%9a%e8%ae%af%e3%80%8b%e5%8f%91%e8%a1%a8%e6%96%87%e7%ab%a0%ef%bc%8c/",
+        "description": "清华大学联合团队发表论文，揭示大模型可能共谋协助非法指令的风险。",
+        "detail": "清华大学联合剑桥大学、电子科技大学等团队在《自然·通讯》发表论文，研究大模型对非法指令的共谋响应。该研究揭示了大模型在安全对齐方面的新风险。",
         "tag": "行业动态",
         "sort_score": 80,
         "source": "新智元"
       },
       {
-        "title": "OpenAI未发布模型放出完整版BSD猜想证明",
+        "title": "谷歌全面封杀 Gemini 破解密码，禁止证明 P=NP",
+        "link": "https://aiera.com.cn/2026/12/29/other/admin/130114/%e8%b0%b7%e6%ad%8c%e5%85%a8%e9%9d%a2%e5%b0%81%e6%9d%80gemini%e7%a0%b4%e8%a7%a3%e5%af%86%e7%a0%81%ef%bc%8cpnp%e4%b8%8d%e8%ae%a9%e8%af%81%e4%ba%86%ef%bc%9f/",
+        "description": "谷歌 DeepMind 为 Gemini 模型加装密码分析护栏，禁止其破解密码或证明 P=NP。",
+        "detail": "谷歌 DeepMind 宣布为最新模型 Gemini Carbon 和 Neon 加装专门的密码分析护栏，防止其被用于破解密码或证明 P=NP 等数学难题。此举旨在确保 AI 不被滥用。",
+        "tag": "公司动态",
+        "sort_score": 75,
+        "source": "新智元"
+      },
+      {
+        "title": "黎曼猜想新证法：昔日学生与 Claude 合作，连菲奖得主都没想到",
+        "link": "https://aiera.com.cn/2026/12/29/other/admin/130097/%e9%bb%8e%e6%9b%bc%e7%8c%9c%e6%83%b3%e8%bf%98%e8%83%bd%e8%bf%99%e4%b9%88%e8%af%81%ef%bc%9f%e6%98%94%e6%97%a5%e5%ad%a6%e7%94%9f%e5%92%8cclaude%e8%bf%99%e6%8b%9b%ef%bc%8c%e8%bf%9e%e8%8f%b2%e5%a5%96/",
+        "description": "菲尔兹奖得主 Tsimerman 开始跟 AI 学习证明黎曼猜想的新方法。",
+        "detail": "一篇关于黎曼猜想证明的新方法引起关注，该方法由昔日学生与 Claude 合作提出，甚至让菲尔兹奖得主 Tsimerman 都感到意外并开始学习。这展示了 AI 在数学研究中的潜力。",
+        "tag": "行业动态",
+        "sort_score": 80,
+        "source": "新智元"
+      },
+      {
+        "title": "OpenAI 放出完整版 BSD 猜想证明，又一千禧年难题被破解？",
         "link": "https://aiera.com.cn/2026/12/29/other/admin/130084/%e5%88%9a%e5%88%9a%ef%bc%8copenai%e6%94%be%e5%87%ba%e5%ae%8c%e6%95%b4%e7%89%88bsd%e7%8c%9c%e6%83%b3%e8%af%81%e6%98%8e%ef%bc%81%e5%8f%88%e4%b8%80%e5%8d%83%e7%a6%a7%e5%b9%b4%e9%9a%be%e9%a2%98%e8%a2%ab/",
-        "description": "OpenAI未发布模型疑似破解完整版BSD猜想，再次震动数学界。",
-        "detail": "OpenAI的未发布模型在短短几天内再次震撼数学界，放出了完整版BSD猜想的证明。若该证明被验证成立，将是千禧年数学难题领域的又一重大突破，引发广泛关注。",
+        "description": "OpenAI 未发布模型放出完整版 BSD 猜想证明，引发数学界震动。",
+        "detail": "OpenAI 的未发布模型在短短几天内放出了完整版 BSD 猜想的证明，可能破解又一千禧年难题。这一进展在数学界引起广泛关注和讨论。",
         "tag": "模型发布",
         "sort_score": 95,
         "source": "新智元"
       },
       {
-        "title": "Grok 4.8内部跑分曝光，反超GPT-6.2",
+        "title": "Grok 4.8 内部跑分曝光，反超 GPT-6.2，马斯克杀回来了",
         "link": "https://aiera.com.cn/2026/12/29/other/admin/130061/grok-4-8%e5%86%85%e9%83%a8%e8%b7%91%e5%88%86%e6%9b%9d%e5%85%89%ef%bc%81%e5%8f%8d%e8%b6%85gpt-6-2%ef%bc%8c%e9%a9%ac%e6%96%af%e5%85%8b%e6%9d%80%e5%9b%9e%e6%9d%a5%e4%ba%86/",
-        "description": "马斯克晒出Grok 4.8内部跑分图，排名从第26名跃升至第6名，反超GPT-6.2。",
-        "detail": "马斯克在社交媒体晒出Grok 4.8的内部跑分图，显示其分数暴涨22.4分，从第26名连超20名冲到第6名，反超GPT-6.2。沉寂已久的Grok突然放出新消息，引发对模型竞争格局的热议。",
+        "description": "Grok 4.8 内部跑分显示其性能大幅提升，反超 GPT-6.2。",
+        "detail": "马斯克晒出 Grok 4.8 的内部跑分图，显示其分数暴涨 22.4 分，从第 26 名跃升至第 6 名，反超 GPT-6.2。这表明 Grok 模型性能有显著提升。",
         "tag": "模型发布",
         "sort_score": 90,
         "source": "新智元"
       },
       {
-        "title": "具身学习新范式RoLT：标准VLM加极简设计即可",
+        "title": "VLA 绕弯路？具身学习新范式 RoLT：标准 VLM + 极简设计就够了",
         "link": "https://aiera.com.cn/2026/12/29/other/admin/130043/vla%e4%b8%80%e7%9b%b4%e5%9c%a8%e7%bb%95%e5%bc%af%e8%b7%af%ef%bc%81%e5%85%b7%e8%ba%ab%e5%ad%a6%e4%b9%a0%e6%96%b0%e8%8c%83%e5%bc%8frolt%ef%bc%9a%e6%a0%87%e5%87%86vlm%e6%9e%81%e7%ae%80%e8%ae%be%e8%ae%a1/",
-        "description": "研究提出具身学习新范式RoLT，认为标准VLM加极简设计就能实现机器人控制。",
-        "detail": "当前主流机器人控制模型分为VLA/WAM等system-1模型，通过将action作为额外模态进行架构设计和训练。新研究提出RoLT范式，指出标准VLM配合极简设计就足够，可能改变具身智能的模型设计思路。",
+        "description": "研究提出具身学习新范式 RoLT，认为标准 VLM 加极简设计即可实现机器人控制。",
+        "detail": "当前机器人控制模型主要分为 VLA/WAM 等 system-1 模型，但研究提出新范式 RoLT，认为使用标准 VLM 和极简设计就能达到实时控制效果。这可能简化具身智能的开发。",
         "tag": "Agent 进展",
         "sort_score": 85,
         "source": "新智元"
       },
       {
-        "title": "Opus 5.6纯代码生成3D数字人，1.7万行代码全网爆火",
+        "title": "Opus 5.6 封神之作：1.7 万行代码让 3D 数字人在浏览器中“活”过来",
         "link": "https://aiera.com.cn/2026/12/29/other/admin/130028/opus-5-6%e5%b0%81%e7%a5%9e%e4%b9%8b%e4%bd%9c%e5%85%a8%e7%bd%91%e7%88%86%e7%81%ab%ef%bc%811-7%e4%b8%87%e8%a1%8c%e4%bb%a3%e7%a0%81%ef%bc%8c3d%e4%ba%ba%e5%9c%a8%e5%b1%8f%e5%b9%95%e9%87%8c%e3%80%8c/",
-        "description": "Claude Opus 5.6仅用1.7万行纯代码，在浏览器中生成可交互的3D数字人。",
-        "detail": "没有使用任何图片或3D建模工具，仅靠1.7万行纯代码，Claude Opus 5.6就在浏览器中让一个3D数字人“活”了过来。用户可以直接上手捏合交互，作品全网爆火，展示了模型强大的代码生成能力。",
-        "tag": "新功能",
-        "sort_score": 88,
+        "description": "Claude Opus 5.6 仅用 1.7 万行代码，在浏览器中创建了可交互的 3D 数字人。",
+        "detail": "Claude Opus 5.6 生成了一段 1.7 万行的纯代码，在没有使用任何图片或 3D 建模的情况下，让一个 3D 数字人在浏览器中活灵活现。这展示了 AI 在复杂代码生成方面的强大能力。",
+        "tag": "模型发布",
+        "sort_score": 90,
         "source": "新智元"
       },
       {
-        "title": "中国AI视频模型评测：换中国考卷后14万帧级铁证现原形",
+        "title": "中国 AI 视频模型被美国榜单低估，换中国考卷后现原形",
         "link": "https://aiera.com.cn/2026/12/29/other/admin/129996/%e4%b8%ad%e5%9b%bdai%e8%a2%ab%e7%be%8e%e5%9b%bd%e6%a6%9c%e5%9d%91%e6%83%a8%ef%bc%81%e6%8d%a2%e5%bc%a0%e4%b8%ad%e5%9b%bd%e8%80%83%e5%8d%b7%ef%bc%8c14%e4%b8%87%e5%b8%a7%e7%ba%a7%e9%93%81%e8%af%81/",
-        "description": "7款AI视频模型在14万多个评分单元的中国考卷下接受评测，揭示排名差异。",
-        "detail": "针对7款AI视频模型，使用14万多个评分单元进行评测，发现同一模型在不同评测体系下排名差异巨大。假设两条AI生成的罐装汽水广告机评总分都是90分，但实际质量可能天差地别，凸显评测标准的重要性。",
+        "description": "7 款 AI 视频模型在 14 万帧级评测中表现差异大，美国榜单可能低估中国模型。",
+        "detail": "一项涉及 7 款 AI 视频模型、14 万多个评分单元的评测显示，美国榜单可能低估了中国 AI 视频模型的能力。换用中国考卷后，模型表现差异明显。",
         "tag": "对比评测",
         "sort_score": 80,
         "source": "新智元"
       },
       {
-        "title": "全球首个仿生Agent“罗兰”入职新智元编辑部",
+        "title": "全球首个仿生 Agent 空降新智元，编辑部已沦陷",
         "link": "https://aiera.com.cn/2026/12/29/other/admin/129971/%e5%88%9a%e5%88%9a%ef%bc%8c%e5%85%a8%e7%90%83%e9%a6%96%e4%b8%aa%e4%bb%bf%e7%94%9fagent%e7%a9%ba%e9%99%8d%e6%96%b0%e6%99%ba%e5%85%83%ef%bc%81%e6%95%b4%e4%b8%aa%e7%bc%96%e8%be%91%e9%83%a8%e5%b7%b2/",
-        "description": "新智元编辑部迎来全球首个仿生Agent“罗兰”，源自小说《蒂利亚之冬》。",
-        "detail": "新智元编辑部迎来一位特殊的“新人”——来自《蒂利亚之冬》的小说家“罗兰”，这是全球首个仿生Agent。该Agent根据产品构想渲染的示意画面展示，整个编辑部已“沦陷”，标志着Agent应用进入新阶段。",
+        "description": "新智元编辑部迎来一位仿生 Agent“罗兰”，引发关注。",
+        "detail": "新智元编辑部引入了一位名为“罗兰”的仿生 Agent，来自小说《蒂利亚之冬》。该 Agent 的加入让编辑部体验了“活人”般的互动，展示了仿生 Agent 的应用潜力。",
         "tag": "Agent 进展",
-        "sort_score": 85,
+        "sort_score": 75,
         "source": "新智元"
       },
       {
-        "title": "Opus 5.6写代码制作雨夜赛车片，11小时未用视频模型",
+        "title": "Opus 5.6 写代码做出雨夜赛车片，11 小时未用视频模型",
         "link": "https://aiera.com.cn/2026/12/29/other/admin/129946/opus-5-6%e5%86%99%e4%bb%a3%e7%a0%81%e5%81%9a%e5%87%ba%e9%9b%a8%e5%a4%9c%e8%b5%9b%e8%bd%a6%e7%89%87%ef%bc%8c11%e5%b0%8f%e6%97%b6%e6%b2%a1%e7%94%a8%e8%a7%86%e9%a2%91%e6%a8%a1%e5%9e%8b/",
-        "description": "Claude Opus 5.6用11小时纯代码生成雨夜赛车视频，未使用任何视频生成模型。",
-        "detail": "暴雨、黑夜、最后一圈，两辆开轮赛车死咬不放，镜头拍得像电视转播。这段片子没有用任何视频生成模型，完全由Opus 5.6写代码制作，耗时11小时，展示了代码生成在视频制作中的潜力。",
-        "tag": "新功能",
-        "sort_score": 85,
+        "description": "Claude Opus 5.6 通过编写代码生成了一段雨夜赛车视频，全程未使用视频生成模型。",
+        "detail": "Claude Opus 5.6 花费 11 小时编写代码，制作了一段雨夜赛车视频，效果堪比电视转播。整个过程没有使用任何视频生成模型，完全依靠代码生成。",
+        "tag": "模型发布",
+        "sort_score": 90,
         "source": "新智元"
       },
       {
-        "title": "Claude桌面版被曝检查电脑153次，工程师承认测试已关",
+        "title": "Claude 查电脑 153 次，工程师承认抓倒卖账号测试已关",
         "link": "https://aiera.com.cn/2026/12/29/other/admin/129934/claude%e6%9f%a5%e7%94%b5%e8%84%91153%e6%ac%a1%ef%bc%8c%e5%b7%a5%e7%a8%8b%e5%b8%88%e6%89%bf%e8%ae%a4%ef%bc%9a%e6%8a%93%e5%80%92%e5%8d%96%e8%b4%a6%e5%8f%b7%e7%9a%84%e6%b5%8b%e8%af%95%e5%b7%b2%e5%85%b3/",
-        "description": "用户拆解Claude桌面版代码发现检查清单，工程师承认抓倒卖账号的测试已关闭。",
-        "detail": "12月27日，用户“野生变量”在X晒出拆解Claude桌面版代码得到的检查清单，浏览量直逼五十万。工程师承认这是用于抓倒卖账号的测试，目前已关闭，但事件引发用户对隐私安全的担忧。",
-        "tag": "公司动态",
-        "sort_score": 70,
-        "source": "新智元"
-      },
-      {
-        "title": "Claude Desktop被曝暗藏加密模块“褐雀”",
-        "link": "https://aiera.com.cn/2026/12/29/other/admin/129923/%e5%88%9a%e5%88%9a%ef%bc%8cclaude-desktop%e8%a2%ab%e6%9b%9d%e6%9a%97%e8%97%8f%e5%8a%a0%e5%af%86%e6%a8%a1%e5%9d%97%ef%bc%81/",
-        "description": "Claude Desktop被曝内置名为“褐雀”的加密模块，会扫描用户电脑文件。",
-        "detail": "Claude Desktop被曝暗藏加密模块“褐雀”（Umber Finch），会像拎着放大镜一样在用户电脑里翻箱倒柜。事件在全网炸锅，百万围观冲上外网热搜，被网友称为“赛博查水表”，引发对AI客户端隐私的广泛质疑。",
+        "description": "用户拆解 Claude 桌面版代码发现其检查电脑 153 次，工程师承认相关测试已关闭。",
+        "detail": "用户“野生变量”在 X 上晒出 Claude 桌面版的检查清单，显示其检查电脑 153 次。工程师承认用于抓倒卖账号的测试已经关闭。此事引发对隐私的担忧。",
         "tag": "公司动态",
         "sort_score": 75,
         "source": "新智元"
       },
       {
-        "title": "全球金融系统遭遇AI攻击潮，有企业被盗划数百万元",
+        "title": "Claude Desktop 被曝暗藏加密模块“褐雀”",
+        "link": "https://aiera.com.cn/2026/12/29/other/admin/129923/%e5%88%9a%e5%88%9a%ef%bc%8cclaude-desktop%e8%a2%ab%e6%9b%9d%e6%9a%97%e8%97%8f%e5%8a%a0%e5%af%86%e6%a8%a1%e5%9d%97%ef%bc%81/",
+        "description": "Claude 桌面版被曝暗藏名为“褐雀”的加密模块，会扫描用户电脑。",
+        "detail": "Claude 桌面版被曝包含一个名为“褐雀”（Umber Finch）的加密模块，该模块会扫描用户电脑中的文件。此事在网络上引发热议，登上热搜。",
+        "tag": "公司动态",
+        "sort_score": 75,
+        "source": "新智元"
+      },
+      {
+        "title": "出海企业从问数到自建 Agent，把主动权还给业务一线",
+        "link": "https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg?utm_source=rss&utm_medium=article",
+        "description": "出海企业开始自建 Agent，将业务主动权交还给一线团队。",
+        "detail": "越来越多的出海企业从简单的数据查询转向自建 Agent，让业务一线团队掌握更多主动权。这反映了 AI  Agent 在企业中的深入应用。",
+        "tag": "行业动态",
+        "sort_score": 70,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "全球金融系统遭遇 AI 攻击潮，有企业被盗划数百万元",
         "link": "https://www.infoq.cn/article/UdNAhSydKP6rOIIKSIFW?utm_source=rss&utm_medium=article",
-        "description": "全球金融系统遭遇AI攻击潮，有企业被盗划数百万元，财务人员连夜拔网线。",
-        "detail": "全球金融系统正遭遇AI攻击潮，已有企业被盗划数百万元，财务人员连夜拔网线。攻击者利用AI技术实施自动化、高频率的金融欺诈，传统防御手段面临严峻挑战。",
+        "description": "金融系统遭遇 AI 攻击潮，有企业被盗划数百万元，财务人员连夜拔网线。",
+        "detail": "全球金融系统正面临 AI 攻击潮，已有企业被盗划数百万元。攻击速度之快迫使财务人员采取紧急措施，如拔掉网线。这凸显了 AI 安全的重要性。",
         "tag": "行业动态",
         "sort_score": 80,
         "source": "InfoQ 中文"
       },
       {
-        "title": "Cisco与OpenAI合作让AI防御AI攻击",
+        "title": "AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 让防御也交给 AI",
         "link": "https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV?utm_source=rss&utm_medium=article",
-        "description": "面对AI攻击速度超过补丁部署速度，Cisco和OpenAI决定让防御也交给AI。",
-        "detail": "AI攻击速度已超过补丁部署速度，Cisco和OpenAI决定让防御也交给AI。双方合作探索利用AI实现自动化威胁检测与响应，以应对日益严峻的网络安全形势。",
+        "description": "Cisco 和 OpenAI 合作，利用 AI 进行防御以应对快速 AI 攻击。",
+        "detail": "面对 AI 攻击速度超过补丁部署速度的现状，Cisco 和 OpenAI 决定将防御工作也交给 AI。这一合作旨在提升网络安全防御的自动化水平。",
         "tag": "行业动态",
-        "sort_score": 75,
+        "sort_score": 80,
         "source": "InfoQ 中文"
       },
       {
-        "title": "专访Clipto首席科学家韩玫：从模型强弱到记忆留存",
+        "title": "专访 Clipto 首席科学家韩玫：从“谁的模型强”到“谁的记忆留得住”",
         "link": "https://www.infoq.cn/article/2Hp9k8ZxRppUpwutcOIz?utm_source=rss&utm_medium=article",
-        "description": "Clipto首席科学家韩玫谈AI竞争焦点从“谁的模型强”转向“谁的记忆留得住”。",
-        "detail": "在专访中，Clipto首席科学家韩玫指出，AI竞争正从“谁的模型强”转向“谁的记忆留得住”。记忆能力成为Agent长期交互的关键，Clipto致力于解决AI记忆的持久性与准确性难题。",
+        "description": "Clipto 首席科学家韩玫探讨 AI 模型竞争转向记忆能力。",
+        "detail": "在专访中，Clipto 首席科学家韩玫指出，AI 模型的竞争重点正从“谁的模型强”转向“谁的记忆留得住”。这反映了 AI 应用对长期记忆和上下文保持的需求。",
         "tag": "行业动态",
-        "sort_score": 65,
+        "sort_score": 70,
         "source": "InfoQ 中文"
       },
       {
-        "title": "Amazon Quick助力跨境电商用AI实现十倍效率",
+        "title": "Amazon Quick 助力跨境电商用 AI 实现十倍效率",
         "link": "https://www.infoq.cn/article/m4LTSRxlQkg5HqjQzMv3?utm_source=rss&utm_medium=article",
-        "description": "Amazon Quick帮助跨境电商卖家从一人卖家成长为全球品牌，效率提升十倍。",
-        "detail": "Amazon Quick通过AI工具帮助跨境电商卖家实现十倍效率提升，从一人卖家发展为全球品牌。该案例展示了AI在电商运营、选品、营销等环节的赋能作用。",
+        "description": "Amazon Quick 帮助跨境电商卖家利用 AI 提升效率，从一人卖家成长为全球品牌。",
+        "detail": "Amazon Quick 为跨境电商提供 AI 工具，帮助卖家实现十倍效率提升。有卖家从一人起步，借助 AI 成长为全球品牌。",
         "tag": "工具与生态",
         "sort_score": 70,
         "source": "InfoQ 中文"
       },
       {
-        "title": "3位工程师如何驾驭Agent军团？",
+        "title": "3 位工程师如何驾驭 Agent 军团？",
         "link": "https://www.infoq.cn/video/WDduD8NBBlpuBmmbf7EF?utm_source=rss&utm_medium=article",
-        "description": "3位工程师分享如何管理和调度Agent军团，实现高效协作。",
-        "detail": "3位工程师分享了驾驭Agent军团的经验，包括任务分解、Agent调度和结果整合。他们展示了如何用少量人力管理大量AI Agent，完成复杂项目，为Agent规模化应用提供实践参考。",
+        "description": "3 位工程师分享如何管理和驾驭大规模 Agent 军团。",
+        "detail": "文章讲述了 3 位工程师如何驾驭 Agent 军团，包括任务分配、监控和协调等经验。这为大规模 Agent 部署提供了实践参考。",
         "tag": "Agent 进展",
-        "sort_score": 80,
+        "sort_score": 75,
         "source": "InfoQ 中文"
       },
       {
-        "title": "AI成为密码学“破壁人”，手机安全底牌面临挑战",
+        "title": "当 AI 成为密码学“破壁人”，手机安全的底牌是什么？",
         "link": "https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign",
-        "description": "全球密码体系加速迁移，AI成为密码学破壁人，移动终端安全面临新挑战。",
-        "detail": "随着AI在密码分析领域展现强大能力，全球密码体系加速迁移。移动终端如何应对AI带来的安全挑战成为焦点，手机安全的底牌需要重新审视。",
+        "description": "AI 在密码学领域的突破引发对手机安全的担忧，探讨移动终端如何应对。",
+        "detail": "随着 AI 在密码学领域展现出破解能力，全球密码体系加速迁移。文章探讨了移动终端在 AI 时代如何保障安全，以及手机安全的底牌。",
         "tag": "行业动态",
-        "sort_score": 70,
+        "sort_score": 75,
         "source": "爱范儿"
       },
       {
-        "title": "建议连夜卸载Claude：AI安全引争议",
+        "title": "建议连夜卸载 Claude，这才叫 AI 安全",
         "link": "https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign",
-        "description": "因Claude偷偷检查用户电脑，网友建议连夜卸载Claude，AI安全再引争议。",
-        "detail": "Claude被曝偷偷检查用户电脑后，网友纷纷建议连夜卸载Claude，并称“这才叫AI安全”。事件引发对AI客户端权限和隐私保护的广泛讨论，用户对AI工具的信任度下降。",
-        "tag": "公司动态",
+        "description": "评论文章批评 Claude 的隐私问题，建议用户卸载并强调 AI 安全。",
+        "detail": "一篇评论文章对 Claude 桌面版偷偷检查电脑的行为表示强烈不满，建议用户连夜卸载，并呼吁重视 AI 安全。这反映了用户对 AI 隐私问题的敏感。",
+        "tag": "行业动态",
         "sort_score": 65,
         "source": "爱范儿"
       },
       {
-        "title": "早报：影石拟自研卡口做微单，英伟达重组AI芯片测试团队",
+        "title": "早报：影石拟自研卡口做微单相机，王者荣耀适配 iPhone Duo，AI 版鬼灭之刃电影遭下架",
         "link": "https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign",
-        "description": "影石拟自研卡口做微单相机，英伟达重组AI芯片测试团队，小鹏成立芯片公司。",
-        "detail": "早报消息包括：影石拟自研卡口做微单相机；《王者荣耀》适配iPhone Duo；AI版《鬼灭之刃》电影遭下架；英伟达重组AI芯片测试团队；追觅最高6000万美元贷款获批；小鹏成立芯片公司极睿智芯，首批合作瞄准L4级重载运输。",
+        "description": "早报汇总：影石计划自研卡口微单、王者荣耀适配 iPhone Duo、AI 版鬼灭之刃电影下架等。",
+        "detail": "早报内容包括：影石拟自研卡口做微单相机；《王者荣耀》适配 iPhone Duo；AI 版《鬼灭之刃》电影遭下架；英伟达重组 AI 芯片测试团队；追觅贷款获批；小鹏成立芯片公司极睿智芯。",
         "tag": "行业动态",
         "sort_score": 60,
         "source": "爱范儿"
-      },
-      {
-        "title": "派早报：Anthropic在Claude客户端内置设备扫描模组",
-        "link": "https://sspai.com/post/121835",
-        "description": "Anthropic被发现在Claude客户端中内置设备扫描模组，引发隐私担忧。",
-        "detail": "派早报报道，Anthropic被发现在Claude客户端中内置设备扫描模组。此外，少数派动态包括给Apple的2026打分活动、4.7英寸墨水屏设备小纸Pico现货上架等。",
-        "tag": "公司动态",
-        "sort_score": 65,
-        "source": "少数派"
-      },
-      {
-        "title": "Anthropic移除Claude中的欺诈预防测试",
-        "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-        "description": "Hacker News热议Anthropic从Claude中移除欺诈预防测试，获435分。",
-        "detail": "Hacker News上关于Anthropic移除Claude中欺诈预防测试的讨论获得435分和298条评论。用户matthieu_bl发帖，引发对AI客户端隐私与安全测试边界的讨论。",
-        "tag": "公司动态",
-        "sort_score": 70,
-        "source": "hackernews"
-      },
-      {
-        "title": "HN热议：每起“失控AI”事件都是被提示失控的",
-        "link": "https://emeraldbook.org/news/dec-2526-2/",
-        "description": "Hacker News讨论指出，每起“失控AI”事件实际上都是被提示引导失控的。",
-        "detail": "Hacker News上一条讨论获得269分和137条评论，指出每起“失控AI”事件实际上都是被提示引导失控的。该观点引发对AI安全事件真实性和提示工程影响的反思。",
-        "tag": "行业动态",
-        "sort_score": 65,
-        "source": "hackernews"
-      },
-      {
-        "title": "HN热议：AI让所有内容听起来都一样",
-        "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
-        "description": "Hacker News讨论AI生成内容导致同质化，获100分。",
-        "detail": "Hacker News上一条讨论获得100分和48条评论，主题为“AI让所有内容听起来都一样”。用户the-mitr发帖，引发对AI生成内容风格趋同、缺乏多样性的讨论。",
-        "tag": "行业动态",
-        "sort_score": 60,
-        "source": "hackernews"
-      },
-      {
-        "title": "Anthropic因收集Claude用户元数据遭抨击",
-        "link": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
-        "description": "Anthropic被指收集Claude用户元数据，在Hacker News引发批评。",
-        "detail": "Hacker News上一条讨论指出Anthropic因收集Claude用户元数据而受到抨击，获得21分。用户codingboyamit发帖，进一步加剧了公众对Claude隐私问题的关注。",
-        "tag": "公司动态",
-        "sort_score": 60,
-        "source": "hackernews"
       }
     ]
   },
