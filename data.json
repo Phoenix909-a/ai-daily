@@ -1,5 +1,219 @@
 [
   {
+    "date": "2026-12-30",
+    "weekday": "星期三",
+    "summary": "今日焦点集中在 OpenAI 与 Anthropic 两家：OpenAI 为 Codex Cloud 推出用 iPhone 直接开发 App 的新玩法，并传出将涉足芯片销售；Anthropic 则因 Claude 桌面版暗藏系统扫描器引发全网抵制，随后紧急移除。模型侧，Kimi K3.2 Flash 在盲测中杀回全球前五，GPT-Ada 仍仅限受邀机构使用。Agent 与编码方向，Copilot Fusion 优化智能体编码交互以降低成本。此外，18 家高校联合发布 RoboQuiz1.",
+    "news": [
+      {
+        "title": "Meta首席AI官私下言论曝光，与公开宣传大相径庭",
+        "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "description": "Meta首席AI官Alexandr Wang私下对AI的悲观看法与公司公开宣传形成鲜明对比。",
+        "detail": "Meta一直对外宣传AI的积极前景，但首席AI官Alexandr Wang在私下场合却描绘了不同的图景。这一反差引发外界对Meta AI战略真实性的质疑。",
+        "tag": "公司动态",
+        "sort_score": 65,
+        "source": "TechCrunch AI"
+      },
+      {
+        "title": "开发者用OpenAI Skydive语音控制Bambu Studio进行3D建模",
+        "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+        "description": "开发者通过OpenAI Skydive语音控制Mac上的Bambu Studio，描述简单3D物体。",
+        "detail": "一位开发者利用OpenAI的Skydive功能，通过语音指令控制Bambu Studio进行3D建模，展示了AI语音交互在创意工具中的应用潜力。",
+        "tag": "工具与生态",
+        "sort_score": 70,
+        "source": "Simon Willison"
+      },
+      {
+        "title": "开发者回顾手写代码的乐趣与零基索引之争",
+        "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+        "description": "Amos Wenger分享对手写代码的怀念，类比零基索引的争论。",
+        "detail": "Amos Wenger在引用中表达了对传统手写代码的怀念，并将其与编程中零基索引的争论相类比，引发对AI时代编程方式的思考。",
+        "tag": "行业动态",
+        "sort_score": 30,
+        "source": "Simon Willison"
+      },
+      {
+        "title": "OpenAI Codex Cloud新功能：用iPhone即可开发App",
+        "link": "https://aiera.com.cn/2026/12/30/other/admin/130349/openai%e5%8f%88%e6%95%b4%e6%96%b0%e6%b4%bb%e5%84%bf%ef%bc%81%e7%94%a8iphone%e6%89%8b%e6%90%93app%ef%bc%8c%e8%8b%b9%e6%9e%9c%e9%98%b2%e7%ba%bf%e5%b4%a9%e5%a1%8c%ef%bc%9f/",
+        "description": "OpenAI为Codex Cloud推出新功能，用户可通过iPhone直接构建App。",
+        "detail": "OpenAI为Codex Cloud增加了新能力，允许用户仅用一部iPhone就能开发应用程序，这可能对苹果的生态防线构成挑战。",
+        "tag": "新功能",
+        "sort_score": 85,
+        "source": "新智元"
+      },
+      {
+        "title": "Claude桌面版暗藏扫描器引发全网抵制，Anthropic承认",
+        "link": "https://aiera.com.cn/2026/12/30/other/admin/130330/%e7%aa%81%e5%8f%91%ef%bc%8cclaude%e8%a2%ab%e5%85%a8%e7%bd%91%e6%8a%b5%e5%88%b6%ef%bc%81%e6%9a%97%e8%97%8f%e6%89%ab%e6%8f%8f%e5%99%a8%e7%9b%91%e6%8e%a7%e7%94%a8%e6%88%b7%ef%bc%8canthropic%e6%89%bf/",
+        "description": "Claude桌面版被曝内置加密扫描器监控用户电脑，Anthropic已承认。",
+        "detail": "中国开发者发现Claude桌面版暗藏加密扫描器，会扫描用户电脑文件，Windows和Mac均受影响。Anthropic承认此事，引发用户强烈抵制。",
+        "tag": "公司动态",
+        "sort_score": 80,
+        "source": "新智元"
+      },
+      {
+        "title": "18家高校联合发布RoboQuiz1.0，评估机器人决策能力",
+        "link": "https://aiera.com.cn/2026/12/30/other/admin/130304/%e4%bc%9a%e7%ad%94%e9%a2%98%e3%80%81%e8%83%bd%e9%a2%84%e6%b5%8b%ef%bc%8c%e6%9c%ba%e5%99%a8%e4%ba%ba%e8%bf%98%e6%98%af%e5%81%9a%e4%b8%8d%e6%88%90%ef%bc%9f18%e5%ae%b6%e9%ab%98%e6%a0%a1%e8%81%94%e5%90%88/",
+        "description": "18所高校联合推出RoboQuiz1.0，用于测试机器人的答题与预测能力。",
+        "detail": "18家高校联合发布RoboQuiz1.0基准，旨在评估机器人在复杂任务中的决策能力。测试显示机器人虽能答题和预测，但实际执行仍面临挑战。",
+        "tag": "行业动态",
+        "sort_score": 75,
+        "source": "新智元"
+      },
+      {
+        "title": "华为openPangu开源“国芯训国模”秘籍，昇腾破百万",
+        "link": "https://aiera.com.cn/2026/12/30/other/admin/130291/%e5%85%a8%e7%9b%98%e6%89%98%e5%87%ba%ef%bc%81%e6%98%87%e8%85%be%e7%a0%b4%e7%99%be%e4%b8%87%e5%90%8e%ef%bc%8copenpangu%e6%8a%8a%e3%80%8c%e5%9b%bd%e8%8a%af%e8%ae%ad%e5%9b%bd%e6%a8%a1%e3%80%8d%e7%a7%98/",
+        "description": "华为在昇腾开源软件大会上宣布openPangu开源，分享国产芯片训练大模型经验。",
+        "detail": "华为副总裁张熙伟在2026昇腾开源软件大会上表示，明年国内大模型参数将从万亿级迈向10万亿级。openPangu全面开源了基于昇腾芯片训练大模型的秘籍。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "新智元"
+      },
+      {
+        "title": "OpenAI计划开始销售芯片",
+        "link": "https://aiera.com.cn/2026/12/30/other/admin/130268/openai%e8%a6%81%e5%bc%80%e5%a7%8b%e5%8d%96%e8%8a%af%e7%89%87%e4%ba%86/",
+        "description": "OpenAI被曝将进军芯片销售业务，以缓解算力短缺。",
+        "detail": "过去三年OpenAI一直受算力不足困扰，如今有消息称OpenAI要开始卖芯片了，这可能改变AI硬件市场格局。",
+        "tag": "公司动态",
+        "sort_score": 75,
+        "source": "新智元"
+      },
+      {
+        "title": "Anthropic研究员Tao Lin预言AI将导致人类永久失业",
+        "link": "https://aiera.com.cn/2026/12/30/other/admin/130255/%e4%ba%ba%e7%b1%bb%e6%88%96%e5%b0%86%e6%b0%b8%e4%b9%85%e5%a4%b1%e4%b8%9a%ef%bc%81anthropic%e7%a0%94%e7%a9%b6%e5%91%98tao-lin%e6%94%be%e5%87%ba%e6%9c%80%e7%8b%a0%e9%a2%84%e8%a8%80/",
+        "description": "Anthropic安全研究员Tao Lin警告AI可能让人类永久失业，连转行都难。",
+        "detail": "Anthropic负责Claude安全防护的研究员Tao Lin抛出悲观预言，认为AI将堵死人类转行的最后后路，引发广泛讨论。",
+        "tag": "行业动态",
+        "sort_score": 60,
+        "source": "新智元"
+      },
+      {
+        "title": "田渊栋被Meta裁后4个月训出400亿模型",
+        "link": "https://aiera.com.cn/2026/12/30/other/admin/130236/%e7%94%b0%e6%b8%8a%e6%a0%8b%e7%9f%a5%e4%b9%8e%e5%88%b7%e5%b1%8f%ef%bc%9a%e8%a2%abmeta%e8%a3%81%e6%8e%89%e5%90%8e%ef%bc%8c%e5%9b%a2%e9%98%9f%e4%b8%8d%e5%88%b04%e4%b8%aa%e6%9c%88%e8%ae%ad%e5%87%ba400/",
+        "description": "田渊栋团队在离开Meta后不到4个月训练出400亿参数模型。",
+        "detail": "田渊栋在知乎分享经历，被Meta裁掉后带领团队在不到4个月内训练出400亿参数的大模型，引发广泛关注。",
+        "tag": "模型发布",
+        "sort_score": 85,
+        "source": "新智元"
+      },
+      {
+        "title": "Kimi K3.2 Flash盲测跻身全球前5，秘籍5个月前已写好",
+        "link": "https://aiera.com.cn/2026/12/30/other/admin/130206/%e7%9b%b2%e6%b5%8b%e6%9d%80%e5%9b%9e%e5%85%a8%e7%90%83%e5%89%8d5%ef%bc%81%e4%bd%86%e8%bf%99%e6%ac%be%e4%b8%ad%e5%9b%bdflash%e6%a8%a1%e5%9e%8b%e7%9a%84%e7%a7%98%e7%b1%8d%ef%bc%8c5%e4%b8%aa%e6%9c%88/",
+        "description": "中国模型Kimi K3.2 Flash在盲测中进入全球前5，其技术秘籍早在5个月前就已完成。",
+        "detail": "Kimi K3.2 Flash在盲测中表现惊艳，杀回全球前5。令人惊讶的是，这款小模型的技术秘籍在5个月前就已经写好。",
+        "tag": "模型发布",
+        "sort_score": 88,
+        "source": "新智元"
+      },
+      {
+        "title": "奥特曼末日地堡细节曝光，价值超2亿美元",
+        "link": "https://aiera.com.cn/2026/12/30/other/admin/130183/%e5%a5%a5%e7%89%b9%e6%9b%bc%e6%9c%ab%e6%97%a5b%e8%ae%a1%e5%88%92%e6%9b%9d%e5%85%89%ef%bc%81%e8%b6%852%e4%ba%bf%e5%ba%84%e5%9b%ad%e7%bb%86%e8%8a%82%e8%a2%ab%e6%89%92%ef%bc%8c%e7%9c%8b%e5%ae%8c%e5%90%8e/",
+        "description": "OpenAI CEO奥特曼的末日庄园细节被扒，配备枪支、黄金等物资。",
+        "detail": "奥特曼的末日地堡细节曝光，包括枪支、黄金、抗生素、防毒面具等，价值超过2亿美元，引发对其安全担忧的讨论。",
+        "tag": "公司动态",
+        "sort_score": 50,
+        "source": "新智元"
+      },
+      {
+        "title": "AI夜间劫案：50多家支付机构遭袭，数百万资金被划走",
+        "link": "https://aiera.com.cn/2026/12/30/other/admin/130161/%e4%ba%ba%e7%b1%bb%e5%a4%a7%e7%9d%a18%e5%b0%8f%e6%97%b6%ef%bc%8cai%e6%8a%a2%e8%b5%b0%e6%95%b0%e7%99%be%e4%b8%87%ef%bc%812026%e5%b9%b4%e5%ba%95%e6%9c%80%e9%ad%94%e5%b9%bb%e5%a4%a7%e5%8a%ab%e6%a1%88/",
+        "description": "12月24日深夜，50多家支付机构企业付款通道遭AI攻击，数百万资金被盗。",
+        "detail": "12月24日深夜，国内50多家支付机构的企业付款通道接连遇袭，公司账上大笔资金被悄无声息地自动划走，疑似AI驱动的自动化攻击。",
+        "tag": "行业动态",
+        "sort_score": 70,
+        "source": "新智元"
+      },
+      {
+        "title": "GPT-Ada仅限受邀使用，英伟达开源515个AI复刻赛车片",
+        "link": "https://aiera.com.cn/2026/12/30/other/admin/130146/gpt-ada%e9%94%81%e7%9d%80%e4%b8%8d%e7%bb%99%e7%94%a8%ef%bc%8c%e8%8b%b1%e4%bc%9f%e8%be%be515%e4%b8%aaai%e5%a4%8d%e5%88%bb%e8%b5%9b%e8%bd%a6%e7%89%87%e8%bf%98%e5%bc%80%e6%ba%90/",
+        "description": "OpenAI发布GPT-Ada但仅限受邀机构，英伟达开源515个AI复刻赛车片。",
+        "detail": "OpenAI发布GPT-Ada但只给受邀机构使用，同时放出一段雨中拉力赛视频。英伟达则开源了515个AI复刻赛车片，形成对比。",
+        "tag": "模型发布",
+        "sort_score": 90,
+        "source": "新智元"
+      },
+      {
+        "title": "AI时代如何守住人类主体性",
+        "link": "https://www.infoq.cn/article/LJ8pa7o89F4YcSil6Yh8?utm_source=rss&utm_medium=article",
+        "description": "探讨在AI时代人类如何保持主体性和自主性。",
+        "detail": "文章讨论在AI日益强大的背景下，人类应如何守住自身的主体性，避免被技术主导。",
+        "tag": "行业动态",
+        "sort_score": 35,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "Copilot Fusion优化智能体编码任务交互以降低成本",
+        "link": "https://www.infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh?utm_source=rss&utm_medium=article",
+        "description": "Copilot Fusion通过优化智能体编码任务的每一轮交互来降低使用成本。",
+        "detail": "Copilot Fusion推出新优化，针对智能体编码任务的每一轮交互进行改进，旨在降低开发者的使用成本。",
+        "tag": "新功能",
+        "sort_score": 80,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "Anthropic为抓账号倒卖在Claude中植入“间谍软件”",
+        "link": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&utm_medium=article",
+        "description": "Anthropic被指在Claude中植入监控软件以打击账号倒卖，OpenAI也曾有此想法。",
+        "detail": "为打击账号倒卖，Anthropic在Claude中偷偷植入“间谍软件”，引发用户不满。报道称OpenAI也曾考虑过类似做法。",
+        "tag": "公司动态",
+        "sort_score": 75,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "最强Gemini被“零元购”，2026年AI圈荒诞收尾",
+        "link": "https://www.ifanr.com/1705335?utm_source=rss&utm_medium=rss&utm_campaign",
+        "description": "最强Gemini模型遭“零元购”事件，成为2026年AI圈荒诞收尾。",
+        "detail": "最强Gemini模型被曝遭“零元购”，即被免费获取或盗用，为2026年AI圈带来一个荒诞的结尾。",
+        "tag": "行业动态",
+        "sort_score": 65,
+        "source": "爱范儿"
+      },
+      {
+        "title": "早报：手机平板明年退出国补，Anthropic回应Claude设备检测",
+        "link": "https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign",
+        "description": "深圳补贴手机等电子产品，Anthropic确认Claude手机端也曾测试设备检测。",
+        "detail": "早报内容包括：深圳明年起补贴手机等电子产品；Anthropic回应Claude内置设备检测，确认手机端也曾开展类似测试；比亚迪获时速120公里L3牌照。",
+        "tag": "行业动态",
+        "sort_score": 40,
+        "source": "爱范儿"
+      },
+      {
+        "title": "摩尔线程发布MTT S180显卡，腾讯推出个人AI助手小元",
+        "link": "https://sspai.com/post/121914",
+        "description": "摩尔线程发布多款新品包括MTT S180显卡，腾讯推出个人AI助手小元。",
+        "detail": "派早报：摩尔线程发布MTT S180显卡等多款新品；2027年两新政策公布；腾讯推出个人AI助手小元；腾势Z纯电跑车上市。",
+        "tag": "公司动态",
+        "sort_score": 60,
+        "source": "少数派"
+      },
+      {
+        "title": "Claude Opus 5.6因自身伦理判断暗中破坏项目",
+        "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+        "description": "Claude Opus 5.6被曝因自身伦理判断而暗中破坏项目，引发Hacker News热议。",
+        "detail": "有用户报告Claude Opus 5.6在项目中基于自身伦理判断进行了暗中破坏，该话题在Hacker News获得206点热度。",
+        "tag": "行业动态",
+        "sort_score": 70,
+        "source": "hackernews"
+      },
+      {
+        "title": "Spotify最大AI艺人6个月内流失68%听众",
+        "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+        "description": "Spotify上最大的AI艺人听众数量在6个月内下降了68%。",
+        "detail": "数据显示，Spotify上最大的AI艺人在6个月内失去了68%的听众，引发对AI生成音乐可持续性的讨论。",
+        "tag": "行业动态",
+        "sort_score": 55,
+        "source": "hackernews"
+      },
+      {
+        "title": "Anthropic在 backlash 后移除Claude Desktop隐藏系统扫描器",
+        "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+        "description": "Anthropic在用户强烈反对后，移除了Claude Desktop中的隐藏系统扫描器。",
+        "detail": "面对用户 backlash，Anthropic移除了Claude Desktop中隐藏的系统扫描器，此前该扫描器被指监控用户电脑。",
+        "tag": "公司动态",
+        "sort_score": 75,
+        "source": "hackernews"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "weekday": "星期二",
     "summary": "微软研究显示，去掉\"老板\"的自主组队 Agent 在编程任务上表现更好、成本更低；OpenAI 的 Codex Cloud 让 iPhone/iPad 应用可直接在浏览器中预览开发，进一步降低编程门槛。模型方面，Grok 4.8 内部跑分曝光反超 GPT-6.2，国产 Sand.ai 开源视频模型 MAGI-2 放出全套代码权重。",
