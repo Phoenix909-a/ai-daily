@@ -1,5 +1,273 @@
 [
   {
+    "date": "2026-12-31",
+    "weekday": "星期四",
+    "summary": "谷歌两款 Gemini 4 模型（Carbon 与 Hydrogen）代码遭窃，公司向 SEC 发出史上首次最高级别安全事故警报，FBI 已介入调查。国产 AI 开源全球首个原生全双工 Agent 模型，可塞进 iPad 运行，对标 OpenAI ChatGPT Skydive。具身智能模型实现 200+ 任务零样本泛化、效率达 GPT-Ada 的 89 倍。Anthropic 基于结果的代码审核策略将回滚数量减少三分之二。超 1.",
+    "news": [
+      {
+        "title": "具身模型实现200+任务零样本泛化，效率达GPT-Ada的89倍",
+        "link": "https://www.qbitai.com/2026/12/520277.html",
+        "description": "具身智能模型在零样本泛化与效率上取得突破，性能超越GPT-Ada。",
+        "detail": "该具身模型在200多个任务上实现零样本泛化，效率达到GPT-Ada的89倍，展示了在机器人操控等场景的强大泛化能力。这一进展可能推动具身智能在真实环境中的落地应用。",
+        "tag": "模型发布",
+        "sort_score": 92,
+        "source": "量子位"
+      },
+      {
+        "title": "威云创达Day 0支持Sand.ai MAGI-2本地部署，加速AI视频创作",
+        "link": "https://www.qbitai.com/2026/12/520260.html",
+        "description": "威云创达宣布Day 0支持Sand.ai新一代模型MAGI-2的本地部署。",
+        "detail": "威云创达在MAGI-2发布当天即提供本地部署支持，旨在让前沿AI视频模型真正服务于生产环境。此举有望降低企业使用先进视频生成技术的门槛，加速AI视频创作技术落地。",
+        "tag": "工具与生态",
+        "sort_score": 78,
+        "source": "量子位"
+      },
+      {
+        "title": "谷歌Gemini 4代码被盗，公司史上首次拉响最高级别安全警报",
+        "link": "https://aiera.com.cn/2026/12/31/other/admin/130550/%e7%aa%81%e5%8f%91%ef%bc%81gemini-4%e4%bb%a3%e7%a0%81%e5%9c%a3%e8%af%9e%e8%a2%ab%e7%9b%97%ef%bc%8c%e8%b0%b7%e6%ad%8c%e6%8b%89%e5%93%8d%e6%9c%80%e9%ab%98%e8%ad%a6%e6%8a%a5/",
+        "description": "谷歌两款Gemini 4模型代码被盗，公司向SEC发出最高级别安全事故警报。",
+        "detail": "北京时间12月29日晚，谷歌承认Gemini 4 Carbon和Gemini 4 Hydrogen的代码副本被黑客窃取。谷歌对普通用户称业务照常，但向美国证监会拉响公司史上首次最高级别安全事故警报，FBI已介入调查。",
+        "tag": "公司动态",
+        "sort_score": 95,
+        "source": "新智元"
+      },
+      {
+        "title": "谷歌承认两款Gemini最强模型代码被盗，AI格局或遭颠覆",
+        "link": "https://aiera.com.cn/2026/12/31/other/admin/130539/%e7%aa%81%e5%8f%91%ef%bc%8c%e8%b0%b7%e6%ad%8c%e6%89%bf%e8%ae%a4%e4%b8%a4%e6%ac%begemini%e6%9c%80%e5%bc%ba%e6%a8%a1%e5%9e%8b%e4%bb%a3%e7%a0%81%e8%a2%ab%e7%9b%97%ef%bc%81ai%e6%a0%bc%e5%b1%80%e6%81%90/",
+        "description": "谷歌紧急公告承认Gemini 4 Carbon和Hydrogen代码被窃，引发行业震动。",
+        "detail": "谷歌发布公告称，黑客入侵系统直接拷走了两款最强模型Gemini 4 Carbon和Gemini 4 Hydrogen的代码副本。此次代码泄露可能对AI竞争格局产生深远影响，安全专家担忧黑客可能利用这些代码进行恶意开发。",
+        "tag": "公司动态",
+        "sort_score": 95,
+        "source": "新智元"
+      },
+      {
+        "title": "北大数学教授宣称攻克数学大一统，GitHub惊现1816万行代码",
+        "link": "https://aiera.com.cn/2026/12/31/other/admin/130522/%e5%88%9a%e5%88%9a%ef%bc%8c%e5%8c%97%e5%a4%a7%e6%95%b0%e5%ad%a6%e6%95%99%e6%8e%88%e5%ae%a3%e7%a7%b0%e6%94%bb%e5%85%8b%e6%95%b0%e5%ad%a6%e5%a4%a7%e4%b8%80%e7%bb%9f%ef%bc%81%e5%8c%bf%e5%90%8d%e8%80%85gi/",
+        "description": "北大数学教授宣布用AI攻克朗兰兹纲领，匿名者同步开源1816万行代码。",
+        "detail": "北京大学数学教授宣称在AI辅助下攻克了数学界“大一统理论”朗兰兹纲领，同时匿名者在GitHub上发布了1816万行验证代码。这一成果若被证实，将是数学与AI交叉领域的里程碑事件。",
+        "tag": "行业动态",
+        "sort_score": 90,
+        "source": "新智元"
+      },
+      {
+        "title": "谷歌芯片追击英伟达，7000亿AI算力星战开打",
+        "link": "https://aiera.com.cn/2026/12/31/other/admin/130499/%e8%b0%b7%e6%ad%8c%e8%8a%af%e7%89%87%e8%bf%bd%e5%87%bb%e8%8b%b1%e4%bc%9f%e8%be%be%ef%bc%817000%e4%ba%bfai%e7%ae%97%e5%8a%9b%e6%98%9f%e6%88%98%e5%bc%80%e6%89%93/",
+        "description": "谷歌加大AI芯片投入，挑战英伟达市场主导地位，算力竞争升级。",
+        "detail": "英伟达此前占据全球AI芯片市场八到九成份额，但谷歌正加速自研芯片并扩大部署，计划投入7000亿美元构建AI算力基础设施。这场算力军备竞赛可能重塑AI硬件供应链格局。",
+        "tag": "行业动态",
+        "sort_score": 85,
+        "source": "新智元"
+      },
+      {
+        "title": "英伟达世界模型补物理课，16B模型固体力学预测追平64B",
+        "link": "https://aiera.com.cn/2026/12/31/other/admin/130488/%e8%8b%b1%e4%bc%9f%e8%be%be%e7%bb%99%e4%b8%96%e7%95%8c%e6%a8%a1%e5%9e%8b%e8%a1%a5%e7%89%a9%e7%90%86%e8%af%be%ef%bc%8c16b%e5%9c%a8%e5%9b%ba%e4%bd%93%e5%8a%9b%e5%ad%a6%e5%9c%ba%e6%99%af%e9%a2%84/",
+        "description": "英伟达16B世界模型在固体力学场景预测中性能追平64B模型。",
+        "detail": "英伟达为视频世界模型引入物理约束，仅需5帧实拍画面和场景描述即可预测未来5秒的物理运动。在固体力学场景中，16B参数模型预测效果追平64B模型，展示了小模型在物理推理上的潜力。",
+        "tag": "模型发布",
+        "sort_score": 88,
+        "source": "新智元"
+      },
+      {
+        "title": "国产纯血GPU硬核突围，96GB光追神卡跑千亿AI推理狂飙7倍",
+        "link": "https://aiera.com.cn/2026/12/31/other/admin/130475/%e5%9b%bd%e4%ba%a7%e7%ba%af%e8%a1%80gpu%e7%a1%ac%e6%a0%b8%e7%aa%81%e5%9b%b4%ef%bc%8196gb%e5%85%89%e8%bf%bd%e7%a5%9e%e5%8d%a1%e8%b7%91%e5%8d%83%e4%ba%bfai%ef%bc%8c%e6%8e%a8%e7%90%86%e7%8b%82%e9%a3%997/",
+        "description": "国产GPU实现突破，96GB显存光追卡支持千亿参数AI推理，性能提升7倍。",
+        "detail": "在外部算力封锁加剧的背景下，国产纯血GPU推出96GB显存的光追显卡，可运行千亿参数AI模型，推理速度提升7倍。该进展标志着中国AI算力自主化迈出重要一步。",
+        "tag": "行业动态",
+        "sort_score": 86,
+        "source": "新智元"
+      },
+      {
+        "title": "数学大一统理论或已被AI攻克，Anthropic数学家与Claude联手证明黎曼猜想",
+        "link": "https://aiera.com.cn/2026/12/31/other/admin/130431/%e7%aa%81%e5%8f%91%ef%bc%9a%e6%95%b0%e5%ad%a6%e3%80%8c%e5%a4%a7%e4%b8%80%e7%bb%9f%e7%90%86%e8%ae%ba%e3%80%8d%e6%88%96%e5%b7%b2%e8%a2%abai%e5%bd%bb%e5%ba%95%e6%94%bb%e5%85%8b%ef%bc%81/",
+        "description": "Anthropic数学家与Claude合作给出黎曼猜想证明，代码达1700万行。",
+        "detail": "上个月，Anthropic数学家Levent Alpöge与Claude联手给出了黎曼猜想的证明，供计算机核验的代码长达1700万行。结合北大教授的最新宣称，AI在数学基础理论领域的突破正引发广泛关注。",
+        "tag": "行业动态",
+        "sort_score": 90,
+        "source": "新智元"
+      },
+      {
+        "title": "全球首个原生全双工Agent模型开源，国产AI可塞进iPad",
+        "link": "https://aiera.com.cn/2026/12/31/other/admin/130410/%e8%b5%b6%e8%b6%85skydive%ef%bc%81%e5%85%a8%e7%90%83%e9%a6%96%e4%b8%aa%e5%8e%9f%e7%94%9f%e5%85%a8%e5%8f%8c%e5%b7%a5agent%e6%a8%a1%e5%9e%8b%e5%bc%80%e6%ba%90%ef%bc%8c%e5%9b%bd%e4%ba%a7ai%e7%ab%9f/",
+        "description": "国产团队开源全球首个原生全双工Agent模型，可在iPad等端侧运行。",
+        "detail": "该模型支持全双工交互，能实时响应语音和桌面操作，性能赶超OpenAI的Skydive。模型体积优化后可塞进iPad等移动设备，展示了国产AI在端侧Agent领域的竞争力。",
+        "tag": "模型发布",
+        "sort_score": 93,
+        "source": "新智元"
+      },
+      {
+        "title": "Claude Code创造者已不怎么用命令行，转向Projects和Tag",
+        "link": "https://aiera.com.cn/2026/12/31/other/admin/130391/%e9%80%a0claude-code%e7%9a%84%e4%ba%ba%ef%bc%8c%e5%b7%b2%e7%bb%8f%e4%b8%8d%e6%80%8e%e4%b9%88%e7%94%a8%e5%91%bd%e4%bb%a4%e8%a1%8c%e4%ba%86/",
+        "description": "Claude Code作者透露95%工作转向Projects，仅5%使用命令行。",
+        "detail": "Claude Code的创造者Boris Cherny表示，他已将95%的工作迁移到Projects中完成，仅5%使用Tag，不再依赖大量终端标签页。这反映了AI编程工具正在重塑开发者的工作流。",
+        "tag": "工具与生态",
+        "sort_score": 75,
+        "source": "新智元"
+      },
+      {
+        "title": "数学圈惊传王虹与Anthropic数学大神订婚",
+        "link": "https://aiera.com.cn/2026/12/31/other/admin/130378/%e6%95%b0%e5%ad%a6%e5%9c%88%e6%83%8a%e4%bc%a0%e5%a4%a7%e7%93%9c%ef%bc%81%e7%8e%8b%e8%99%b9%e8%a2%ab%e6%9b%9d%e4%b8%8eanthropic%e6%95%b0%e5%ad%a6%e5%a4%a7%e7%a5%9e%e8%ae%a2%e5%a9%9a%ef%bc%9f/",
+        "description": "中国菲尔兹奖得主王虹被曝与Anthropic数学家Levent Alpöge订婚。",
+        "detail": "数学圈传出八卦，中国菲尔兹奖得主王虹与Anthropic数学家Levent Alpöge订婚。两人被称为人类智力天花板的“神仙组合”，但消息尚未得到本人证实。",
+        "tag": "行业动态",
+        "sort_score": 30,
+        "source": "新智元"
+      },
+      {
+        "title": "王虹和Levent Alpoge是男女朋友？数学圈八卦引热议",
+        "link": "https://aiera.com.cn/2026/12/31/other/admin/130362/%e7%8e%8b%e8%99%b9%e5%92%8clevent-alpoge%e6%98%af%e7%94%b7%e5%a5%b3%e6%9c%8b%e5%8f%8b%ef%bc%9f%ef%bc%9f/",
+        "description": "王虹与Levent Alpoge的恋情传闻引发数学圈和AI圈广泛讨论。",
+        "detail": "继订婚传闻后，更多关于王虹和Levent Alpoge关系的八卦流出，称两人是男女朋友。这一消息在社交媒体上迅速传播，但缺乏可靠信源。",
+        "tag": "行业动态",
+        "sort_score": 25,
+        "source": "新智元"
+      },
+      {
+        "title": "黑客已用上Agent，企业还跑着20年前代码？腾讯云专家谈AI时代攻防失衡",
+        "link": "https://www.infoq.cn/article/Mp45OWoI4KeVqE0EyLcg?utm_source=rss&utm_medium=article",
+        "description": "腾讯云专家指出黑客利用Agent攻击，而企业系统陈旧导致攻防失衡。",
+        "detail": "腾讯云安全专家表示，攻击者已开始使用AI Agent进行自动化攻击，而许多企业仍在运行20年前的代码，防御能力严重滞后。AI时代的网络安全攻防失衡问题亟待解决。",
+        "tag": "行业动态",
+        "sort_score": 70,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "Anthropic用结果导向策略审核代码，回滚数量减少三分之二",
+        "link": "https://www.infoq.cn/article/FC5OgZvht6phZr84pN7y?utm_source=rss&utm_medium=article",
+        "description": "Anthropic采用基于结果的代码审核策略，将回滚次数降低三分之二。",
+        "detail": "Anthropic分享了其代码审核实践：通过基于结果的策略，让AI辅助审核代码变更，使回滚数量减少了三分之二。这一方法提升了代码质量和开发效率。",
+        "tag": "公司动态",
+        "sort_score": 72,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "groundcover推出Investigations功能，面向值班工程师和AI代理",
+        "link": "https://www.infoq.cn/article/z6R4GrPh5TCJPF5XNMdF?utm_source=rss&utm_medium=article",
+        "description": "groundcover发布Investigations功能，帮助值班工程师和AI代理排查问题。",
+        "detail": "可观测性平台groundcover推出Investigations功能，旨在为值班工程师和AI代理提供自动化调查能力，加速故障定位与根因分析。",
+        "tag": "新功能",
+        "sort_score": 68,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "转转AI业务大表迁入OceanBase，三步调优从1200GB降至200GB",
+        "link": "https://www.infoq.cn/article/xJvXl5Vf6PQTLOi2PrOz?utm_source=rss&utm_medium=article",
+        "description": "转转将AI业务大表迁移至OceanBase，通过三步调优压缩数据量至200GB。",
+        "detail": "转转分享了将AI业务大表从1200GB迁移到OceanBase并调优至200GB的实战经验，涉及存储优化、索引设计和查询优化等步骤，为大规模AI业务的数据管理提供参考。",
+        "tag": "工具与生态",
+        "sort_score": 65,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "Storybook 11正式发布，新增智能体能力与无界面CLI",
+        "link": "https://www.infoq.cn/article/Sa38hhtJwuwAYudziL4m?utm_source=rss&utm_medium=article",
+        "description": "Storybook 11发布，引入智能体能力、CSF 4 Factory API和无界面CLI。",
+        "detail": "前端组件开发工具Storybook发布11版本，新增智能体能力以辅助组件开发，同时推出CSF 4 Factory API和无界面CLI，提升开发自动化水平。",
+        "tag": "新功能",
+        "sort_score": 70,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "谷歌两款Gemini 4模型代码被盗，FBI介入调查",
+        "link": "https://www.infoq.cn/article/EKrP3lY7L47yR1dtyWE4?utm_source=rss&utm_medium=article",
+        "description": "谷歌Gemini 4代码失窃案升级，FBI已介入调查。",
+        "detail": "谷歌两款Gemini 4模型代码被盗事件持续发酵，FBI已正式介入调查。此次泄露涉及谷歌最先进的AI模型，可能对国家安全和商业竞争产生重大影响。",
+        "tag": "公司动态",
+        "sort_score": 95,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "实测MAGI-2.5：AI自己当导演拍跨年动画，创意都省了",
+        "link": "https://www.ifanr.com/1705670?utm_source=rss&utm_medium=rss&utm_campaign",
+        "description": "MAGI-2.5实测显示AI可自主担任导演完成跨年动画制作。",
+        "detail": "爱范儿实测Sand.ai的MAGI-2.5模型，发现其能自主完成从创意到成片的动画制作流程，用户只需给出简单指令。这展示了AI视频生成工具在创意工作流中的高度自动化潜力。",
+        "tag": "对比评测",
+        "sort_score": 80,
+        "source": "爱范儿"
+      },
+      {
+        "title": "早报：华为营收预计破万亿，超1.8万GitHub仓库采用拒绝Claude许可",
+        "link": "https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign",
+        "description": "华为今年营收预计破万亿；超1.8万个GitHub仓库采用“拒绝Claude”许可。",
+        "detail": "早报汇总：华为预计2026年营收突破万亿；微信聊天记录云备份曝光；超过1.8万个GitHub仓库采用“拒绝Claude”许可，反映开发者对AI代码使用的态度分化。另有Anthropic拦下入侵尝试、Counterpoint预测2035年物理AI设备出货超3500万台等。",
+        "tag": "行业动态",
+        "sort_score": 75,
+        "source": "爱范儿"
+      },
+      {
+        "title": "派早报：阿里巴巴推出Qwen系列新款模型，deepin 27正式版发布",
+        "link": "https://sspai.com/post/121983",
+        "description": "阿里巴巴发布Qwen系列新模型；deepin 27正式版上线；Pixel移除AI拍摄指导。",
+        "detail": "阿里巴巴推出Qwen系列新款模型，具体参数未披露；deepin 27操作系统正式版发布；谷歌Pixel系列将移除AI拍摄指导功能。",
+        "tag": "模型发布",
+        "sort_score": 85,
+        "source": "少数派"
+      },
+      {
+        "title": "传Grok蒸馏Claude，马斯克炮轰媒体；MiniMax披露AI攻防实践",
+        "link": "http://www.geekpark.net/news/376183",
+        "description": "纽约时报称SpaceX用Anthropic模型训练Grok，马斯克否认；MiniMax推网络安全方案。",
+        "detail": "《纽约时报》报道称SpaceX工程师曾使用Anthropic模型训练Grok，马斯克炮轰该报道。同时，MiniMax披露内部AI攻防实践并推出网络安全解决方案；《变形金刚8》计划2027年开拍。",
+        "tag": "公司动态",
+        "sort_score": 78,
+        "source": "极客公园"
+      },
+      {
+        "title": "OpenAI想让iPhone五分钟自制App，告别应用商店",
+        "link": "http://www.geekpark.net/news/376182",
+        "description": "OpenAI探索让用户在iPhone上五分钟生成App，可能颠覆应用商店模式。",
+        "detail": "OpenAI提出新构想：用户只需一句话，AI即可在五分钟内生成所需App，从而取代传统应用商店。这一愿景若实现，将彻底改变移动应用生态。",
+        "tag": "新功能",
+        "sort_score": 82,
+        "source": "极客公园"
+      },
+      {
+        "title": "Anthropic用Glistening Summit替换间谍软件Umber Finch",
+        "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+        "description": "Anthropic被指用Glistening Summit替换此前的间谍软件Umber Finch。",
+        "detail": "Hacker News讨论指出，Anthropic用名为Glistening Summit的新组件替换了此前被曝光的间谍软件Umber Finch。该话题引发对AI公司隐私实践的关注。",
+        "tag": "公司动态",
+        "sort_score": 60,
+        "source": "hackernews"
+      },
+      {
+        "title": "用户可请求获取Claude数据，Hacker News热议",
+        "link": "https://declauding.org/",
+        "description": "Claude用户可申请导出个人数据，引发隐私讨论。",
+        "detail": "Hacker News上关于“Request Your Claude Data”的帖子获得235点，用户可请求获取Claude相关数据。这反映了用户对AI服务数据透明度的关注。",
+        "tag": "公司动态",
+        "sort_score": 55,
+        "source": "hackernews"
+      },
+      {
+        "title": "Anthropic Claude Desktop面临隐私集体诉讼",
+        "link": "https://www.hallattorneys.com/dockets/anthropic",
+        "description": "Claude Desktop因隐私问题遭遇集体诉讼，Hacker News热议。",
+        "detail": "Anthropic的Claude Desktop应用面临隐私集体诉讼投诉，Hacker News帖子获得165点。诉讼具体细节未披露，但涉及用户数据收集与使用。",
+        "tag": "公司动态",
+        "sort_score": 62,
+        "source": "hackernews"
+      },
+      {
+        "title": "人类指挥的Agent集群声称发现奥斯汀市大量欺诈行为",
+        "link": "https://twitter.com/atxdatadigger/status/2131392602280694217",
+        "description": "一个由人类指挥的AI Agent集群声称在奥斯汀市发现大量欺诈。",
+        "detail": "Hacker News讨论了一个人类指挥的Agent集群项目，声称通过自动化分析发现了奥斯汀市政府的大量欺诈行为。该案例展示了Agent集群在审计和调查领域的应用潜力。",
+        "tag": "Agent 进展",
+        "sort_score": 72,
+        "source": "hackernews"
+      },
+      {
+        "title": "Claude被指发布第二个指纹追踪器",
+        "link": "https://twitter.com/omeragoldberg/status/2138060760173490359",
+        "description": "Claude被曝发布第二个指纹追踪器，引发隐私担忧。",
+        "detail": "Hacker News帖子指出Claude发布了第二个指纹追踪器，可能用于用户识别。此前已有类似争议，此次再添隐私疑虑。",
+        "tag": "公司动态",
+        "sort_score": 58,
+        "source": "hackernews"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "weekday": "星期三",
     "summary": "今日焦点集中在模型安全与数据政策：Anthropic 收紧 Claude Opus 5.6 的零数据保留政策，并因桌面版暗藏扫描器引发全网抵制；Google 确认 Gemini 4 代码遭窃。国内方面，阿里发布语音模型 Qwen-Audio-4 称语音合成登顶全球第一，小米推出通用机器人基座模型 Xiaomi-Robotics-2，高德开源具身仿真平台 ABot-Sim 0。OpenAI 则被曝将进军芯片销售，并为 Codex Cloud 增加用 iPhone 手搓 App 的新玩法。",
