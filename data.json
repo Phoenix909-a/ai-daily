@@ -2,42 +2,78 @@
   {
     "date": "2027-01-01",
     "weekday": "星期五",
-    "summary": "SpaceX 向 Ultra 订阅用户开放 Grok 5 测试版，首次回复速度提升约 60%，号称媲美友商旗舰模型。InfoQ 报道 Strands Evals 治理框架优化，在提升智能体成功率的同时降低 token 消耗。腾讯发全员信宣布所有业务站上 AI 前线、重启创业。社区方面，自托管 AI 地下城主项目 Open Game Master 引发 Hacker News 讨论。",
+    "summary": "今日最重磅的消息是 SpaceX 向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版，官方称首次回复速度提升约 60%。与此同时，OpenAI 桌面端被曝在用户关闭分析选项后仍上传本地代码，Anthropic 则披露了第二起 Claude 数据泄露事件，隐私问题成为今日焦点。Agent 侧，Strands Evals 的治理框架优化在提升智能体成功率的同时降低了 token 消耗。产品层面，Claude 上线实时翻译功能。社区方面，面向科学发现的 AI 基础模型 Apodex Flash 在 Hacker News 引发小范围讨论。",
     "news": [
+      {
+        "title": "OpenAI 桌面应用被曝无视隐私设置仍上传本地代码",
+        "link": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+        "description": "OpenAI 桌面应用在用户选择退出后仍将本地代码和项目文件发送至服务器。",
+        "detail": "OpenAI 的 ChatGPT 和 Codex 桌面应用被曝出在用户明确选择隐私退出后，仍将本地代码变更和项目文件上传至其服务器。这一行为引发了关于用户隐私和数据安全的严重担忧，可能影响开发者对 OpenAI 工具的信任。",
+        "tag": "公司动态",
+        "sort_score": 70,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Anthropic 披露第二起 Claude 数据泄露事件",
+        "link": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+        "description": "Anthropic 披露涉及欺诈检测供应商 Sift 的 Claude 数据泄露，可追溯至 2024 年夏季。",
+        "detail": "Anthropic 披露了第二起与 Claude 相关的数据泄露事件，涉及欺诈检测供应商 Sift。该泄露事件可追溯至 2024 年夏季，可能暴露了部分用户数据。这是 Anthropic 近期披露的又一起安全事件，引发对其数据保护措施的关注。",
+        "tag": "公司动态",
+        "sort_score": 65,
+        "source": "The Decoder"
+      },
+      {
+        "title": "Optimus 3、Grok 5 与 2027 年 AI 预测汇总",
+        "link": "https://tldr.tech/tech/2027-01-01",
+        "description": "汇总了 Optimus 3 机器人、Grok 5 模型以及 2027 年 AI 行业预测等热点话题。",
+        "detail": "该新闻汇总了近期 AI 领域的多个热点，包括特斯拉 Optimus 3 人形机器人、SpaceX 的 Grok 5 模型，以及对 2027 年 AI 发展的预测。内容涵盖硬件、模型和行业趋势，为读者提供开年 AI 动态概览。",
+        "tag": "行业动态",
+        "sort_score": 60,
+        "source": "TLDR AI"
+      },
+      {
+        "title": "Claude 上线实时翻译功能",
+        "link": "https://www.producthunt.com/products/claude",
+        "description": "Claude 推出实时翻译功能，支持多语言即时互译。",
+        "detail": "Anthropic 为 Claude 增加了实时翻译功能，用户可以在对话中实现多语言即时互译。该功能有望提升跨语言沟通效率，是 Claude 在实用工具方向的重要扩展。",
+        "tag": "新功能",
+        "sort_score": 80,
+        "source": "Product Hunt"
+      },
       {
         "title": "Strands Evals 治理框架优化提升智能体成功率并降低 token 消耗",
         "link": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article",
-        "description": "Strands Evals 优化治理框架，智能体成功率提高且 token 用量减少。",
-        "detail": "Strands Evals 对其治理框架进行了优化，在提升智能体任务成功率的同时显著降低了 token 使用量。该改进有助于降低智能体运行成本并提高可靠性，对 Agent 开发者具有实用价值。",
+        "description": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量。",
+        "detail": "Strands Evals 对其治理框架进行了优化，在提升智能体任务成功率的同时显著降低了 token 消耗。这一改进有助于降低智能体运行成本，并提高其可靠性和效率，对智能体框架的落地应用具有积极意义。",
         "tag": "Agent 进展",
         "sort_score": 85,
         "source": "InfoQ 中文"
       },
       {
-        "title": "全球 AI 大佬新年立 Flag，行业年度展望引关注",
+        "title": "2027 年全球 AI 大佬集体立下开年 Flag",
         "link": "https://www.infoq.cn/article/vNw7VdFXOToJl4x4F4GP?utm_source=rss&utm_medium=article",
-        "description": "2027 年首日，全球 AI 一线大佬集体立下开年 Flag，引发行业关注。",
-        "detail": "2027 年第一天，全球 AI 领域一线大佬集体发布新年目标与展望，内容涵盖模型研发、产品落地和行业趋势。这些 Flag 被存档待验，成为观察年度 AI 走向的风向标。",
+        "description": "全球 AI 一线大佬在 2027 年第一天集体发表新年目标，存档待验。",
+        "detail": "2027 年第一天，全球 AI 领域的一线领袖集体立下开年 Flag，涵盖技术突破、产品发布和行业愿景等。这些目标被存档以待年底验证，反映了行业对新年发展的预期和信心。",
         "tag": "行业动态",
-        "sort_score": 65,
+        "sort_score": 55,
         "source": "InfoQ 中文"
       },
       {
-        "title": "SpaceX 推出 Grok 5 测试版，首次回复速度提升约六成",
+        "title": "SpaceX 推出 Grok 5 测试版，腾讯全员信要求所有业务站上 AI 前线",
         "link": "http://www.geekpark.net/news/376244",
-        "description": "SpaceX 向 Ultra 订阅用户开放 Grok 5 测试版，首次回复速度提升约六成。",
-        "detail": "SpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版，并推出 Grok Bot。公司称新模型媲美友商旗舰模型，首次回复速度提升约六成。同日腾讯发全员信称所有业务站上 AI 前线并重启创业，另有全球 3.5 亿部 iPhone 面临安全威胁的消息。",
+        "description": "SpaceX 发布 Grok 5 测试版，腾讯发全员信推动 AI 转型，全球 3.5 亿部 iPhone 面临安全威胁。",
+        "detail": "SpaceX 向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版，并推出 Grok Bot，首次回复速度提升约六成。同时，腾讯发布全员信，要求所有业务站上 AI 前线并重启创业精神。此外，全球 3.5 亿部 iPhone 被曝面临安全威胁。",
         "tag": "模型发布",
         "sort_score": 95,
         "source": "极客公园"
       },
       {
-        "title": "Open Game Master：自托管 D&D 服务器与 AI 地下城主",
-        "link": "https://opengamemaster.com/",
-        "description": "开源项目 Open Game Master 提供自托管 D&D 服务器，由 AI 担任地下城主。",
-        "detail": "Open Game Master 是一个自托管的 D&D 服务器项目，利用 AI 担任地下城主（DM），可自动生成剧情与回应玩家行动。该项目在 Hacker News 获得 34 分和 28 条评论，展示了 AI 在桌面角色扮演游戏中的应用潜力。",
-        "tag": "工具与生态",
-        "sort_score": 72,
+        "title": "Apodex Flash 发布：面向科学发现的 AI 基础模型",
+        "link": "https://www.apodex.com/flash",
+        "description": "Apodex Flash 是一款专为科学发现设计的 AI 基础模型。",
+        "detail": "Apodex Flash 作为一款 AI 基础模型亮相，专注于科学发现领域。该模型旨在加速科研过程中的假设生成与实验设计，可能为科学研究提供新的 AI 工具。目前该新闻在 Hacker News 上获得少量关注。",
+        "tag": "模型发布",
+        "sort_score": 90,
         "source": "hackernews"
       }
     ]
