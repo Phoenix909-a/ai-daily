@@ -1,5 +1,48 @@
 [
   {
+    "date": "2027-01-01",
+    "weekday": "星期五",
+    "summary": "SpaceX 向 Ultra 订阅用户开放 Grok 5 测试版，首次回复速度提升约 60%，号称媲美友商旗舰模型。InfoQ 报道 Strands Evals 治理框架优化，在提升智能体成功率的同时降低 token 消耗。腾讯发全员信宣布所有业务站上 AI 前线、重启创业。社区方面，自托管 AI 地下城主项目 Open Game Master 引发 Hacker News 讨论。",
+    "news": [
+      {
+        "title": "Strands Evals 治理框架优化提升智能体成功率并降低 token 消耗",
+        "link": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article",
+        "description": "Strands Evals 优化治理框架，智能体成功率提高且 token 用量减少。",
+        "detail": "Strands Evals 对其治理框架进行了优化，在提升智能体任务成功率的同时显著降低了 token 使用量。该改进有助于降低智能体运行成本并提高可靠性，对 Agent 开发者具有实用价值。",
+        "tag": "Agent 进展",
+        "sort_score": 85,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "全球 AI 大佬新年立 Flag，行业年度展望引关注",
+        "link": "https://www.infoq.cn/article/vNw7VdFXOToJl4x4F4GP?utm_source=rss&utm_medium=article",
+        "description": "2027 年首日，全球 AI 一线大佬集体立下开年 Flag，引发行业关注。",
+        "detail": "2027 年第一天，全球 AI 领域一线大佬集体发布新年目标与展望，内容涵盖模型研发、产品落地和行业趋势。这些 Flag 被存档待验，成为观察年度 AI 走向的风向标。",
+        "tag": "行业动态",
+        "sort_score": 65,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "SpaceX 推出 Grok 5 测试版，首次回复速度提升约六成",
+        "link": "http://www.geekpark.net/news/376244",
+        "description": "SpaceX 向 Ultra 订阅用户开放 Grok 5 测试版，首次回复速度提升约六成。",
+        "detail": "SpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版，并推出 Grok Bot。公司称新模型媲美友商旗舰模型，首次回复速度提升约六成。同日腾讯发全员信称所有业务站上 AI 前线并重启创业，另有全球 3.5 亿部 iPhone 面临安全威胁的消息。",
+        "tag": "模型发布",
+        "sort_score": 95,
+        "source": "极客公园"
+      },
+      {
+        "title": "Open Game Master：自托管 D&D 服务器与 AI 地下城主",
+        "link": "https://opengamemaster.com/",
+        "description": "开源项目 Open Game Master 提供自托管 D&D 服务器，由 AI 担任地下城主。",
+        "detail": "Open Game Master 是一个自托管的 D&D 服务器项目，利用 AI 担任地下城主（DM），可自动生成剧情与回应玩家行动。该项目在 Hacker News 获得 34 分和 28 条评论，展示了 AI 在桌面角色扮演游戏中的应用潜力。",
+        "tag": "工具与生态",
+        "sort_score": 72,
+        "source": "hackernews"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "weekday": "星期四",
     "summary": "谷歌确认两款最强 Gemini 模型（Gemini 4 Carbon 与 Gemini 4 Hydrogen）代码被盗，并向 SEC 发出公司史上首次最高级别安全事故警报；Anthropic 则成功抵御黑客攻击，CEO Dario Amodei 承诺将安全列为明年\"最高优先级\"。Agent 领域迎来多项突破：全球首个原生全双工 Agent 模型开源，国产 AI 可塞进 iPad；Coding Agent 跨界攻克灵巧手转笔难题。学术界传出重磅消息，北大数学教授宣称 AI 已攻克朗兰兹纲领这一\"数学大一统理论\"，匿名者在 GitHub 放出 1816 万行代码。此外，英伟达发布 16B 世界模型，在固体力学预测中追平 64B 模型。",
