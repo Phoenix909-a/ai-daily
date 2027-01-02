@@ -1,5 +1,138 @@
 [
   {
+    "date": "2027-01-02",
+    "weekday": "星期六",
+    "summary": "新年第一天，马斯克旗下 SpaceX Super Intelligence 发布 Grok 5 Beta，宣称在 RSI 基准上登顶全球第一，并已向部分企业团队开放 API。Anthropic 的 Claude 新增云端自动登录能力，可在用户关机后执行已授权的定时任务，Agent 自主性再进一步。OpenAI 一夜更新数学仓库、狂甩 55 篇论文，GPT-6.3 在编程竞赛中四分钟击败人类冠军。人事方面，ChatGPT 消费产品负责人传跳槽 Anthropic，Meta 首席 AI 官 Alexandr Wang 因私密语音辱骂人类公开道歉。",
+    "news": [
+      {
+        "title": "SpaceX Super Intelligence 发布 Grok 5 Beta，RSI 能力登顶全球第一",
+        "link": "https://aiera.com.cn/2027/01/02/other/admin/130768/%e9%a9%ac%e6%96%af%e5%85%8b%e6%96%b0%e5%b9%b4%e7%ac%ac%e4%b8%80%e7%82%b8%ef%bc%8cgrok-5%e9%9c%87%e6%92%bc%e5%8f%91%e5%b8%83%ef%bc%81rsi%e7%99%bb%e9%a1%b6%e5%85%a8%e7%90%83%e7%ac%ac%e4%b8%80/",
+        "description": "马斯克旗下 SpaceX SI 正式发布 Grok 5 Beta，宣称 RSI 能力全球第一。",
+        "detail": "2027 年开年第一天，SpaceX Super Intelligence 宣布 Grok 5 Beta 发布。马斯克在 X 上激动表示，Grok 5 的 RSI 能力最强且未被阉割，几乎每天都在进化，通往全球第一 AI 的路已清晰。",
+        "tag": "模型发布",
+        "sort_score": 98,
+        "source": "新智元"
+      },
+      {
+        "title": "李飞飞押注空间智能，19 家机构合写 662 页全景手册免费开放",
+        "link": "https://aiera.com.cn/2027/01/02/other/admin/130714/%e6%9d%8e%e9%a3%9e%e9%a3%9e%e6%8a%bc%e6%b3%a8%e7%9a%84%e7%a9%ba%e9%97%b4%e6%99%ba%e8%83%bd%ef%bc%8c%e6%9c%89%e5%85%a8%e6%99%af%e6%89%8b%e5%86%8c%e4%ba%86%ef%bc%8119%e5%ae%b6%e5%90%88%e5%86%99%ef%bc%8c/",
+        "description": "空间智能领域推出 662 页全景手册，由 19 家机构合写并免费开放阅读。",
+        "detail": "空间智能成为今年 AI 圈最热方向之一。2 月，李飞飞的 World Labs 获得 10 亿美元新融资，AMD、英伟达、Autodesk 均为投资方。此次 19 家机构联合编写 662 页全景手册，免费向公众开放。",
+        "tag": "行业动态",
+        "sort_score": 78,
+        "source": "新智元"
+      },
+      {
+        "title": "Meta 首席 AI 官 Alexandr Wang 为辱骂人类言论公开道歉",
+        "link": "https://aiera.com.cn/2027/01/02/other/admin/130689/29%e5%b2%81%e5%8d%8e%e8%a3%94ai%e6%8e%8c%e9%97%a8%e5%85%ac%e5%bc%80%e9%81%93%e6%ad%89%ef%bc%8145%e5%88%86%e9%92%9f%e9%97%ad%e9%97%a8%e8%b0%88%e8%af%9d%ef%bc%8c%e6%8a%8a%e5%85%a8%e4%ba%ba%e7%b1%bb/",
+        "description": "Meta 首席 AI 官 Alexandr Wang 因私密语音中贬损人类言论公开道歉。",
+        "detail": "29 岁的 Meta 首席 AI 官 Alexandr Wang 在流出的私密语音中爆粗贬损人类，嘲讽“人类太蠢了”。几小时后，他进行了 45 分钟闭门谈话并公开道歉。",
+        "tag": "公司动态",
+        "sort_score": 65,
+        "source": "新智元"
+      },
+      {
+        "title": "特斯拉第三代擎天柱发布，踢球 Demo 展示全自主零遥控",
+        "link": "https://aiera.com.cn/2027/01/02/other/admin/130675/%e5%88%9a%e5%88%9a%ef%bc%8c%e7%89%b9%e6%96%af%e6%8b%89%e7%ac%ac%e4%b8%89%e4%bb%a3%e6%93%8e%e5%a4%a9%e6%9f%b1%e6%a8%aa%e7%a9%ba%e5%87%ba%e4%b8%96%ef%bc%81%e8%b8%a2%e7%90%83demo%e6%83%8a%e4%ba%ba/",
+        "description": "特斯拉第三代擎天柱机器人亮相，踢球演示实现全自主零遥控。",
+        "detail": "2027 年第一天，马斯克放出 Grok 5 后，又发布特斯拉第三代擎天柱。演示中机器人踢球动作流畅，全程全自主、零遥控，展示出运动控制能力的显著提升。",
+        "tag": "行业动态",
+        "sort_score": 85,
+        "source": "新智元"
+      },
+      {
+        "title": "ChatGPT 消费产品负责人 Adam Fry 被曝离职，跳槽 Anthropic",
+        "link": "https://aiera.com.cn/2027/01/02/other/admin/130648/chatgpt%e6%b6%88%e8%b4%b9%e4%ba%a7%e5%93%81%e6%8e%8c%e9%97%a8%e4%ba%ba%e4%bc%a0%e8%b7%b3%e6%a7%bdanthropic%ef%bc%81%e5%91%a8%e6%b4%bb12%e4%ba%bf%e7%9a%84%e3%80%8c%e5%a4%b4%e5%8f%b7%e5%a4%a7%e8%84%91/",
+        "description": "OpenAI ChatGPT 消费级产品负责人 Adam Fry 被曝离职并加入 Anthropic。",
+        "detail": "OpenAI 的 ChatGPT 消费级产品负责人 Adam Fry 被曝已经离职，直接投奔死对头 Anthropic。ChatGPT 周活达 12 亿，其“头号大脑”倒戈引发行业关注。",
+        "tag": "公司动态",
+        "sort_score": 72,
+        "source": "新智元"
+      },
+      {
+        "title": "GPT-6.3 四分钟击败人类编程冠军，算法赛场 AI 全面领先",
+        "link": "https://aiera.com.cn/2027/01/02/other/admin/130632/%e6%9b%be%e5%94%af%e4%b8%80%e5%87%bb%e8%b4%a5openai%e7%9a%84%e4%ba%ba%e7%b1%bb%e5%86%a0%e5%86%9b%ef%bc%8c%e8%a2%abgpt-6-3%e5%9b%9b%e5%88%86%e9%92%9f%e6%89%93%e6%9c%8d%e4%ba%86%ef%bc%81/",
+        "description": "GPT-6.3 在四分钟内击败曾唯一战胜 OpenAI 的人类编程冠军。",
+        "detail": "在四场严禁使用 AI 的顶级编程大赛中，每场约有 500 名算法高手苦战 4 小时。曾唯一击败 OpenAI 的人类冠军，被 GPT-6.3 在四分钟内打服，显示 AI 在算法赛场已彻底跑在前面。",
+        "tag": "对比评测",
+        "sort_score": 88,
+        "source": "新智元"
+      },
+      {
+        "title": "OpenAI 一夜发布 55 篇论文，AI 给出宇宙难题反例",
+        "link": "https://aiera.com.cn/2027/01/02/other/admin/130617/openai%e4%b8%80%e5%a4%9c%e7%8b%82%e7%94%a955%e7%af%87%e8%ae%ba%e6%96%87%ef%bc%8c%e6%89%93%e7%a0%b4%e7%88%b1%e5%9b%a0%e6%96%af%e5%9d%a6%e5%ae%87%e5%ae%99%ef%bc%81%e9%9c%8d%e9%87%91%e7%ab%9f%e8%b5%8c/",
+        "description": "OpenAI 更新数学仓库，一夜发布 55 篇论文，为霍金赌注的宇宙难题给出反例。",
+        "detail": "OpenAI 再次重磅更新数学仓库，一夜狂甩 55 篇论文。其中一项成果打破了爱因斯坦宇宙相关难题，为霍金曾两次下注的宇宙问题给出了反例。",
+        "tag": "行业动态",
+        "sort_score": 82,
+        "source": "新智元"
+      },
+      {
+        "title": "Anthropic 就两起隐私风波公开道歉，CTO 亲自出面",
+        "link": "https://aiera.com.cn/2027/01/02/other/admin/130592/%e5%88%9a%e5%88%9a%ef%bc%8canthropic%e9%81%93%e6%ad%89%e4%ba%86%ef%bc%81/",
+        "description": "Anthropic 因两起隐私风波公开道歉，CTO Rahul Patil 亲自出面处理。",
+        "detail": "新年第一天，Anthropic 发布道歉信。公司两起隐私风波持续发酵，已闹到 CTO Rahul Patil 亲自出面回应。",
+        "tag": "公司动态",
+        "sort_score": 62,
+        "source": "新智元"
+      },
+      {
+        "title": "Claude 学会自动登录，可云端执行授权定时任务",
+        "link": "https://aiera.com.cn/2027/01/02/other/admin/130574/%e4%ba%ba%e7%b1%bb%e5%a4%a7%e7%9d%a1%ef%bc%8cai%e4%b8%8a%e7%8f%ad%ef%bc%81claude%e5%ad%a6%e4%bc%9a%e8%87%aa%e5%8a%a8%e7%99%bb%e5%bd%95%e4%ba%86/",
+        "description": "Claude 新增保存网站密码功能，可在云端自动登录并执行定时任务。",
+        "detail": "Claude 现在能保存用户的网站密码。即使关闭电脑，它也能在云端自动登录账号，执行用户事先授权的定时任务，实现“人类大睡，AI 上班”。",
+        "tag": "新功能",
+        "sort_score": 86,
+        "source": "新智元"
+      },
+      {
+        "title": "马斯克称 Grok 5 五折造曼哈顿，RSI 能力最强未被阉割",
+        "link": "https://aiera.com.cn/2027/01/02/other/admin/130564/%e9%a9%ac%e6%96%af%e5%85%8b%e6%96%b0%e5%b9%b4%e7%ac%ac%e4%b8%80%e7%82%b8%ef%bc%9agrok-5%e4%ba%94%e6%8a%98%e9%80%a0%e6%9b%bc%e5%93%88%e9%a1%bf%ef%bc%81/",
+        "description": "马斯克宣称 Grok 5 Beta 以五折成本造曼哈顿，RSI 能力最强且未被阉割。",
+        "detail": "2027 年新年第一天，马斯克甩出开年王炸 Grok 5 Beta。他在 X 上激动喊话，称其 RSI 能力最强、绝对没被阉割，并称 Grok 5 几乎每天都在进化。",
+        "tag": "模型发布",
+        "sort_score": 95,
+        "source": "新智元"
+      },
+      {
+        "title": "AI 系统测试：新场景下的同源技术",
+        "link": "https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S?utm_source=rss&utm_medium=article",
+        "description": "一篇关于 AI 系统测试在新场景下同源技术的文章。",
+        "detail": "原文内容未提供，仅显示“点击查看原文”，无法获取更多细节。",
+        "tag": "行业动态",
+        "sort_score": 30,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "Exact 发布面向 AI 原生的语言与框架，用于构建跨平台应用",
+        "link": "https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf?utm_source=rss&utm_medium=article",
+        "description": "Exact 推出 AI 原生语言与框架，支持构建原生跨平台应用。",
+        "detail": "原文内容未提供，仅显示“点击查看原文”，无法获取更多细节。",
+        "tag": "工具与生态",
+        "sort_score": 40,
+        "source": "InfoQ 中文"
+      },
+      {
+        "title": "苹果 iPhone 18 标准版曝光；华强北 DDR4 内存价格跳水；马斯克称 Grok 5 高速进化",
+        "link": "http://www.geekpark.net/news/376246",
+        "description": "极客早知道汇总：iPhone 18 曝光、内存价格跳水、马斯克称 Grok 5 高速进化。",
+        "detail": "1 月 1 日，马斯克在 X 平台发布推文，称 Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰。同日还有苹果 iPhone 18 标准版曝光、华强北二手 DDR4 内存价格跳水等消息。",
+        "tag": "行业动态",
+        "sort_score": 55,
+        "source": "极客公园"
+      },
+      {
+        "title": "Gemini 4 Neon 被指持续削弱，引发 Hacker News 讨论",
+        "link": "https://www.nerfcheck.com",
+        "description": "Hacker News 讨论 Gemini 4 Neon 性能持续被削弱的问题。",
+        "detail": "Hacker News 上一条关于 Gemini 4 Neon 处于持续 nerf 状态的帖子获得 41 分和 19 条评论，引发社区对模型能力变化的讨论。",
+        "tag": "对比评测",
+        "sort_score": 70,
+        "source": "hackernews"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "weekday": "星期五",
     "summary": "今日最重磅的消息是 SpaceX 向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版，官方称首次回复速度提升约 60%。与此同时，OpenAI 桌面端被曝在用户关闭分析选项后仍上传本地代码，Anthropic 则披露了第二起 Claude 数据泄露事件，隐私问题成为今日焦点。Agent 侧，Strands Evals 的治理框架优化在提升智能体成功率的同时降低了 token 消耗。产品层面，Claude 上线实时翻译功能。社区方面，面向科学发现的 AI 基础模型 Apodex Flash 在 Hacker News 引发小范围讨论。",
